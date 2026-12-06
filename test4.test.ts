@@ -4,7 +4,7 @@ import product from 'product';
 import { allSitesExclude } from 'sites';
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'fs';
 
-const title = 'Verify the vouchers/coupons section when the voucher/coupon code max limit is exceeded.';
+const title = 'applyCoupon';
 
 // Author: nga.nguyen@wisewires.com
 

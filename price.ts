@@ -106,8 +106,8 @@ export class PriceCollection {
         const setMinqtd = minqtd != undefined ? `priceRow.setMinqtd(${Number(minqtd)})` : '';
         const setType = type ? `priceRow.setPriceType(enumerationService.getEnumerationValue('PriceType', ${quote(type, 'type')}))` : '';
         const setUg = userGroup ? `priceRow.setUg(userService.getUserGroupForUID(${quote(userGroup, 'userGroup')}))` : '';
-        const setStart = startDate == null ? 'priceRow.setStartTime(null)' : startDate ? `priceRow.setStartTime(new Date(${new Date(startDate).getTime()}L))` : '';
-        const setEnd = endDate == null ? 'priceRow.setEndTime(null)' : endDate ? `priceRow.setEndTime(new Date(${new Date(endDate).getTime()}L))` : '';
+        const setStart = startDate === undefined ? '' : startDate == null ? 'priceRow.setStartTime(null)' : `priceRow.setStartTime(new Date(${new Date(startDate).getTime()}L))`;
+        const setEnd = endDate === undefined ? '' : endDate == null ? 'priceRow.setEndTime(null)' : `priceRow.setEndTime(new Date(${new Date(endDate).getTime()}L))`;
 
         const result = await this.hac.executeGroovy(`
             import de.hybris.platform.core.PK

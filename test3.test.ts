@@ -2,7 +2,7 @@ import path from 'path';
 import { test, expect } from 'fixtures';
 import { allSitesExclude } from 'sites';
 
-const title = 'Verify the vouchers/coupons section when the voucher/coupon code max limit is exceeded.';
+const title = 'createOrderPercentageDiscountOnCart';
 
 // Author: nga.nguyen@wisewires.com
 

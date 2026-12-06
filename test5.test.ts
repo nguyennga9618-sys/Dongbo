@@ -2,7 +2,7 @@ import path from 'path';
 import { test } from 'fixtures';
 import { allSitesExclude } from 'sites';
 
-const title = 'createOrderPercentageDiscountOnCart';
+const title = 'getMultistoreSites';
 
 // Author: nga.nguyen@wisewires.com
 const notVoucherCode = ['AE', 'AE_AR', 'AU', 'CL', 'CN', 'CO', 'IN', 'JP', 'KZ_KZ', 'KZ_RU', 'MX', 'PE', 'RU', 'SA', 'SA_EN', 'UA', 'US'];

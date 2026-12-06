@@ -3,7 +3,7 @@ import { test, expect } from 'fixtures';
 import { allSitesExclude } from 'sites';
 import { mkdirSync, writeFileSync } from 'fs';
 
-const title = 'getWebsitesByBaseSite';
+const title = 'getWebsiteGroupByBaseSite';
 
 // Author: nga.nguyen@wisewires.com
 
