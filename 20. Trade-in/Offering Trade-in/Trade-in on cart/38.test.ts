@@ -1,6 +1,8 @@
-import { test, expect } from 'fixtures';
+import { test } from 'fixtures';
 import path from 'path';
+import product from 'product';
 import { allSites } from 'sites';
+import { expect } from './38.expect';
 
 const title = 'Verify Trade-in section layout on cart page by default';
 
@@ -10,6 +12,7 @@ for (const site of allSites) {
     test.describe(title, () => {
         test.use({ site });
         test.use({ workingDir: path.join(process.cwd(), 'tests', 'Data', site) });
+        test.use({ product: product.any.canBuy.tradeIn });
         test.setTimeout(600000);
 
         test.beforeEach(async ({ context, page, cart }) => {

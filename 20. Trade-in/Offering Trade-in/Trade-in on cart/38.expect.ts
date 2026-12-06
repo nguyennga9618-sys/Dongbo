@@ -1,3 +1,56 @@
+import { readFileSync, writeFileSync } from 'fs';
+import path from 'path';
+import { test, expect as baseExpect, Locator } from 'fixtures';
+import { acquireLock, releaseLock } from 'utils';
+
+const file = path.join(__dirname, '38.expect.ts');
+
+function load() {
+    const resolved = require.resolve(file);
+    delete require.cache[resolved];
+    return require(file).default;
+}
+
+function unindent(snapshot: string) {
+    const lines = snapshot.split('\n').filter(line => line.trim());
+    if (!lines.length) return '';
+    const min = Math.min(...lines.map(line => line.match(/^\s*/)?.[0].length ?? 0));
+    return lines.map(line => line.slice(min)).join('\n');
+}
+
+async function addSite(locator: Locator) {
+    const site = test.info().title;
+    const saved = () => load().tradeInSection?.[site]?.trim();
+    if (saved()) return saved();
+
+    const snapshot = unindent(await locator.ariaSnapshot());
+    const safe = snapshot.replace(/\\/g, '\\\\').replace(/`/g, '\\`').replace(/\$\{/g, '\\${');
+    const body = safe.split('\n').map(line => `            ${line}`).join('\n');
+    const entry = `        ${site}: \`\n${body}\n        \`,`;
+
+    await acquireLock('expect_38', 120000);
+    try {
+        if (saved()) return saved();
+        const source = readFileSync(file, 'utf8');
+        const at = source.lastIndexOf('\n    },');
+        writeFileSync(file, source.slice(0, at) + '\n' + entry + source.slice(at));
+        console.log(`[expects] added tradeInSection.${site}`);
+        return snapshot;
+    } finally {
+        releaseLock('expect_38');
+    }
+}
+
+export const expect = Object.assign((actual: any, message?: any) => {
+    const matchers = baseExpect(actual, message);
+    const compare = matchers.toMatchAriaSnapshot.bind(matchers);
+    matchers.toMatchAriaSnapshot = async (expected?: string) => {
+        const saved = expected?.trim();
+        return compare(saved ? expected : await addSite(actual));
+    };
+    return matchers;
+}, baseExpect) as typeof baseExpect;
+
 export default {
     tradeInSection: {
         AT: `
