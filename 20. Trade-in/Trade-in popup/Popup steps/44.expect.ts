@@ -1,29 +1,35 @@
 export default {
   category: {
-    AE: 'phone',
+    AE: 'Mobile Phone',
+    AT: 'Tablets',
     BE: 'phone',
     CA_FR: 'phone',
-    CL: 'phone',
+    CL: 'Smartphone',
     CO: 'phone',
     DE: 'phone',
     ES: 'phone',
-    FR: 'phone',
+    FR: 'SMARTPHONE',
     GB: 'phone',
-    IT: 'phone',
+    HR: 'Mobiteli',
+    IT: 'Smartphone',
     JP: 'phone',
+    KW: 'Mobile Phone',
     KR: 'phone',
     MX: 'phone',
     MY: 'phone',
     NL: 'phone',
     NO: 'phone',
     PH: 'phone',
+    PK: 'Phone',
     PL: 'phone',
     PT: 'phone',
     RU: 'phone',
     SA: 'phone',
     SG: 'phone',
+    SI: 'Mobilni telefoni',
     TR: 'phone',
     TW: 'phone',
+    UA: 'Смартфони',
     US: 'phone',
     ZA: 'phone',
   },
@@ -456,5 +462,974 @@ export default {
           - button "ถัดไป" [disabled]
           - button "ปิด"
     `,
+    AT: `
+            - dialog "Bitte gib deine IMEI- oder Seriennummer ein":
+              - heading "Bitte gib deine IMEI- oder Seriennummer ein" [level=1]
+              - heading "Tablets Samsung Samsung Galaxy Tab S9 Ultra 512GB WiFi X910" [level=2]
+              - paragraph: Voraussichtlicher Wert deines Altgeräts
+              - paragraph: 1.123,00 €
+              - text: "*Bitte beachte, dass der errechnete Betrag ein vorläufiger Wert ist, dieser kann sich nach Geräteprüfung noch ändern. Alle Details unter tradein.samsung.at"
+              - paragraph: "So findest du deine IMEI-/Seriennummer:"
+              - img
+              - paragraph: "Option 1: IMEI-Nummer"
+              - paragraph:
+                - text: "Bei Geräten mit 3G/4G/5G-Verbindung: Tippe *#06# auf der Wahleingabe oder öffne Einstellungen > Allgemein > Info Weitere Informationen findest du"
+                - link "hier":
+                  - /url: https://www.samsung.com/at/support/mobile-devices/wo-finde-ich-modellcode-und-imei-und-seriennummer/
+                - text: ":"
+              - paragraph: "Option 2: Seriennummer"
+              - paragraph: Bei Geräten mit ausschließlicher WLAN-Verbindung findest du die Seriennummer auf der Rückseite deines Geräts
+              - paragraph: Gib deine IMEI oder Seriennummer ein
+              - textbox "IMEI oder Seriennummer"
+              - paragraph: "*Der errechnete Betrag ist ein vorläufiger Wert, dieser kann sich nach Prüfung noch ändern. Alle Details unter tradein.samsung.at"
+              - button "Zurück"
+              - button "Bestätigen" [disabled]
+              - button "Abbrechen"
+        `,
+    BG: `
+            - dialog "Прогнозната стойност на отстъпката с програмата Trade-in":
+              - heading "Прогнозната стойност на отстъпката с програмата Trade-in" [level=1]
+              - paragraph: Когато при поръчка, използваш отстъпката получена за устройството, което разменяш, базирана на прогнозната му стойност, ти се съгласяваш с правилата и условията на Trade-in програмата.
+              - text: Samsung Galaxy S24 5G 128GB S921B Прогнозната стойност на отстъпката чрез програмата Trade-In Обща отстъпка от програма Trade-In 200⁰⁰ € * Крайната отстъпка при замяна може да се различава от прогнозната отстъпка и зависи от крайната стойност на устойството, което заменяш.
+              - paragraph: Как да откриеш IMEI кода
+              - img
+              - paragraph
+              - paragraph
+              - paragraph: Можеш да откриеш IMEI кода или серийния номер, като въведеш *#06# на мобилния си телефон. Има го и на стикера под батерията на твоето устройство.
+              - paragraph
+              - paragraph
+              - paragraph: IMEI код или сериен номер
+              - textbox "Моля, въведете IMEI/сериен"
+              - paragraph: Провери Общите условия
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Прочетох и съм съгласен с
+                - link "Правилата и условията на Samsung и Правилата и условията на Foxway за Trade-in програма":
+                  - /url: https://www.samsung.com/bg/trade-in
+              - text: Когато използваш нашите услуги за замяна, ти се съгласяваш с Правилата и условията на Samsung и Правилата и условията на Foxway, свързани с програмата Trade-In. За повече подробности посети този
+              - link "линк":
+                - /url: https://www.samsung.com/bg/trade-in/
+              - text: .
+              - button "Назад"
+              - button "Приложи предложената отстъпка" [disabled]
+              - button "Затвори"
+        `,
+    CH_FR: `
+            - dialog "Evalue la valeur de ton smartphone":
+              - heading "Evalue la valeur de ton smartphone" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - heading "SAMSUNG | Samsung Galaxy Z Fold7 | 256GB" [level=2]
+              - separator
+              - text: VALEUR D'ACHAT EN CAS D'ÉCHANGE Jusqu'à -480,00 CHF* *Le prix du produit est une valeur indicative
+              - paragraph: Vérifier l'IMEI
+              - img
+              - paragraph: Voici comment trouver le numéro IMEI
+              - paragraph: Méthode 1
+              - paragraph: Va dans Paramètres > Général > À propos.
+              - paragraph: Méthode 2
+              - paragraph: Va dans Réglages > Général > Info.
+              - text: Merci saisir l'IMEI
+              - textbox "Merci saisir l'IMEI":
+                - /placeholder: Numéro IMEI (15 chiffres)
+              - paragraph: "Conditions :"
+              - paragraph:
+                - text: Le montant d'échange indiqué pour ton appareil Samsung n'est qu'une estimation provisoire et peut varier en fonction de l'état réel de l'appareil. Le montant d'échange définitif sera déterminé par notre partenaire Trade-In Recommerce AG après examen de l'appareil et te sera communiqué. L'achat de ton appareil et le déroulement du Trade-In sont effectués par notre partenaire Recommerce AG conformément à ses
+                - link "Conditions générales":
+                  - /url: https://www.vendre.ch/aide/conditions-generales
+                - text: de vente. Le montant provisoire de l'échange est temporairement bloqué sur ta carte de crédit lors de la conclusion du contrat. Si l'appareil ne parvient pas à Recommerce AG dans les 14 jours ou si le montant définitif de l'échange est inférieur, nous nous réservons le droit de débiter ultérieurement la différence sur ta carte de crédit
+              - button "Retour"
+              - button "CONTINUER" [disabled]
+              - button "Fermer"
+        `,
+    CH: `
+            - dialog "Bewerte den Wert deines Smartphones":
+              - heading "Bewerte den Wert deines Smartphones" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - heading "SAMSUNG | Samsung Galaxy Z Fold7 | 256GB" [level=2]
+              - separator
+              - text: ANKAUFSWERT BEI EINTAUSCH Bis zu -480,00 CHF* *Der Produktpreis ist ein indikativer Wert
+              - paragraph: IMEI überprüfen
+              - img
+              - paragraph: So findest du die IMEI-Nummer
+              - paragraph: Methode 1
+              - paragraph: Gehe zu Einstellungen > Allgemein > Info.
+              - paragraph: Methode 2
+              - paragraph: Gehe zu Einstellungen > Allgemein > Info.
+              - text: Bitte IMEI eingeben
+              - textbox "Bitte IMEI eingeben":
+                - /placeholder: IMEI-Nummer (15 Ziffern)
+              - paragraph: "Bedingungen:"
+              - paragraph:
+                - text: Der angegebene Eintauschbetrag für dein Samsung Gerät ist nur ein vorläufiger Schätzwert und kann je nach tatsächlichem Zustand des Gerätes abweichen. Der definitive Eintauschbetrag wird von unserem Trade-In Partner Recommerce AG nach Prüfung des Gerätes ermittelt und dir mitgeteilt. Der Ankauf deines Gerätes und die Abwicklung des Trade-In erfolgen durch unseren Partner Recommerce AG gemäss dessen
+                - link "Allgemeinen Geschäftsbedingungen":
+                  - /url: https://www.verkaufen.ch/hilfe/agb
+                - text: . Der vorläufige Eintauschbetrag wird bei Vertragsabschluss auf deiner Kreditkarte vorübergehend blockiert. Sollte das Gerät nicht innerhalb von 14 Tagen bei Recommerce AG eintreffen oder der definitive Eintauschbetrag tiefer sein, behalten wir uns vor, den Differenzbetrag nachträglich von deiner Kreditkarte abzubuchen.
+              - button "Zurück"
+              - button "FORTFAHREN" [disabled]
+              - button "Schliessen"
+        `,
+    CZ: `
+            - dialog "Téměř hotovo! Zadej číslo IMEI":
+              - heading "Téměř hotovo! Zadej číslo IMEI" [level=1]
+              - text: Trade-in
+              - heading "Samsung Galaxy S25 Ultra 5G 1TB S938B" [level=2]
+              - text: "Trade In Discount Odhadovaná hodnota starého zařízení v rámci programu Trade-in: 12 952,00 Kč (Odhadovaná hodnota tvého starého zařízení (vyplácená po kontrole zařízení) *: 12 752,00 Kč) (Výkupní bonus: 200,00 Kč) *Skutečná prodejní hodnota se může od odhadované částky lišit."
+              - paragraph: Kde najdu svůj kód IMEI?
+              - img
+              - paragraph
+              - paragraph: Možnost 1
+              - paragraph: Otevři obrazovku volání zařízení a zadej *#06#
+              - paragraph: Možnosť 2
+              - paragraph: Kód IMEI si můžeš zkontrolovat v aplikaci Nastavení v části Nastavení > Obecné > O telefonu.
+              - paragraph: Zadej číslo IMEI nebo sériové číslo
+              - textbox "Číslo IMEI (15 číslic)"
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Upozorňujeme, že společnost Samsung Electronics Czech and Slovak, s.r.o. Zpracovává osobní údaje, které zadáš při využití programu „Kup nové, zaplať starým“, a to včetně čísla IMEI. Více informací najdeš podle jím zvoleného programu v pravidlech programu „
+                - link "Okamžitá výhoda":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/cz/terms/Podminky_TradeIn_CZ-OKAMZITA-SLEVA.pdf
+                - text: “, v pravidlech programu „
+                - link "Převod na účet":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/cz/Clean_TradeIn_cashback_CZ_cervenec_s_bonusem_prevod_na_ucet_rev2MS.pdf
+                - text: “ a v
+                - link "Informacích o zpracování osobních údajů":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/cz/terms/INFORMACE-O-ZPRACOVANi-OSOBNICH-UDAJu-Trade-in-eshop.pdf
+                - text: .
+              - paragraph: "*Povinné pole"
+              - paragraph: Upozorňujeme, že pokud si zvolíš program „Převod na účet“, musíme obdržet tvé staré zařízení do 20 dnů od převzetí tvého nového telefonu; pokud si zvolíš program „Okamžitá výhoda“, musíš své staré zařízení odeslat společnosti Foxway do 3 pracovních dnů od převzetí nového telefonu. V opačném případě nebudou dodrženy podmínky akce Trade-in a v krajním případě bude tvůj nový telefon zablokován systémem Knox Guard. Více informací najdeš zde Podmínky akce *Společnost Samsung Electronics Czech and Slovak, s.r.o. zpracovává osobní údaje, které jsi poskytl za účelem dokončení výměny (např. kód IMEI). Podmínky akce a informace o zpracování osobních údajů. Více v Informacích o zpracování osobních údajů
+              - button "Zpět"
+              - button "Pridať Trade-in" [disabled]
+              - button "Zavřít"
+        `,
+    DE: `
+            - dialog "Fast geschafft! Bitte gib deine IMEI-Nummer ein:":
+              - heading "Fast geschafft! Bitte gib deine IMEI-Nummer ein:" [level=1]
+              - separator
+              - separator
+              - separator
+              - heading "Galaxy Z Fold5 5G | 1 TB" [level=2]
+              - separator
+              - text: Trade-In Ankaufswert -425,00 €
+              - paragraph: (Vorabzug im Warenkorb)
+              - separator
+              - paragraph: "So findest du deine IMEI-Nummer:"
+              - img
+              - paragraph: Option 1
+              - paragraph: Tippe *#06# auf der Wahleingabe ein
+              - paragraph: Option 2
+              - paragraph: Gehe auf Einstellungen > Telefoninfo
+              - paragraph: Option 3
+              - paragraph:
+                - text: Prüfe die Geräterückseite oder das SIM-Fach. Weitere Informationen findest du
+                - link "hier":
+                  - /url: https://www.samsung.com/de/support/mobile-devices/wo-finde-ich-modellcode-und-imei-und-seriennummer/
+                - text: .
+              - paragraph: Gib deine IMEI-Nummer ein
+              - textbox "IMEI-Nummer (15 Ziffern)"
+              - separator
+              - paragraph:
+                - text: Der oben dargestellte Ankaufswert (Trade-In Betrag) für dein Altgerät gilt nur, sofern dein Altgerät die in den Servicebedingungen definierten Mindestbedingungen erfüllt. Kommt der Kaufvertrag mit CTDI über das Altgerät nicht zustande, bist du verpflichtet, den gewährten Vorabzug (in Höhe des Ankaufswertes des Altgeräts) sowie (soweit gezahlt) die Tauschprämie an Samsung unverzüglich zurückzuzahlen. Die genauen Voraussetzungen für das Zustandekommen der Verträge findest du in den
+                - link "Servicebedingungen":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/de/p6_gro2/p6_initial_offer/trade-in/onlineshop-servicebedingungen.pdf
+                - text: .
+              - button "Zurück"
+              - button "Weiter" [disabled]
+              - button "Schließen"
+        `,
+    DK: `
+            - dialog "Næsten klar! Opgiv dit IMEI-nummer":
+              - heading "Næsten klar! Opgiv dit IMEI-nummer" [level=1]
+              - text: Indbytningsrabat
+              - heading "|" [level=2]
+              - text: Tilføj bytterabat *Den faktiske bytterabat kan adskille sig fra den beregnede rabat
+              - paragraph: Hvordan finder jeg mit IMEI-nummer?
+              - img
+              - paragraph: Skriv *#06# på din telefon for at finde IMEI-nummeret
+              - paragraph: Gå til Indstillinger > Generelt > Om telefonen for at få vist IMEI-nummer
+              - paragraph: Alternativ 1
+              - paragraph: Åbn opkaldsskærmen på din enhed, og indtast *#06#
+              - paragraph: Alternativ 2
+              - paragraph: Find IMEI-nummeret i Indstillinger > Generelt > Om telefonen
+              - text: Indtast IMEI-nummer eller serienummer
+              - textbox "Indtast IMEI-nummer eller serienummer":
+                - /placeholder: IMEI-nummer eller serienummer
+              - button "Clear"
+              - paragraph:
+                - text: Du vil modtage en forudbetalt returetiket sammen med din nye enhed. Brug den til at sende din gamle enhed ind. Den skal være os i hænde inden for 14 dage fra modtagelsen af din nye enhed, ellers kan vi ikke tilbyde dig indbytterabatten.*Samsung Electronics Nordic vil behandle de personoplysninger, du indtaster for at deltage i indbytte (f.eks. IMEI-nummer). For mere information, læs venligst
+                - link "her":
+                  - /url: https://www.samsung.com/dk/info/privacy/
+                - text: .
+              - button "Tilbage"
+              - button "Læg i handlekurv" [disabled]
+              - button "Luk"
+        `,
+    EE: `
+            - dialog "Peaaegu valmis! Palun sisesta oma seadme IMEI-number":
+              - heading "Peaaegu valmis! Palun sisesta oma seadme IMEI-number" [level=1]
+              - text: Tagasiost Sinu seadme tagasiostu väärtus
+              - strong: 0.00*
+              - text: Väärtus võib erineda olenevalt seadme mudelist ja seisukorrast. Kehtivad kampaania tingimused.
+              - paragraph: Kust leida IMEI number?
+              - img
+              - paragraph
+              - paragraph: "1. võimalus:"
+              - paragraph: Avage seadmes kõne numbristik ja sisestage *#06#
+              - paragraph: "2. võimalus:"
+              - paragraph: Seaded > Teave telefoni kohta
+              - paragraph: Sisestage IMEI või seerianumber
+              - textbox "IMEI-number (15 tähemärki)"
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Mõistan, et sellel lehel kuvatud hind on ainult informatiivsel eesmärgil ja seadmete tegeliku hindamise viivad läbi Foxway OÜ eksperdid. Nõustun saatma oma vana seadme Foxway OÜ-le järgmise 7 (seitsme) päeva jooksul.
+                - link "Nõustun Foxway OÜ lepingu tingimustega. *":
+                  - /url: https://www.samsung.com/ee/tagasiost
+              - text: "*"
+              - checkbox
+              - paragraph: Kinnitan, et olen teinud pildi oma vana seadme esi- ja tagaküljest. *
+              - text: "*"
+              - checkbox
+              - paragraph: Kinnitan, et seadmest on eemaldatud iCloud lukk, Samsung Account või muu pilvelukk. *
+              - paragraph: "Enne seadme saatmist: salvesta endale olulised failid ja fotod, kustuta kõik isiklikud andmed, taasta tehaseseaded (Factory Reset) ning eemalda SIM- ja mälukaart."
+              - button "Tagasi"
+              - button "Lisa ostukorvi" [disabled]
+              - button "Sulge"
+        `,
+    FI: `
+            - dialog "Melkein valmista! Syötä ystävällisesti IMEI-numero":
+              - heading "Melkein valmista! Syötä ystävällisesti IMEI-numero" [level=1]
+              - text: Vaihtoalennus
+              - heading "Apple | Apple iPhone Xs Max 64GB" [level=2]
+              - text: "Arvioitu vaihtoarvo Vaihtoarvo: 59,00 € (Vaihtoarvo) *Todellinen vaihtoalennus voi poiketa arvioidusta alennuksesta."
+              - paragraph: Mistä löydän IMEI-koodini?
+              - img
+              - paragraph: Kirjoita puhelimeesi *#06# saadaksesi IMEI-koodin.
+              - paragraph: Mene kohtaan Asetukset > Yleiset > Tietoja puhelimesta nähdäksesi IMEI-numeron.
+              - paragraph: Vaihtoehto 1
+              - paragraph:
+                - text: Avaa laitteen puhelunäyttö ja syötä
+                - strong: "*#06#"
+              - paragraph: Vaihtoehto 2
+              - paragraph: Etsi IMEI-koodi kohdasta Asetukset > Yleistä> Tietoja puhelimesta
+              - separator
+              - text: Kirjoita IMEI-numero tai sarjanumero
+              - textbox "Kirjoita IMEI-numero tai sarjanumero":
+                - /placeholder: IMEI-numero tai sarjanumero
+              - button "Clear"
+              - paragraph:
+                - text: Saat uuden laitteesi mukana valmiiksi maksetun palautusetiketin, jolla voit lähettää vanhan laitteesi. Sen on oltava meillä 14 päivän kuluessa uuden laitteesi vastaanottamisesta, muuten emme voi tarjota sinulle vaihtoalennusta. *Samsung Electronics Nordic käsittelee antamiasi henkilötietoja vaihdon suorittamiseksi (esim. IMEI-koodi). Lue
+                - link "lisää täältä":
+                  - /url: https://www.samsung.com/fi/info/privacy/
+                - text: .
+              - button "Takaisin"
+              - button "Jatka" [disabled]
+              - button "Sulje"
+        `,
+    HR: `
+            - dialog "Unesite IMEI ili serijski broj":
+              - heading "Unesite IMEI ili serijski broj" [level=1]
+              - paragraph: S ovim informacijama moći ćete znati procijenjenu vrijednost. Nakon što se uređaj pregleda, dobit ćete konačnu recenziju.
+              - separator
+              - separator
+              - separator
+              - separator
+              - heading "Mobiteli Samsung Samsung Galaxy Z Fold7 5G 512GB F966B" [level=2]
+              - separator
+              - paragraph: Kupovna vrijednost otkupa
+              - paragraph: 950,00 €
+              - text: "* Ne zaboravite da se konačna procjena uređaja koji treba isporučiti, koju provodi tvrtka Foxway, može razlikovati od procijenjene vrijednosti. Kad prime uređaj i njihov ga tim pregleda, kontaktirat će s Vama kako bi vam javili konačnu procjenu."
+              - paragraph: Kako ga pronaći?
+              - img
+              - paragraph
+              - paragraph: Ako vaš uređaj ima mobilnu vezu (5G/4G/3G), birajte *#06# i na zaslonu će se prikazati IMEI broj.
+              - paragraph
+              - paragraph
+              - paragraph: Unesite IMEI broj svojeg uređaja
+              - textbox "IMEI broj (15 znamenki)"
+              - paragraph: Mogu se naplatiti troškovi ako nam ne pošaljete svoje uređaje unutar navedenog vremena. Za više informacija pročitajte pune Uvjete i odredbe zamjene za Samsung Shop Online. Vaše osobne podatke koristit ćemo u skladu s našom Politikom privatnosti
+              - button "Povratak"
+              - button "Nastavi" [disabled]
+              - button "Zatvori"
+        `,
+    HU: `
+            - dialog "Már majdnem végeztünk! Kérjük, add meg az IMEI számot!":
+              - heading "Már majdnem végeztünk! Kérjük, add meg az IMEI számot!" [level=1]
+              - text: Készülékbeszámítási érték
+              - heading "Samsung Galaxy Z Fold7 5G 1TB F966B" [level=2]
+              - text: "Régi készüléked becsült értéke:"
+              - strong: 224 550 Ft
+              - text: "*Az itt feltüntetett becsült érték kizárólag indikatív jellegű. A készülékbeszámításért járó pontos összeg a bevizsgálást követően kerül megállapításra."
+              - paragraph: Hol találom a készülék IMEI számát?
+              - img
+              - paragraph
+              - paragraph: "1. lehetőség:"
+              - paragraph: A Telefon menüpontban billetyűzd be a következő kombinációt:*#06#
+              - paragraph: "2. lehetőség:"
+              - paragraph: A számot jellemzően a Beállítások -> A telefon névjegye menüpontban találod.
+              - paragraph: Add meg az IMEI vagy sorozatszámot!
+              - textbox "IMEI szám (max. 15 karakter)"
+              - button "Clear"
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Elolvastam és elfogadom az
+                - link "általános szerződési feltételeket.":
+                  - /url: https://www.samsung.com/hu/article/samsung-webaruhaz-keszulekbeszamitas-tc/
+                - text: .
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: "*A készülékbeszámítási folyamat során személyes adatokat (pl. IMEI szám) kezelünk, annak érdekében, hogy a készülékbeszámításért járó összeget meg tudjuk állapítani és a készülékbeszámításért járó összeget biztosítani tudjuk."
+                - link "Bővebben itt":
+                  - /url: https://www.samsung.com/hu/article/samsung-webaruhaz-keszulekbeszamitas-tc/
+                - text: .
+              - paragraph: "*Kötelező mező"
+              - paragraph: A régi készülék becsomagolását neked kell elvégezni, gondoskodj arról, hogy a készülék ne sérüljön meg a szállítás során. A szállítás költségéről gondoskodunk. A régi készülék elszállításától számítva legfeljebb 25 napon belül megkapod a végleges árajánlatot.
+              - button "Vissza"
+              - button "Hozzáadás" [disabled]
+              - button "Elrejtés"
+        `,
+    KW: `
+            - dialog "Your estimated trade-in value is ready!":
+              - heading "Your estimated trade-in value is ready!" [level=1]
+              - paragraph: By applying the Trade-in to your purchase, you agree to the terms and conditions of the program.
+              - separator
+              - separator
+              - separator
+              - text: Mobile Phone Samsung S Series S Series,S Light Luxury,64 GB
+              - paragraph: Estimated Trade-in Value
+              - paragraph: "(Estimated old device value (cashback): 4.00 KD)"
+              - text: "*Actual trade-in value may differ from estimated trade-in value"
+              - paragraph: Enter IMEI number of your device
+              - textbox "IMEI Number (15 digits)"
+              - img
+              - paragraph: How do I find my IMEI number?
+              - paragraph: Dial *#06# to find your IMEI.
+              - paragraph: Go to Settings > About phone > Status > IMEI information
+              - paragraph: Option 1 Open your phone’s call screen and enter *#06#
+              - paragraph: Option 2 Look for the number in a general “About Phone” section in settings
+              - paragraph: Check Terms and Conditions
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: I have read and agree to the Samsung Online Trade-in
+                - link "Terms and Conditions":
+                  - /url: https://kw.samsungtradein.ae/ae-en/terms-of-use/
+                - text: .
+              - text: "*Required Field"
+              - paragraph:
+                - text: Please note that this is an estimated value and the final value will be given after device evaluation. If you are trading in an old Mobile, Tablet or Wearable, you will be paid in cash. For more information on our trade-in process, read the full
+                - link "Samsung Online Trade-in T&C's":
+                  - /url: https://kw.samsungtradein.ae/ae-en/terms-of-use/
+              - button "Back"
+              - button "Apply Trade-in" [disabled]
+              - button "Close"
+        `,
+    LT: `
+            - dialog "Beveik baigta! Įveskite savo įrenginio IMEI numerį":
+              - heading "Beveik baigta! Įveskite savo įrenginio IMEI numerį" [level=1]
+              - text: Atpirkimas
+              - heading "Samsung Galaxy A12 128GB A125F" [level=2]
+              - text: Jūsų įrenginio vertė
+              - strong: "Galutinė nuolaida pagal „Keitimo programą“: 19.00 €"
+              - text: Vertė gali skirtis priklausomai nuo įrenginio modelio ir būklės. Taikomos akcijos taisyklės ir sąlygos.
+              - paragraph: Kur galiu rasti savo IMEI kodą?
+              - img
+              - paragraph
+              - paragraph: 1. variantas
+              - paragraph: Atidarykite telefono rinkiklį ir įveskite *#06#
+              - paragraph: 2. variantas
+              - paragraph: "IMEI kodą galite rasti: Nustatymai > Apie telefoną"
+              - paragraph: "'Įveskite IMEI arba serijos numerį"
+              - textbox "'IMEI kodas (15 skaitmenų)"
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Suprantu, kad šiame puslapyje nurodyta kaina yra tik informacinio pobūdžio, o faktinį įrangos įvertinimą atliks „Foxway OU“ ekspertai. Sutinku per artimiausias 7 (septynias) dienas išsiųsti savo seną įrenginį „Foxway OU“.
+                - link "Sutinku su „Foxway OU“ sutarties sąlygomis. *":
+                  - /url: https://www.samsung.com/lt/grazinimas/
+              - text: "*"
+              - checkbox
+              - paragraph: Patvirtinu, kad nufotografavau savo seno įrenginio priekinę ir galinę pusę. *
+              - text: "*"
+              - checkbox
+              - paragraph: Patvirtinu, kad „iCloud“ užraktas, „Samsung“ paskyra ar kitas debesijos užraktas niekada nebuvo pašalintas iš įrenginio. *
+              - paragraph: "Prieš išsiunčiant įrenginį: išsaugok tau svarbius failus ir nuotraukas, ištrink visus asmeninius duomenis, atkurk gamyklinius nustatymus („Factory Reset“) ir išimk SIM bei atminties kortelę."
+              - button "Atgal"
+              - button "Įtraukti į krepšelį" [disabled]
+              - button "Uždaryti"
+        `,
+    LV: `
+            - dialog "Vēl daži pēdējie soļi! Lūdzu, ievadi IMEI numuru":
+              - heading "Vēl daži pēdējie soļi! Lūdzu, ievadi IMEI numuru" [level=1]
+              - text: Atpirkums
+              - heading "Apple iPhone 16 Pro Max 256GB" [level=2]
+              - text: Nodotās ierīces vērtība
+              - strong: "Vērtība Atpirkšanas programmā: 570.00 €"
+              - text: "* Vērtība var mainīties atkarībā no modeļa un ierīces tehniskā stāvokļa. Tiek piemēroti akcijas noteikumi un nosacījumi."
+              - paragraph: Kur es varu atrast savas ierīces IMEI kodu?
+              - img
+              - paragraph
+              - paragraph: 1. variants
+              - paragraph: Atver zvanu logu un ievadi šo ciparu kombināciju *#06#
+              - paragraph: 2. variants
+              - paragraph: "IMEI kodu vari pārbaudīt lietotnē Iestatījumi: Iestatījumi > Vispārīgi > Par tālruni"
+              - paragraph: Ievadi IMEI numuru vai sērijas numuru
+              - textbox "IMEI numurs vai sērijas numurs"
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Es apzinos, ka norādītā cena šajā lapā ir tikai informatīva rakstura, un patiesais iekārtu novērtējums tiks nodrošināts pēc Foxway OÜ ekspertu vērtējuma. Tu arī piekrīti mums nosūtīt vecās iekārtas uz Foxway OÜ tuvāko 7 (septiņu) dienu laikā.
+                - link "Es piekrītu Foxway OÜ līguma nosacījumiem. *":
+                  - /url: https://www.samsung.com/lv/atpirkums
+              - text: "*"
+              - checkbox
+              - paragraph: Es apstiprinu, ka esmu nofotografējis vecās ierīces priekšpusi un aizmuguri. *
+              - text: "*"
+              - checkbox
+              - paragraph: Esmu deaktivizējis iOS, Samsung Activaion vai citus kontus. *
+              - paragraph: "Pirms ierīces nosūtīšanas: Izdzēs visus personīgos datus un atjauno ierīci rūpnīcas iestatījumos. Noņem SIM un atmiņas kartes. Ja nepieciešams, saglabā sev svarīgos failus un fotogrāfijas."
+              - button "Atpakaļ"
+              - button "Pievienot grozam" [disabled]
+              - button "Aizvērt"
+        `,
+    MX: `
+            - dialog "¡Casi listo! Por favor ingresa tu número de IMEI / Número de serie":
+              - heading "¡Casi listo! Por favor ingresa tu número de IMEI / Número de serie" [level=1]
+              - paragraph: Introduce el código IMEI (si tienes un dispositivo 3G/4G/5G) o el número de serie (si tienes un Smartwatch o Tableta)
+              - separator
+              - separator
+              - separator
+              - heading "| Xiaomi | REDMI NOTE 9S (6GB) | 128GB | White" [level=2]
+              - separator
+              - paragraph: Bonificación Galaxy Canje
+              - paragraph: "Descuento total: $1,853.00 Bonificación estimada: $1,853.00"
+              - text: "*El valor final de Galaxy Canje puede variar de la bonificación estimada. La bonificación será reembolsado en un periodo de hasta 20 días hábiles después de firmada la carta de sesión de derechos. Si el valor del bono de tu Dispositivo Electrónico Participante es mayor al precio del Equipo Nuevo, Samsung solo otorgará como bono el valor del Equipo Nuevo."
+              - paragraph: Ingressa tu número IMEI
+              - img
+              - paragraph: Encuentra tu número de IMEI
+              - paragraph:
+                - text: Método 1 Para poder encontrar el IMEI de tu dispositivo, puedes marcar en tu celular
+                - strong: "*#06#"
+                - text: y te proporcionará el IMEI
+              - paragraph: "Método 2 *Ingresa en tu celular a: Ajustes > Acerca del teléfono"
+              - paragraph: Digite su número de IMEI (15 dígitos)
+              - textbox "IMEI(15 dígitos)"
+              - paragraph: He leido y acepto los Términos y Condiciones del Galaxy Canje
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Al momento de la compra pagarás el Precio total de tu nuevo equipo Galaxy. Una vez valorado el dispositivo actual por nuestros especialistas, se concederá la bonificación correspondiente sujeta a tu aceptación. Dicha bonificación será pagada dentro de los 10 a 20 días hábiles posteriores (este término podrá variar de acuerdo a las políticas de uso de tu banco). ¿Necesitas ayuda? Para más detalles haga click en
+                - link "\"Galaxy Canje FAQ\"":
+                  - /url: https://www.samsung.com/mx/shop-faq/galaxy-trade-in/
+                - text: "y"
+                - link "\"Terminos y condiciones\"":
+                  - /url: https://www.samsung.com/mx/trade-in-legal
+              - paragraph:
+                - text: Al momento de la compra pagarás el Precio total de tu nuevo equipo Galaxy. Una vez valorado el dispositivo actual por nuestros especialistas, se concederá la bonificación correspondiente sujeta a tu aceptación. Dicha bonificación será pagada dentro de los 10 a 20 días hábiles posteriores (este término podrá variar de acuerdo a las políticas de uso de tu banco). ¿Necesitas ayuda? Para más detalles haga click en
+                - link "\"Galaxy Canje FAQ\"":
+                  - /url: https://www.samsung.com/mx/shop-faq/galaxy-trade-in/
+                - text: "y"
+                - link "\"Terminos y condiciones\"":
+                  - /url: https://www.samsung.com/mx/trade-in-legal
+              - button "Regresar"
+              - button "Continuar" [disabled]
+              - button "Cerrar"
+        `,
+    MY: `
+            - dialog "Your Trade-In Details":
+              - heading "Your Trade-In Details" [level=1]
+              - paragraph
+              - separator
+              - separator
+              - separator
+              - heading "Samsung | Galaxy S24 Ultra , 12GB / 1TB" [level=2]
+              - strong: Estimated trade-in value
+              - text: "(Your old device value: RM 175.00"
+              - paragraph: Your Old Device Value, this value may differ from estimated trade-in value and will be credited upon the collection/drop off of the used device.
+              - paragraph: Overtrade Bonus, discount will be reflected in cart upon checkout.
+              - paragraph: Help us to further validate your trade-in device
+              - paragraph: Enter IMEI number of your device (or if you have a Wi-Fi only device, enter the serial number)
+              - textbox
+              - img
+              - paragraph: How do I find my IMEI number?
+              - paragraph: Open your device's call screen and enter *#06# or look for the number in a general "About" section in settings
+              - paragraph: How do I find my serial number?
+              - paragraph: "Go to your device \"About\" settings or device packaging to locate the serial number. Please enter the serial number without any spaces or special characters (e.g. / , -, #, :, @, ~, ^)"
+              - heading "Confirm Terms & Conditions" [level=5]
+              - checkbox
+              - paragraph:
+                - text: By requesting to trade in your device, you agree to the terms of service listed in
+                - link "Samsung Mobile Online Trade-In Terms & Conditions.":
+                  - /url: https://www.samsung.com/my/trade-in/
+                - text: "*"
+              - checkbox
+              - paragraph:
+                - text: By submitting your order, you agree to the
+                - link "Terms & Conditions":
+                  - /url: https://www.samsung.com/my/shop-faq/service-and-warranty/what-are-the-terms-and-conditions/
+                - text: and the
+                - link "Privacy Policy":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/my/tnc/SDSM-E-Commerce-Privacy-Policy.pdf
+                - text: of Samsung SDS Malaysia Sdn Bhd. (COMPULSORY) *
+              - paragraph: "* Required field"
+              - paragraph:
+                - text: "*For East Malaysia Trade-in, only drop off option is available By requesting to trade in your device, you agree to the terms of service listed in"
+                - link "Samsung Mobile Online Trade-In Terms & Conditions.":
+                  - /url: https://www.samsung.com/my/trade-in/
+              - button "Back"
+              - button "Close"
+              - button "Close"
+        `,
+    NL: `
+            - dialog "Pas jouw inruilvoordeel toe":
+              - heading "Pas jouw inruilvoordeel toe" [level=1]
+              - text: Jouw inruilvoordeel Samsung Galaxy S23 256GB Jouw inruilvoordeel -€151,00 Voer het IMEI nummer van jouw toestel in
+              - textbox "IMEI nummer (15 cijfers)"
+              - img "Imei Option Image"
+              - paragraph: Hoe vind ik mijn IMEI nummer?
+              - paragraph
+              - paragraph
+              - paragraph: Optie 1
+              - paragraph:
+                - text: Voer de combinatie
+                - strong: "*#06#"
+                - text: in op je toestel
+              - paragraph: Optie 2
+              - paragraph: Ga naar instellingen > info telefoon
+              - heading "Algemene voorwaarden" [level=2]
+              - list:
+                - listitem:
+                  - text: "*"
+                  - checkbox
+                  - paragraph:
+                    - text: Ik heb de
+                    - link "Algemene voorwaarden":
+                      - /url: https://images.samsung.com/is/content/samsung/assets/nl/actievoorwaarden/Samsung_Inruil_NL_algemene_voorwaarden.pdf
+                    - text: van Samsung Inruil gelezen en ga ermee akkoord.
+              - text: "* Verplicht veld Indien je niet tijdig je oude toestel verstuurt, kunnen wij je nieuwe toestel blokkeren. Bekijk de algemene voorwaarden voor meer informatie. Wees erop attent dat je na het versturen van je oude toestel, deze niet meer kunt terugkrijgen."
+              - button "Terug"
+              - button "Doorgaan" [disabled]
+              - button "Afsluiten"
+        `,
+    NO: `
+            - dialog "Nesten ferdig! Legg inn IMEI-nummeret ditt":
+              - heading "Nesten ferdig! Legg inn IMEI-nummeret ditt" [level=1]
+              - text: Estimert innbytteverdi
+              - heading "Samsung | Samsung Galaxy A12 128GB A125F" [level=2]
+              - text: "Innbytterabatt Innbytteverdi: 202,00 kr (Bytteværdi) *Faktisk innbytterabatt kan avvike fra beregnet rabatt."
+              - paragraph: Hvordan finner jeg IMEI-nummeret?
+              - img
+              - paragraph: Skriv inn *#06# på telefonen for å se IMEI-nummeret.
+              - paragraph: Gå til Innstillinger > Generelt > Om telefonen for å se IMEI-nummeret.
+              - paragraph: Alternativ 1
+              - paragraph:
+                - text: Åpne enhetens anropsskjerm og skriv inn
+                - strong: "*#06#"
+              - paragraph: Alternativ 2
+              - paragraph: Finn IMEI-nummeret i Innstillinger > Generelt > Om telefonen
+              - separator
+              - text: Skriv inn IMEI-nummer eller serienummer
+              - textbox "Skriv inn IMEI-nummer eller serienummer":
+                - /placeholder: IMEI-nummer
+              - paragraph:
+                - text: Du vil motta en forhåndsbetalt returetikett sammen med din nye enhet. Bruk den til å sende inn din gamle enhet. Den må være hos oss innen 14 dager fra mottakelsen av din nye enhet, ellers kan vi ikke tilby deg innbytte-rabatten. *Samsung Electronics Nordic vil behandle de personopplysningene du oppgir for å kunne delta i innbytte (for eksempel IMEI-nummer). For mer informasjon, vennligst les
+                - link "her":
+                  - /url: https://www.samsung.com/no/info/privacy/
+                - text: .
+              - button "tilbake"
+              - button "Legg til rabatt" [disabled]
+              - button "Lukk"
+        `,
+    NZ: `
+            - dialog "Enter your IMEI/IMEI1 or Serial Number":
+              - heading "Enter your IMEI/IMEI1 or Serial Number" [level=1]
+              - separator
+              - separator
+              - separator
+              - text: Samsung | GALAXY S22 ULTRA 5G | 512GB
+              - separator
+              - text: "Estimated Trade-in Discount Total discount applied: $855.00 *Estimated Trade-in Discount may differ upon Device assessment"
+              - paragraph: How do I find my IMEI number?
+              - img
+              - paragraph: To find your IMEI/IMEI1 number?
+              - paragraph: "Android devices: Dial *#06# on your phone keypad, and use IMEI1 Apple devices: Dial *#06# on your phone keypad, and use IMEI"
+              - paragraph: To find your Serial Number?
+              - paragraph: "Android devices: Go to Settings > About Phone Apple devices: Go to Settings > General > About"
+              - paragraph: Enter your IMEI/IMEI1 or Serial Number
+              - textbox "Please enter your IMEI/IMEI1 or Serial Number"
+              - checkbox "* I confirm that the information I have provided regarding the IMEI/IMEI1 or Serial Number of the device I wish to trade in is accurate."
+              - text: "* I confirm that the information I have provided regarding the IMEI/IMEI1 or Serial Number of the device I wish to trade in is accurate."
+              - checkbox "* I understand that I must send my old device within seven days of receiving my New Samsung Device. I authorise Samsung to charge my payment card the Device non-return fee if failing to send it within the agreed period."
+              - text: "* I understand that I must send my old device within seven days of receiving my New Samsung Device. I authorise Samsung to charge my payment card the Device non-return fee if failing to send it within the agreed period."
+              - checkbox "* I have read & agreed to the full Trade-in Terms and Conditions."
+              - text: "* I have read & agreed to the full"
+              - link "Trade-in Terms and Conditions":
+                - /url: https://images.samsung.com/is/content/samsung/assets/nz/samsung-instant-trade-in-tncs/samsung_instant_trade_in_tncs.pdf
+              - text: .
+              - paragraph:
+                - text: "Please Note: Failure to provide accurate information regarding your Old Device may result in changes to the final trade-in value and corresponding discount you receive. You may be charged or credited with the difference between the estimated trade-in value and the fair market value of your Old Device once grading of your Old Device is confirmed by Assurant. Please refer to"
+                - link "Trade-in Terms and Conditions":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/nz/samsung-instant-trade-in-tncs/samsung_instant_trade_in_tncs.pdf
+                - text: . for details on applicable fees and charges.
+              - button "Back"
+              - button "Apply Trade-in" [disabled]
+              - button "Close"
+        `,
+    PE: `
+            - dialog "Casi listo, por favor ingresa tu número de IMEI":
+              - heading "Casi listo, por favor ingresa tu número de IMEI" [level=1]
+              - paragraph: Introduce el código IMEI (si tienes un dispositivo 3G/4G/5G) o el número de serie (si tienes un dispositivo WiFi)
+              - separator
+              - separator
+              - separator
+              - separator
+              - heading "Galaxy S25 | 256GB" [level=2]
+              - separator
+              - text: VALOR -S/ 1,100.00 El valor estimado podrá variar según la evaluación física del dispositivo. El valor será confirmado con el cliente y de estar de acuerdo, se le depositará el valor acordado en un plazo máximo de 20 días. De lo contrario, se le devolverá su equipo actual.
+              - paragraph: Por favor ingresa el número IMEI
+              - img
+              - paragraph: Cómo encontrar el número IMEI
+              - paragraph: "Método 2:"
+              - paragraph: "Ingrese en su celular a: Ajustes > Acerca del teléfono"
+              - paragraph
+              - paragraph
+              - paragraph
+              - text: Digite su número de IMEI (15 dígitos)
+              - textbox "IMEI(15 dígitos)"
+              - paragraph:
+                - text: Al momento de la compra pagarás el precio de tu nuevo producto. Cuando recibas tu nuevo producto, un asesor especializado de
+                - strong: Plan Canje Galaxy
+                - text: de nuestro proveedor oficial, te enviará un correo electrónico el cual deberás responder para iniciar el proceso. Luego del recojo de tu dispositivo actual, se realizará una evaluación física de tu dispositivo y se enviará una cotización final. Recibirás el valor aceptado en un plazo de 20 días hábiles.
+                - link "Aplican Términos y Condiciones":
+                  - /url: https://www.samsung.com/pe/trade-in-legal/
+              - button "Regresar"
+              - button "Continuar" [disabled]
+              - button "Cerrar"
+        `,
+    PH: `
+            - dialog "Enter your IMEI (or if you have a Wi-Fi-only device, enter the serial number)":
+              - heading "Enter your IMEI (or if you have a Wi-Fi-only device, enter the serial number)" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - heading "Find your IMEI Number" [level=3]
+              - img
+              - text: How to find it
+              - paragraph: Enter your IMEI Number
+              - textbox "IMEI Number(15 digit)"
+              - paragraph:
+                - text: Please note that additional payment (trade-in discount deduction) may be charged if the condition of your old device does not match your initial declaration. Refer to the
+                - link "trade-in device assessment guide here":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/ph/trade-in-terms/Trade-In-Device-Assessment-Guide_2024_52824.pdf
+                - text: .
+              - button "Back"
+              - button "Continue" [disabled]
+              - button "Close"
+        `,
+    PK: `
+            - dialog "Your estimated trade-in value is ready!":
+              - heading "Your estimated trade-in value is ready!" [level=1]
+              - paragraph: By applying the Trade-in to your purchase, you agree to the terms and conditions of the program.
+              - separator
+              - separator
+              - separator
+              - text: Phone Galaxy A55 5G (Official PTA)
+              - paragraph: Estimated Trade-in Value
+              - paragraph: "Total amount: ₨. 15,840.00"
+              - text: "*Actual trade-in value may differ from estimated trade-in value subject to physical valuation"
+              - paragraph: Enter IMEI number of your device
+              - textbox "IMEI Number (15 digits)"
+              - img
+              - paragraph: How do I find my IMEI number?
+              - paragraph: Dial *#06# to find your IMEI.
+              - paragraph: Go to Settings > About phone > Status > IMEI information
+              - paragraph: Option 1 Open your phone’s call screen and enter *#06#
+              - paragraph: Option 2 Look for the number in a general “About Phone” section in settings
+              - paragraph: Check Terms and Conditions
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: I have read and agree to the Samsung Online Trade-in
+                - link "Terms and Conditions":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/pk/terms-and-conditions/deals/SEPAK_736_Regen-Trade-In-TnCs.pdf
+                - text: .
+              - text: "*Required Field"
+              - paragraph: Samsung's Trade-In Partner reserves the right to cancel my order or revise my initial estimate in case the device does not conform to the actual conditions of the device I choose to mention at the time of order placement. In such a case, the decision of Samsung's Trade-In Partner will be the final and binding.
+              - paragraph:
+                - text: Only Samsung, Apple, Xiaomi and Infinix devices are available for trade-in. Please note that this is an estimated value and the final value will be given after device evaluation. If you are trading in an old Mobile, your estimate will be deducted from the new order's value and the balance amount will need to be paid in cash at the time of new device's delivery and old devices physical evaluation / collection. For more information on our trade-in process, read the full Samsung Online Trade-in
+                - link "T&C's":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/pk/terms-and-conditions/deals/SEPAK_736_Regen-Trade-In-TnCs.pdf
+                - text: .
+              - button "Back"
+              - button "Apply Trade-in" [disabled]
+              - button "Close"
+        `,
+    PL: `
+            - dialog "Super! Skończone. Sprawdź szacunkową wartość końcową w ramach programu Odkup!":
+              - heading "Super! Skończone. Sprawdź szacunkową wartość końcową w ramach programu Odkup!" [level=1]
+              - paragraph: Podsumowanie
+              - heading "Samsung | Samsung Galaxy Z Fold7 5G 512GB F966B" [level=2]
+              - text: "Szacowana wartość odkupu urządzenia Wartość w Programie Odkup: 2 637,00 zł (Końcowa wartość urządzenia zostanie potwierdzona drogą mailową)"
+              - heading "Wprowadź numer IMEI lub Numer Seryjny urządzenia" [level=3]
+              - img
+              - paragraph: Opcja 1
+              - paragraph: Wybierz na klawiaturze swojego urządzenia kod *#06#
+              - paragraph: Opcja 2
+              - paragraph: Przjedz do ustawień urządzenia i sprawdz sekcje zawierajace ogólne informację o produkcie
+              - paragraph: Jak znaleźć numer IMEI lub Serial Number
+              - textbox "Numer IMEI lub Numer seryjny"
+              - paragraph
+              - text: "*"
+              - checkbox
+              - text: Akceptuję
+              - link "regulamin":
+                - /url: https://images.samsung.com/is/content/samsung/assets/pl/regulaminy_2025/Regulamin_Programu_Odkup_Instant.pdf
+              - text: Programu Odkup i fakt, że proces odkupu jest obsługiwany przez firmę Foxway. *
+              - checkbox
+              - text: Akceptuję
+              - link "Regulaminu Programu „Program Odkup – Natychmiastowa korzyść":
+                - /url: https://images.samsung.com/is/content/samsung/assets/pl/regulaminy_2025/Regulamin_Regulaminu_Programu_Odkup_Natychmiastowa_korzysc.pdf
+              - text: i fakt, że płatność za zamówienie możliwa jest jedynie za pomocą karty kredytowej lub płatności ratalnej.Wartość Twojego urządzania może wynosić do 3 000 zł lub pokryć maksymalnie 50% wartości kupowanego urządzenia. * Pole obowiązkowe
+              - paragraph:
+                - paragraph:
+                  - text: "Po opłaceniu zamówienia otrzymasz instrukcję drogą mailową. Zostaniesz poinformowany gdzie i jak odesłać stare urządzenie, aby zostało poprawnie zweryfikowane. Kwoty podane w ramach programu Odkup są kwotami szacunkowymi. Wysokość finalnej wyceny jest zależna od faktycznego stanu urządzenia. Szczegółowe informacje na temat stanu urządzenia znajdziesz na stronie:"
+                  - link "http://odkup.samsung.pl/":
+                    - /url: http://odkup.samsung.pl/
+                  - text: "Korzystając z programu Odkup, akceptujesz regulamin usługi. Pełny regulamin:"
+                  - link "link":
+                    - /url: https://images.samsung.com/is/content/samsung/assets/pl/regulaminy_2025/Regulamin_Programu_Odkup_Instant.pdf
+              - button "Powrót"
+              - button "Zakończ" [disabled]
+              - button "Zamknij"
+        `,
+    SE: `
+            - dialog "Nästan klar! Vänligen skriv in ditt IMEI nummer":
+              - heading "Nästan klar! Vänligen skriv in ditt IMEI nummer" [level=1]
+              - text: Inbytesrabatt
+              - heading "Samsung | Samsung Galaxy Book 15 NP750XDA 15.6\" - Core i5-1135G7 / 8GB / 256GB SSD" [level=2]
+              - text: "Inbytesrabatt Inbytesvärde: 476,00 kr (Inbytesvärde) *Faktiska inbytesrabatten kan skilja sig från beräknad rabatt."
+              - paragraph: Hur hittar jag mitt IMEI-nummer?
+              - img
+              - paragraph: Skriv *#06# på din telefon för att ta fram IMEI-nummer.
+              - paragraph: Gå till Inställningar > Allmänt > Om telefonen för att se IMEI-nummer.
+              - paragraph: Alternativ 1
+              - paragraph:
+                - text: Öppna din enhets samtalsskärm och ange
+                - strong: "*#06#"
+              - paragraph: Alternativ 2
+              - paragraph: Hitta IMEI-numret i Inställningar > Allmänt > Om telefonen
+              - separator
+              - text: Skriv inn IMEI-nummer eller serienummer
+              - textbox "Skriv inn IMEI-nummer eller serienummer":
+                - /placeholder: IMEI-nummer eller serienummer
+              - button "Clear"
+              - paragraph:
+                - text: Du kommer att få en förbetald returetikett tillsammans med din nya enhet, använd den för att skicka in din gamla enhet. Den behöver vara oss tillhanda inom 14 dagar från mottagandet av din nya enhet. Packa inbytesenehten väl. Använd gärna emballaget du får din nya enhet i, men behåll originalförpackningen som du behöver om du vill utnyttja din returrätt. *Samsung Electronics Nordic kommer att behandla de personuppgifter som du fyller i för att ta del av inbyte (t.ex. IMEI nummer). För mer information, vänligen läs
+                - link "här":
+                  - /url: https://www.samsung.com/se/info/privacy/
+                - text: .
+              - button "Gå tillbaka"
+              - button "Fortsätt" [disabled]
+              - button "Stäng"
+        `,
+    SI: `
+            - dialog "Vnesite IMEI ali serijsko številko":
+              - heading "Vnesite IMEI ali serijsko številko" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - text: S temi podatki boste lahko izvedeli ocenjeno vrednost. Po oceni naprave boste prejeli končno oceno.
+              - heading "Mobilni telefoni Samsung Samsung Galaxy A01 16GB A015F" [level=2]
+              - separator
+              - paragraph: Vrednost odkupa
+              - paragraph: 9,00 €
+              - text: "* Ne pozabite, da se lahko končna ocena naprave, ki jo naredi podjetje Foxway, razlikuje od ocenjene vrednosti. Ko podjetje prejme napravo in jo njihova ekipa ocenjuje, vas bodo kontaktirali in vam sporočili končno oceno."
+              - paragraph: Kako poiskati napravo?
+              - img
+              - paragraph: Če ima vaša naprava mobilno povezavo (5G/4G/3G), napišite *#06# in IMEI številka se bo pojavila na zaslonu.
+              - paragraph: Vnesite številko IMEI svoje naprave
+              - textbox "Številka IMEI (15 števk)"
+              - paragraph: Ne moremo vam zaračunati stroškov, če nam svojih naprav ne pošljete v določenem času. Za več informacij preberite celotne pogoje in pogoje zamenjave za Samsung Shop Online. Vaše osebne podatke bomo uporabljali v skladu z našo politiko zasebnosti.
+              - button "Nazaj"
+              - button "Nadaljuj" [disabled]
+              - button "Zapri"
+        `,
+    SK: `
+            - dialog "Takmer hotovo! Zadaj číslo IMEI":
+              - heading "Takmer hotovo! Zadaj číslo IMEI" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - text: Trade-in
+              - heading "Apple iPhone 16 Pro Max 1TB" [level=2]
+              - separator
+              - text: "Trade In Zľava Celková hodnota v rámci programu Trade-in : 627,00 € *Skutočná hodnota pri ďalšom predaji sa môže líšiť od odhadovanej sumy"
+              - paragraph: Kde nájdem svoj kód IMEI?
+              - img
+              - paragraph
+              - paragraph: Možnosť 1
+              - paragraph: Otvor obrazovku volania zariadenia a zadaj *#06#
+              - paragraph: Možnosť 2
+              - paragraph: Kód IMEI si môžeš skontrolovať v aplikácii Nastavenia v časti Nastavenia > Všeobecné > O telefóne.
+              - paragraph: Zadaj číslo IMEI alebo sériové číslo
+              - textbox "IMEI (15 znakov)"
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Upozorňujeme, že spoločnosť Samsung Electronics Czech and Slovak, s.r.o. spracúva osobné údaje, ktoré vyplníš, keď chceš využiť program Kúp nové, zaplať starým, a to vrátane čísla IMEI. Viac informácií nájdeš podľa tebou zvoleného programu v pravidlách Programu
+                - link "Okamžitá výhoda":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/sk/terms/Pravidla-Trade-in_SK_OKAMZITA-ZLAVA.pdf
+                - text: a v pravidlách Programu
+                - link "Prevod na účet":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/sk/terms/Clean_TradeIn_cashback_SK_cervenec_s_bonusem_prevod_na_ucetrev2MS.pdf
+                - text: a v
+                - link "Informácii o spracúvaní osobných údajov":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/sk/terms/INFORMACIA-O-SPRACUVANI-OSOBNYCH-UDAJOV-Trade-in-eshop.pdf
+              - paragraph: "*Povinné pole"
+              - paragraph: Upozorňujeme, tvoje staré zariadenie musíme dostať do 20 dní od prijatia tvojho nového telefónu, ak zvolíš Program Prevod na účet, pokiaľ zvolíš Program Okamžitá výhoda, musíš svoje staré zariadenie odoslať Foxway v priebehu 3 pracovných dní od prijatia nového telefónu. V opačnom prípade nebudú dodržané pravidlá akcie Trade-in a v krajnom prípade bude váš nový telefón zablokovaný systémom Knox Guard. Viac informácií nájdeš tu Podmienky akcie *Spoločnosť Samsung Electronics Czech and Slovak, s.r.o. spracúva osobné údaje, ktoré si poskytol na dokončenie výmeny (napr. kód IMEI). Podmienky akcie a informácie o spracovaní osobných údajov. Viac v Informácii o spracúvaní osobných údajov
+              - button "Späť"
+              - button "Pridať Trade-in" [disabled]
+              - button "Zavrieť"
+        `,
+    TR: `
+            - dialog "Değişim kampanyası":
+              - heading "Değişim kampanyası" [level=1]
+              - separator
+              - separator
+              - separator
+              - heading "Eski cihazınızın tahmini teklifi" [level=2]
+              - text: "Samsung Galaxy Z Fold6 1 TB Tahmini teklifiniz: 42.500,00 TL"
+              - paragraph: Nihai teklif, değerlendirme süreçleri sonrası tarafınıza iletilir
+              - strong: Eski cihazınızın nihai tutarı yeni Galaxy cihazınızın satın alım tutarından yüksektir. Değişim kampanyası kapsamında siparişinizi tamamlayabilmeniz için 1 TL tutarında ödeme yapmanız gerekmektedir.
+              - separator
+              - heading "IMEI / seri numaramı nasıl bulurum?" [level=2]
+              - list:
+                - listitem:
+                  - article:
+                    - heading "1. IMEI numaranız için:" [level=3]
+                    - paragraph: Sağ tarafta gösterildiği gibi *#06# numarasını arayarak cihazınızın IMEI numarasını kolayca öğrenebilirsiniz.
+                - listitem:
+                  - article:
+                    - heading "2. Seri numaranız için:" [level=3]
+                    - paragraph: Ayarlar > Hakkında bölümünden seri numaranızı öğrenebilirsiniz.
+              - text: IMEI veya Seri Numarası
+              - textbox "IMEI veya Seri Numarası":
+                - /placeholder: Lütfen IMEI veya seri numaranızı girin.
+              - img "IMEI / Seri Option 1 Screen Guide"
+              - separator
+              - heading [level=2]
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - link "Kapıda değişim kampanyası koşullarını":
+                  - /url: https://www.samsung.com/tr/degisim-kampanyasi-kosullari/
+                - text: okudum ve onaylıyorum, cihazım belirttiğim koşulları karşılıyor.
+              - text: "*Zorunlu alan"
+              - paragraph:
+                - text: Tüm sorularınız için
+                - link "WhatsApp destek hattımıza":
+                  - /url: https://wa.me/908506447711
+                - text: 7/24 ulaşabilirsiniz. İş ortağımızın belirleyeceği eski cihazınızın nihai tutarı, cihazın özelliklerine ve gerçek durumuna bağlı olarak belirlenecektir. Devam etmeden önce,
+                - link "Değişim Kampanyası koşullarını":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/tr/terms-and-conditions/Kapida_Degisim_Kampanyasi_Legalson.pdf
+                - text: inceleyin. Eski cihazınızın değerlendirilmesi sonucunda beyan edilen cihaz koşullarından farklı bir tutar oluşması durumunda aradaki fark tarafınızıdan tahsil edilecektir. Siparişlerin iptal/iade olması veya cihazın 2.000 TL altında değerlenmesi durumunda ek ödeme kampanyasından yararlanılmayacaktır. Yedekleme detayları için
+                - link "tıklayın":
+                  - /url: https://www.samsung.com/tr/offer/mobile-trade-in/
+                - text: .
+              - button "Vazgeç"
+              - button "Devam" [disabled]
+              - button "Kapat"
+        `,
+    TW: `
+            - dialog "請輸入您的 IMEI 號碼並確認以下舊換新服務的條件與條款":
+              - heading "請輸入您的 IMEI 號碼並確認以下舊換新服務的條件與條款" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - heading "Galaxy Z Fold7 (1024GB，SM-F9660)" [level=2]
+              - separator
+              - paragraph: 折合價值
+              - paragraph: NT$18,900
+              - paragraph: "*預估折抵金額僅為預估值，實際折抵金額以回收後最終判定為準。"
+              - text: (新機猶豫期後，舊機將直送至合作舊換新夥伴-台灣美迅進行實體裝置檢測。舊機裝置檢測後若舊機符合回收標準，則完成本次舊換新專案，不另行通知；不符合者，將通知對已折抵之差額進行扣款。) 詳細內容請見
+              - link "活動辦法":
+                - /url: https://www.samsung.com/tw/trade-in/#faqs
+              - paragraph: 查找您的IMEI號碼
+              - img
+              - paragraph: 方法1
+              - paragraph: 手機IMEI碼查詢：1. 手機輸入「*#06#」2. 安卓(Android)系統：進入「設定→關於→狀態→IMEI」3. iOS系統：進入「設定→一般→關於本機」
+              - paragraph: 方法2
+              - paragraph: 請查看手機包裝內容物手機S/N碼查詢：1. 安卓(Android)系統：進入「設定→關於→狀態→序號」2. iOS系統：進入「設定→一般→關於本機」3. 請查看手機包裝內容物
+              - paragraph: IMEI/Serial number
+              - textbox "IMEI號碼"
+              - paragraph:
+                - text: 本服務中關於舊機折抵之金額，以台灣三星電子之合作廠商(美迅)之最終檢測結果為準。 本服務消費者登錄資料之目的係作為確認身份，以便進行舊機折抵，消費者同意台灣三星電子得使用登錄資料寄發本服務相關資訊。消費者於參與本服務之同時，即同意接受本服務之服務辦法與注意事項之規範。如有違反，台灣三星電子得取消其參加資格並請求損害賠償。如有任何不可歸責於台灣三星電子之事由，而使消費者所寄出或登錄之資料有遲延、遺失、錯誤、無法辨識或毀損之情況，台灣三星電子不負任何法律責任。台灣三星電子保留本服務最終解釋權與隨時修改或終止本服務之權利。 *最高回饋優惠係指指定機型/活動加碼等優惠條件且符合回收標準之舊機可享有之折抵金額，實際折抵金額以回收後最終判定為準。
+                - link "回收裝置檢測標準範例":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/tw/downloads/samsung_tradein_standards_guide_202312.pdf?ga=2.207899602.1160743694.1718870731-17958979.1708329371
+              - button "返回"
+              - button "繼續" [disabled]
+              - button "關閉"
+        `,
+    UK: `
+            - dialog "Add your trade-in discount":
+              - heading "Add your trade-in discount" [level=1]
+              - text: The Trade In value for this device exceeds the minimum value of items being purchased. Please adjust the Trade In item otherwise the item may be removed automatically in cart to proceed purchase.
+              - heading "Trade In Discount" [level=2]
+              - text: Galaxy S23 Ultra -£620.00
+              - heading "How do I find my IMEI number" [level=2]
+              - list:
+                - listitem:
+                  - article:
+                    - heading "Option 1" [level=3]
+                    - paragraph: Open your phone's call screen and enter *#06#
+                - listitem:
+                  - article:
+                    - heading "Option 2" [level=3]
+                    - paragraph: Look for the number in the general "About Phone" section in settings
+              - text: Enter IMEI number of your device
+              - textbox "Enter IMEI number of your device":
+                - /placeholder: IMEI Number (15 digits)
+              - img "IMEI Option 1 Screen Guide"
+              - list:
+                - listitem:
+                  - checkbox
+                  - paragraph:
+                    - text: I have read & agreed to
+                    - link "Samsung Shop Online trade in T&Cs":
+                      - /url: https://images.samsung.com/is/content/samsung/assets/uk/trade-in/TRADE_IN_TERMS_ALL_PRODUCTS_SAMSUNG_SHOP_ONLINE_050723_250723.pdf
+                    - text: "|"
+                    - link "Student/EPP trade-in T&Cs":
+                      - /url: https://images.samsung.com/is/content/samsung/assets/uk/trade-in/TRADE_IN_TERMS_ALL_PRODUCTS_STUDENT_EMPLOYEE_PURCHASE_PORTAL_050723.pdf
+                    - text: "|"
+                    - link "Business trade-in T&Cs":
+                      - /url: https://stg-images.samsung.com/is/content/samsung/assets/uk/trade-in/terms/Samsung-Business-trade-in-terms-and-conditons.pdf
+                    - text: and my device meets the conditions as described in the previous stage. Please note that should you fail to provide your trade-in device to us within the agreed period, we reserve the right to remotely disable your new device. Unfortunately Trade-In cannot be combined with PayPal Checkout. PayPal Credit is still available.
+              - text: Please note that charges may apply if you fail to send us your device within the specified timescales. Read the full
+              - link "Samsung Shop Online trade-in T&Cs":
+                - /url: https://www.samsung.com/uk/online-shop-privacy-policy/
+              - text: "|"
+              - link "Student/EPP trade-in T&Cs":
+                - /url: https://www.samsung.com/uk/online-shop-privacy-policy/
+              - text: for more information. We will use your personal data in accordance with our
+              - link "Privacy Policy":
+                - /url: https://www.samsung.com/uk/online-shop-privacy-policy/
+              - text: .
+              - button "Back"
+              - button "Add Discount" [disabled]
+              - button "Close"
+        `,
   }
 }

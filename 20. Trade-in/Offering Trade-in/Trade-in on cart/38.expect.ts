@@ -381,5 +381,42 @@ export default {
           - button "Add Trade in your old device"
         - text: Trade-in product
     `,
+    IN: `
+        - img "Exchange Offer"
+        - heading "Exchange Offer" [level=3]
+        - text: Trade in your old device & receive instant discount on your order
+        - button "Learn more"
+        - button "Exchange Offer"
+    `,
+    ES: `
+        - img "Samsung Entrega y Estrena"
+        - heading "Samsung Entrega y Estrena Añadir Samsung Entrega y Estrena" [level=3]:
+          - text: Samsung Entrega y Estrena
+          - button "Añadir Samsung Entrega y Estrena"
+        - text: Ahorra entregando tu antiguo dispositivo *Si necesita ayuda, puede hablar con uno de nuestros agentes
+    `,
+    PH: `
+        - img "Trade-In"
+        - heading "Trade-In service-item-title-tooltip Trade-In" [level=3]:
+          - text: Trade-In
+          - img "service-item-title-tooltip":
+            - img
+          - button "Trade-In"
+        - text: Add trade-in & get extra discount for your order
+    `,
+    UK: `
+        - img "Trade In"
+        - heading "Trade In Add Trade In" [level=3]:
+          - text: Trade In
+          - button "Add Trade In"
+        - text: Trade in your old device for an instant discount of up to
+    `,
+    VN: `
+        - img "THU CŨ ĐỔI MỚI"
+        - heading "THU CŨ ĐỔI MỚI Tham gia THU CŨ ĐỔI MỚI" [level=3]:
+          - text: THU CŨ ĐỔI MỚI
+          - button "Tham gia THU CŨ ĐỔI MỚI"
+        - text: Áp dụng đồng thời nhiều thiết bị từ các thương hiệu và sản phẩm khác nhau, kể cả thiết bị vỡ màn hình
+    `,
   },
 }

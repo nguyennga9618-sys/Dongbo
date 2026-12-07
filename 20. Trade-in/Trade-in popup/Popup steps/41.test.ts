@@ -1,7 +1,6 @@
 import path from 'path';
 import { test, expect } from 'fixtures';
 import product from 'product';
-import { addExpect, isMissingExpect } from 'expect-file';
 import { allSitesExclude } from 'sites';
 
 const title = 'Verify able to select "Trade-in Device selection" on Cart page';

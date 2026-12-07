@@ -87,7 +87,7 @@ export class PriceCollection {
 
     async changePrice(
         pk: string,
-        price: string | number,
+        newPrice: string | number,
         options: {
             currency?: string;
             unit?: string;
@@ -106,8 +106,8 @@ export class PriceCollection {
         const setMinqtd = minqtd != undefined ? `priceRow.setMinqtd(${Number(minqtd)})` : '';
         const setType = type ? `priceRow.setPriceType(enumerationService.getEnumerationValue('PriceType', ${quote(type, 'type')}))` : '';
         const setUg = userGroup ? `priceRow.setUg(userService.getUserGroupForUID(${quote(userGroup, 'userGroup')}))` : '';
-        const setStart = startDate === undefined ? '' : startDate == null ? 'priceRow.setStartTime(null)' : `priceRow.setStartTime(new Date(${new Date(startDate).getTime()}L))`;
-        const setEnd = endDate === undefined ? '' : endDate == null ? 'priceRow.setEndTime(null)' : `priceRow.setEndTime(new Date(${new Date(endDate).getTime()}L))`;
+        const setStart = startDate == undefined ? '' : startDate == null ? 'priceRow.setStartTime(null)' : `priceRow.setStartTime(new Date(${new Date(startDate).getTime()}L))`;
+        const setEnd = endDate == undefined ? '' : endDate == null ? 'priceRow.setEndTime(null)' : `priceRow.setEndTime(new Date(${new Date(endDate).getTime()}L))`;
 
         const result = await this.hac.executeGroovy(`
             import de.hybris.platform.core.PK
@@ -129,7 +129,7 @@ export class PriceCollection {
                     endDate  : priceRow.endTime?.toInstant()?.toString(),
                     userGroup: priceRow.ug?.uid?.toString()
                 ]
-                priceRow.setPrice(${Number(price)}d)
+                priceRow.setPrice(${Number(newPrice)}d)
                 ${setCurrency}
                 ${setUnit}
                 ${setNet}
@@ -157,6 +157,90 @@ export class PriceCollection {
                 updated: updated,
                 before : before,
                 after  : after
+            ])
+        `, true);
+        return JSON.parse(result);
+    }
+
+    /**
+     * Delete one PriceRow by pk.
+     * Call getPrice(sku, catalog, version) first, then use the pk from that result.
+     * Removes the row only when the pk is a PriceRow.
+     * Returns { removed: boolean, data } for that row.
+     */
+    async removePrice(pk: string) {
+        const result = await this.hac.executeGroovy(`
+            import de.hybris.platform.core.PK
+            import de.hybris.platform.europe1.model.PriceRowModel
+            import groovy.json.JsonOutput
+            def item = modelService.get(PK.parse(${quote(pk, 'pk')}))
+            def removed = false
+            def data = [:]
+            if (item instanceof PriceRowModel) {
+                def priceRow = item
+                data = [
+                    pk       : priceRow.pk?.toString(),
+                    sku      : priceRow.product?.code?.toString(),
+                    catalog  : priceRow.product?.catalogVersion?.catalog?.id?.toString(),
+                    version  : priceRow.product?.catalogVersion?.version?.toString(),
+                    price    : priceRow.price?.toString(),
+                    currency : priceRow.currency?.isocode?.toString(),
+                    unit     : priceRow.unit?.code?.toString(),
+                    net      : priceRow.net as boolean,
+                    minqtd   : priceRow.minqtd as int,
+                    type     : priceRow.priceType?.code?.toString(),
+                    startDate: priceRow.startTime?.toInstant()?.toString(),
+                    endDate  : priceRow.endTime?.toInstant()?.toString(),
+                    userGroup: priceRow.ug?.uid?.toString()
+                ]
+                modelService.remove(priceRow)
+                removed = true
+            }
+            JsonOutput.toJson([
+                removed: removed,
+                data   : data
+            ])
+        `, true);
+        return JSON.parse(result);
+    }
+
+    /**
+     * Delete every PriceRow of one price type.
+     * Arguments: sku, catalog, version, and type (RRP, SPECIAL, ...).
+     * Call getPrice first if you need to see which rows match before deleting.
+     * Rows with a different price type are left in place.
+     * Returns { removed: number, data: rows }.
+     */
+    async removePriceByType(sku: string, catalog: string, version: CatalogVersion, type: PriceType) {
+        const result = await this.hac.executeGroovy(`
+            import de.hybris.platform.servicelayer.search.FlexibleSearchQuery
+            import groovy.json.JsonOutput
+            def q = new FlexibleSearchQuery('''${this.query(sku, { catalog, version })}''')
+            def rows = flexibleSearchService.search(q).result.findAll { pr ->
+                pr.priceType?.code?.toString() == ${quote(type, 'type')}
+            }
+            def data = rows.collect { priceRow ->
+                def row = [
+                    pk       : priceRow.pk?.toString(),
+                    sku      : priceRow.product?.code?.toString(),
+                    catalog  : priceRow.product?.catalogVersion?.catalog?.id?.toString(),
+                    version  : priceRow.product?.catalogVersion?.version?.toString(),
+                    price    : priceRow.price?.toString(),
+                    currency : priceRow.currency?.isocode?.toString(),
+                    unit     : priceRow.unit?.code?.toString(),
+                    net      : priceRow.net as boolean,
+                    minqtd   : priceRow.minqtd as int,
+                    type     : priceRow.priceType?.code?.toString(),
+                    startDate: priceRow.startTime?.toInstant()?.toString(),
+                    endDate  : priceRow.endTime?.toInstant()?.toString(),
+                    userGroup: priceRow.ug?.uid?.toString()
+                ]
+                modelService.remove(priceRow)
+                row
+            }
+            JsonOutput.toJson([
+                removed: data.size(),
+                data   : data
             ])
         `, true);
         return JSON.parse(result);

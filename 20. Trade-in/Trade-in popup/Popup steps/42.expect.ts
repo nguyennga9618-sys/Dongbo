@@ -1511,5 +1511,178 @@ export default {
               - button "Continue"
               - button "Close"
         `,
+        CH_FR: `
+            - 'dialog "Dernière étape : ton appareil est-il en bon état ?"':
+              - 'heading "Dernière étape : ton appareil est-il en bon état ?" [level=1]'
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph: L'écran fonctionne parfaitement et ne présente aucun défaut technique*
+              - radiogroup:
+                - radio "Oui"
+                - text: Oui
+                - radio "Non"
+                - text: Non
+              - paragraph: L'appareil est en excellent état et ne présente aucune trace d'usure.
+              - radiogroup:
+                - radio "Oui"
+                - text: Oui
+                - radio "Non"
+                - text: Non
+              - paragraph: La capacité de la batterie est bonne ou d'au moins 85 %.
+              - radiogroup:
+                - radio "Oui"
+                - text: Oui
+                - radio "Non"
+                - text: Non
+              - paragraph: "* Pour tous les défauts fonctionnels de l'ancien appareil, la déduction dépend des possibilités de réparation du fabricant concerné et est calculée et déduite selon les conditions internes de Recommerce AG."
+              - paragraph: "Conditions :"
+              - paragraph:
+                - text: Le montant d'échange indiqué pour ton appareil Samsung n'est qu'une estimation provisoire et peut varier en fonction de l'état réel de l'appareil. Le montant d'échange définitif sera déterminé par notre partenaire Trade-In Recommerce AG après examen de l'appareil et te sera communiqué. L'achat de ton appareil et le déroulement du Trade-In sont effectués par notre partenaire Recommerce AG conformément à ses
+                - link "Conditions générales":
+                  - /url: https://www.vendre.ch/aide/conditions-generales
+                - text: de vente. Le montant provisoire de l'échange est temporairement bloqué sur ta carte de crédit lors de la conclusion du contrat. Si l'appareil ne parvient pas à Recommerce AG dans les 14 jours ou si le montant définitif de l'échange est inférieur, nous nous réservons le droit de débiter ultérieurement la différence sur ta carte de crédit
+              - button "Retour"
+              - button "CONTINUER" [disabled]
+              - button "Fermer"
+        `,
+        CH: `
+            - 'dialog "Letzter Schritt: Ist dein Gerät in gutem Zustand?"':
+              - 'heading "Letzter Schritt: Ist dein Gerät in gutem Zustand?" [level=1]'
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph: Das Display funktioniert einwandfrei und weist keinen technischen Defekt auf*
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nein"
+                - text: Nein
+              - paragraph: Das Gerät ist in einem sehr gepflegten Zustand und hat keine Gebrauchsspuren
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nein"
+                - text: Nein
+              - paragraph: Die Batteriekapazität ist gut oder mindestens 85%.
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nein"
+                - text: Nein
+              - paragraph: "* Bei allen funktionalen Defekten des Altgerätes richtet sich der Abzug nach den jeweiligen Reparaturmöglichkeiten der jeweiligen Hersteller und wird zu internen Konditionen von Recommerce AG berechnet und abgezogen."
+              - paragraph: "Bedingungen:"
+              - paragraph:
+                - text: Der angegebene Eintauschbetrag für dein Samsung Gerät ist nur ein vorläufiger Schätzwert und kann je nach tatsächlichem Zustand des Gerätes abweichen. Der definitive Eintauschbetrag wird von unserem Trade-In Partner Recommerce AG nach Prüfung des Gerätes ermittelt und dir mitgeteilt. Der Ankauf deines Gerätes und die Abwicklung des Trade-In erfolgen durch unseren Partner Recommerce AG gemäss dessen
+                - link "Allgemeinen Geschäftsbedingungen":
+                  - /url: https://www.verkaufen.ch/hilfe/agb
+                - text: . Der vorläufige Eintauschbetrag wird bei Vertragsabschluss auf deiner Kreditkarte vorübergehend blockiert. Sollte das Gerät nicht innerhalb von 14 Tagen bei Recommerce AG eintreffen oder der definitive Eintauschbetrag tiefer sein, behalten wir uns vor, den Differenzbetrag nachträglich von deiner Kreditkarte abzubuchen.
+              - button "Zurück"
+              - button "FORTFAHREN" [disabled]
+              - button "Schliessen"
+        `,
+        KW: `
+            - dialog "Last step, is your device in good condition?":
+              - heading "Last step, is your device in good condition?" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: What is your device condition
+              - radiogroup:
+                - radio "Flawless Tooltip"
+                - text: Flawless Tooltip
+                - radio "Average Tooltip"
+                - text: Average Tooltip
+                - radio "Broken But Working Tooltip"
+                - text: Broken But Working Tooltip
+              - paragraph:
+                - text: Please note that this is an estimated value and the final value will be given after device evaluation. If you are trading in an old Mobile, Tablet or Wearable, you will be paid in cash. For more information on our trade-in process, read the full
+                - link "Samsung Online Trade-in T&C's":
+                  - /url: https://kw.samsungtradein.ae/ae-en/terms-of-use/
+              - button "Back"
+              - button "Next" [disabled]
+              - button "Close"
+        `,
+        PH: `
+            - dialog "Last step! Tell us the condition of your device.":
+              - heading "Last step! Tell us the condition of your device." [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph: 01 Can the device power on & off and can it hold charge?
+              - radiogroup:
+                - radio "Yes"
+                - text: "Yes"
+                - radio "No"
+                - text: "No"
+              - text: Tooltip
+              - paragraph: "02 Does the device have any of the following screen issues: loose or no display, shadows, dead pixels, burn or discoloration?"
+              - radiogroup:
+                - radio "Yes"
+                - text: "Yes"
+                - radio "No"
+                - text: "No"
+              - text: Tooltip
+              - paragraph: 03 Does the device have any cracks (front and back)?
+              - radiogroup:
+                - radio "Yes"
+                - text: "Yes"
+                - radio "No"
+                - text: "No"
+              - text: Tooltip
+              - paragraph: 04 Does the device have screen burn or dead pixel?
+              - radiogroup:
+                - radio "Yes"
+                - text: "Yes"
+                - radio "No"
+                - text: "No"
+              - text: Tooltip
+              - paragraph: 05 Is the microphone and speaker working properly?
+              - radiogroup:
+                - radio "Yes"
+                - text: "Yes"
+                - radio "No"
+                - text: "No"
+              - text: Tooltip
+              - paragraph: 06 Are the side buttons (e.g. volume, power) functioning properly?
+              - radiogroup:
+                - radio "Yes"
+                - text: "Yes"
+                - radio "No"
+                - text: "No"
+              - text: Tooltip
+              - paragraph: 07 Are the front & rear cameras on the device fully functional?
+              - radiogroup:
+                - radio "Yes"
+                - text: "Yes"
+                - radio "No"
+                - text: "No"
+              - text: Tooltip
+              - paragraph: 08 Is the battery swollen or bloated? (For Android only)
+              - radiogroup:
+                - radio "Yes"
+                - text: "Yes"
+                - radio "No"
+                - text: "No"
+              - text: Tooltip
+              - paragraph: 09 Is your phone currently locked to a specific network provider?
+              - radiogroup:
+                - radio "Yes"
+                - text: "Yes"
+                - radio "No"
+                - text: "No"
+              - text: Tooltip
+              - paragraph:
+                - text: Please note that additional payment (trade-in discount deduction) may be charged if the condition of your old device does not match your initial declaration. Refer to the
+                - link "trade-in device assessment guide here":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/ph/trade-in-terms/Trade-In-Device-Assessment-Guide_2024_52824.pdf
+                - text: .
+              - button "Back"
+              - button "Continue" [disabled]
+              - button "Close"
+        `,
     }
 }
