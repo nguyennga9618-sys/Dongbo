@@ -1,0 +1,33 @@
+export default {
+    category: {
+        AE: 'phone',
+        BE: 'phone',
+        CA_FR: 'phone',
+        CL: 'phone',
+        CO: 'phone',
+        DE: 'phone',
+        ES: 'phone',
+        FR: 'phone',
+        GB: 'phone',
+        IT: 'phone',
+        JP: 'phone',
+        KR: 'phone',
+        MX: 'phone',
+        MY: 'phone',
+        NL: 'phone',
+        NO: 'phone',
+        PH: 'phone',
+        PL: 'phone',
+        PT: 'phone',
+        RU: 'phone',
+        SA: 'phone',
+        SG: 'phone',
+        TR: 'phone',
+        TW: 'phone',
+        US: 'phone',
+        ZA: 'phone',
+    },
+    imeiSuccessMessage: {
+        AE: `Correct`,
+    }
+}

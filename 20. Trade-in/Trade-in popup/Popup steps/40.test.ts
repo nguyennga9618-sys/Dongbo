@@ -1,41 +1,46 @@
 import { test, expect } from 'fixtures';
 import path from 'path';
 import product from 'product';
-import { allSites } from 'sites';
+import { allSitesExclude } from 'sites';
 
-const title = 'Verify Trade-in section layout on cart page by default';
+const title = 'Verify "Trade-in Device selection" popup on Cart page';
 
 // Author: nga.nguyen@wisewires.com
 
-for (const site of allSites) {
+const excludedSites = ['BH', 'BH_AR', 'EG', 'IQ_AR', 'IQ_KU', 'JO', 'JO_AR', 'MA', 'OM', 'OM_AR', 'QA', 'QA_AR', 'RU', 'ZA'];
+
+for (const site of allSitesExclude(...excludedSites)) {
     test.describe(title, () => {
         test.use({ site });
-        test.use({ workingDir: path.join(__dirname, '../../../Data', site) });
+        test.use({ workingDir: path.join(process.cwd(), 'tests', 'Data', site) });
         test.use({ product: product.any.tradeIn.canBuy });
 
-        test.beforeEach(async ({ context, page, cart }) => {
+        test.beforeEach(async ({ context, page, cart, capture }) => {
             // - Test data:
-            // + Trade-in service is available for product
-
-            // '- Pre-condition:
-            // + Cat with eligible product
-        });
-
-        test(site, { tag: `@${site}` }, async ({ context, page, cart, expects, capture }) => {
+            // + Trade -in service is available for product
             const product = context.product!;
 
-            // 1. Navigate to cart page
+            // - Pre - condition:
+            // + "Trade-in Device selection" popup is opened
             await page.goto(context.cartURL);
             await cart.addToCart(product);
             await expect(cart).containSKU(product.sku);
+            await expect(cart.cartItem(product.sku).addTradeInBtn).toBeVisible();
+            await cart.cartItem(product.sku).addTradeInBtn.click();
+            await expect(cart.tradeIn.modal).toBeVisible();
+            await cart.tradeIn.process({}, { skipDeviceSelection: true });
+            await capture('Trade-in Device popup is opened', cart.main);
+        });
 
-            // 2. Verify Trade-in section under product
-            await expect(cart.cartItem(product.sku).tradeIn.section).toBeVisible();
+        test(site, { tag: `@${site}` }, async ({ context, page, cart, expects, capture }) => {
 
-            // 2. Trade -in section is shown correctly
-            //  Detail refer on: https://confluence.secext.samsung.net/spaces/SEPOE/pages/710541599/20+Trade-in
-            await expect(cart.cartItem(product.sku).tradeIn.section).toMatchAriaSnapshot(expects.tradeInSection.default);
-            await capture('Verify Trade-in section layout on cart page by default', cart.main);
+            // 1. Verify "Trade-in Device selection" popup
+            await expect(cart.tradeIn.categories).not.toHaveCount(0);
+
+            // 1. Trade -in popup Device selection shown as designed.
+            //  Detail refer to https://confluence.secext.samsung.net/spaces/SEPOE/pages/710541599/20+Trade-in
+            await expect(cart.tradeIn.modal).toMatchAriaSnapshot(expects.deviceSelection);
+            await capture('Verify Trade -in popup Device selection');
         });
     });
 }

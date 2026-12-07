@@ -1,0 +1,1541 @@
+export default {
+  deviceSelection: {
+    ID: `
+            - dialog "Cek layanan tukar tambah di area Anda & model perangkat lama Anda":
+              - heading "Cek layanan tukar tambah di area Anda & model perangkat lama Anda" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - text: Masukkan kode pos Anda
+              - textbox "Kode pos (5 angka)": "10130"
+              - button "Check"
+              - text: Tukar tambah tersedia di area kode pos Anda Pilih perangkat lama Anda
+              - radiogroup:
+                - img
+                - text: /.+/
+              - button "Right"
+              - text: Brand
+              - button "Pilih brand" [expanded]
+              - region "Pilih brand":
+                - separator
+                - list:
+                  - listitem: /.+/
+              - heading "Cara kerja tukar tambah" [level=2]
+              - paragraph: 01 Pilih perangkat Samsung baru Anda dan konfirmasi kondisi perangkat lama yang akan Anda tukar
+              - paragraph: 02 Isi survey berdasarkan kondisi perangkat lama Anda & dapatkan potongan langsung untuk perangkat Samsung baru Anda
+              - paragraph: 03 Lakukan backup data Anda sebelum perangkat lama Anda diambil kurir
+              - paragraph: 04 Validasi perangkat menggunakan aplikasi EZ Trade. Pastikan aplikasi sudah di-install di dalam perangkat Anda. Pihak kami akan menghubungi Anda untuk penentuan jadwal penjemputan perangkat lama dan pengiriman perangkat Samsung baru Anda
+              - paragraph:
+                - strong: "PENTING:"
+                - text: Harap pastikan informasi & kondisi perangkat sudah sesuai. Ketidaksesuaian dapat berdampak perbedaan nilai taksir kondisi fisik pada saat pengiriman/pengambilan pesanan. Baca
+                - link "FAQ Toko Online":
+                  - /url: https://www.samsung.com/id/shop-faq/
+                - text: untuk syarat & ketentuan berbelanja di Samsung.com. Kami akan menggunakan data pribadi Anda sesuai dengan
+                - link "Kebijakan Privasi":
+                  - /url: https://www.samsung.com/id/info/privacy/
+                - text: kami.
+              - button "Kembali"
+              - button "Lanjut" [disabled]
+              - button "Tutup"
+    `,
+    MY: `
+            - dialog "Samsung Trade-in":
+              - heading "Samsung Trade-in" [level=1]
+              - separator
+              - separator
+              - separator
+              - text: "Select Device Type:"
+              - radiogroup:
+                - img
+                - text: /.+/
+              - text: Brand
+              - button "Select brand" [expanded]
+              - region "Select brand":
+                - separator
+                - list:
+                  - listitem: /.+/
+              - separator
+              - heading "How Trade-in Works:" [level=2]
+              - text: "01"
+              - paragraph
+              - paragraph: Choose your new Samsung device, enter your preferred pickup postcode and confirm the condition of your used device. If you're eligible and within coverage area, you will see an estimated trade-in value.
+              - text: "02"
+              - paragraph
+              - paragraph: Complete your purchase and payment for the trade-in amount will be credited to your bank account upon the collection/drop off of the used device.
+              - text: "03"
+              - paragraph
+              - paragraph: Back up your files & photos, perform a factory reset, remove any SIM and microSD cards, and return your device to our trade-in partner within 3 days of receipt of your new phone. Our trade-in partner will confirm the collection date and time or drop off location with you. *For East Malaysia Trade-in, only drop off option is available
+              - separator
+              - link "See FAQs for More Details":
+                - /url: https://www.samsung.com/my/trade-in/
+              - text: "*For East Malaysia Trade-in, only drop off option is available By requesting to trade in your device, you agree to the terms of service listed in"
+              - link "Samsung Mobile Online Trade-In Terms & Conditions.":
+                - /url: https://www.samsung.com/my/trade-in/
+              - button "Back"
+              - button "Continue" [disabled]
+              - button "Close"
+    `,
+    NZ: `
+            - dialog "What are you trading in?":
+              - heading "What are you trading in?" [level=1]
+              - separator
+              - separator
+              - separator
+              - text: Category
+              - radiogroup:
+                - img
+                - text: /.+/
+              - text: Brand
+              - button "Select Brand" [expanded]
+              - region "Select Brand":
+                - separator
+                - list:
+                  - listitem: /.+/
+              - separator
+              - checkbox "* I confirm that the information I have provided regarding the Category, Brand, Device Model and Storage Capacity of the device I wish to trade in is accurate."
+              - text: "* I confirm that the information I have provided regarding the Category, Brand, Device Model and Storage Capacity of the device I wish to trade in is accurate."
+              - checkbox "* I understand that I must send my old device within seven days of receiving my New Samsung Device. I authorise Samsung to charge my payment card the Device non-return fee if failing to send it within the agreed period."
+              - text: "* I understand that I must send my old device within seven days of receiving my New Samsung Device. I authorise Samsung to charge my payment card the Device non-return fee if failing to send it within the agreed period."
+              - paragraph:
+                - text: "Please Note: Failure to provide accurate information regarding your Old Device may result in changes to the final trade-in value and corresponding discount you receive. You may be charged or credited with the difference between the estimated trade-in value and the fair market value of your Old Device once grading of your Old Device is confirmed by Assurant. Please refer to"
+                - link "Trade-in Terms and Conditions":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/nz/samsung-instant-trade-in-tncs/samsung_instant_trade_in_tncs.pdf
+                - text: . for details on applicable fees and charges.
+              - button "Back"
+              - button "Continue" [disabled]
+              - button "Close"
+    `,
+    AE: `
+        - dialog "Select your old device":
+          - heading "Select your old device" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Category
+          - button "Left" [disabled]
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: Brand
+          - button "Samsung"
+          - text: Model
+          - button [expanded]:
+            - textbox "Select model or start typing"
+          - region:
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "How it works?" [level=2]
+          - paragraph: 01 Choose your new Samsung device and confirm the condition of your old one. You will see an estimated trade-in value.
+          - paragraph: 02 Keep your old product ready. Our trade-in partner will get in touch with you for evaluation (doorstep or pick up) after you receive your new product.
+          - paragraph: 03 Once the evaluation is completed, the final value of the device will be confirmed.
+          - paragraph:
+            - text: Please note that this is an estimated value and the final value will be given after device evaluation. For more information on our trade-in process, read the full
+            - link "Samsung Online Trade-in T&C's":
+              - /url: https://www.samsungtradein.ae/ae-en/terms-of-use/
+          - button "Back"
+          - button "Next" [disabled]
+          - button "Close"
+    `,
+    AE_AR: `
+        - dialog "حدد جهازك القديم":
+          - heading "حدد جهازك القديم" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: الفئة
+          - button "Left" [disabled]
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: العلامة التجارية
+          - button "Samsung"
+          - text: الجهاز
+          - button [expanded]:
+            - textbox "حدد الجهاز او ابدا الطباعة"
+          - region:
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "آلية العمل" [level=2]
+          - paragraph: 01 اختر أحد أجهزة سامسونج الجديدة وقم بتأكيد حالة جهازك القديم. ستلاحظ وجود قيمة استبدال تقديرية.
+          - paragraph: 02 أبقِ جهازك في وضع استعداد دائم. سيتصل بك شريكنا في عملية الاستبدال لتقييم واستلام جهازك القديم أينما تكون بعد تسليمك الجهاز الجديد.
+          - paragraph: 03 بمجرد اكتمال عملية التقييم، سيتم تأكيد القيمة النهائية للجهاز.
+          - paragraph:
+            - text: يرجى الملاحظة بأن القيمة الموضحة هنا هي تقريبية، وستحصل على القيمة النهائية بعد تقييم الجهاز. للاستعلام عن عملية الاستبدال، يرجى الاطلاع على كامل
+            - link "شروط وأحكام سامسونج المتعلقة بعملية الاستبدال عبر الانترنت":
+              - /url: https://www.samsungtradein.ae/ae-en/terms-of-use/
+          - button "رجوع"
+          - button "التالي" [disabled]
+          - button "إغلاق"
+    `,
+    AU: `
+        - dialog "What device are you trading in?":
+          - heading "What device are you trading in?" [level=1]
+          - separator
+          - separator
+          - text: Category
+          - radiogroup:
+            - img
+            - text: /.+/
+          - separator
+          - heading "How it works?" [level=2]
+          - list:
+            - listitem:
+              - article:
+                - img "Trade-In Device"
+                - heading "Trade-In Device" [level=3]
+                - paragraph: Select the eligible device you wish to trade-in from the drop down list and receive an estimated trade-in value.
+            - listitem:
+              - article:
+                - img "Device condition"
+                - heading "Device condition" [level=3]
+                - paragraph: Indicate the condition of your Existing Device, and confirm your identity and the applicable Security Charge by answering a few questions.
+            - listitem:
+              - article:
+                - img "Redeem your trade-in value"
+                - heading "Redeem your trade-in value" [level=3]
+                - paragraph: Your trade-in value and any applicable trade-up bonus credit is applied to your cart.
+            - listitem:
+              - article:
+                - img "Return your old device"
+                - heading "Return your old device" [level=3]
+                - paragraph: You will be sent an email with an eParcel label and instructions on how to send in your device. You must send in your device once you receive your New Samsung Device within the timeframe advised to you.
+          - paragraph:
+            - paragraph: "Samsung Trade-In Online: You must send in your trade-in device within seven (7) days of receiving your New Samsung Device. A refund of the Security Charge will be processed within twenty-one (21) days following receipt of your trade-in device and the successful completion of Asurion’s assessment process. If Asurion determines that a Mis-Grading Device Fee applies, you will be given the option to either accept the Mis-Grading Device Fee or have your device returned. A Late Return Fee of up to $60 will be charged if you have not sent in your trade-in device within fourteen (14) days of receiving your New Samsung Device. The Security Charge, Late Return Fee and any other applicable fees relating to Samsung Trade-In will be processed by our third-party provider, Asurion."
+            - paragraph: Please ensure that you back up any personal information, photos, files and other data which you have stored on the Existing Device, and remove the sim card and memory cards before providing the Existing Device to us. Samsung will not be responsible for any loss, recovery or compromise of data, software, programs or other information contained on your Existing Device.
+          - button "Back"
+          - button "Continue" [disabled]
+          - button "Close"
+    `,
+    AT: `
+        - dialog "Welches Gerät möchtest du eintauschen?":
+          - heading "Welches Gerät möchtest du eintauschen?" [level=1]
+          - paragraph
+          - text: Kategorie
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Marke
+          - button "Marke auswählen" [expanded]
+          - region "Marke auswählen":
+            - list:
+              - listitem: /.+/
+          - paragraph: "*Der errechnete Betrag ist ein vorläufiger Wert, dieser kann sich nach Prüfung noch ändern. Alle Details unter tradein.samsung.at"
+          - button "Zurück"
+          - button "Fortfahren" [disabled]
+          - button "Abbrechen"
+    `,
+    BE_FR: `
+        - dialog "Que proposez-vous à la reprise ?":
+          - heading "Que proposez-vous à la reprise ?" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Type d'appareil
+          - radiogroup:
+            - img
+            - text: /.+/
+          - list:
+            - listitem:
+              - text: Marque
+              - button "Sélectionnez la marque" [expanded]
+              - region "Sélectionnez la marque":
+                - list:
+                  - button /.+/
+            - listitem:
+              - text: Modèle
+              - button [disabled]:
+                - textbox "Search field" [disabled]:
+                  - /placeholder: Sélectionnez le modèle
+            - listitem:
+              - text: Espace de stockage
+              - button "Sélectionner l'espace de stockage" [disabled]
+          - separator
+          - heading "Comment effectuer une reprise?" [level=2]
+          - list:
+            - listitem:
+              - article:
+                - heading "Découvrez la valeur de votre ancien appareil" [level=3]
+                - paragraph: Sélectionnez l'appareil que vous souhaitez échanger, y compris le modèle et la mémoire, pour connaître la valeur de votre ancien appareil.
+            - listitem:
+              - article:
+                - heading "Ajoutez la valeur de reprise à votre panier" [level=3]
+                - paragraph: Confirmez le numéro IMEI ou le numéro de série et l'état actuel de votre appareil. La valeur de reprise sera immédiatement déduite de votre panier.
+            - listitem:
+              - article:
+                - heading "Envoyez votre ancien appareil" [level=3]
+                - paragraph: Envoyez votre ancien appareil dans les 14 jours. Assurez-vous que toutes les données personnelles ont été supprimées et que l'appareil a été réinitialisé aux paramètres d'usine.
+          - text: Si vous ne renvoyez pas votre ancien appareil dans les délais impartis, nous pouvons bloquer votre nouvel appareil. Consultez les conditions générales pour plus d'informations. Veuillez noter qu'une fois votre ancien appareil renvoyé, vous ne pourrez plus le récupérer.
+          - button "Retour"
+          - button "Continuer" [disabled]
+          - button "Fermer"
+    `,
+    BE: `
+        - dialog "Wat ga je inruilen?":
+          - heading "Wat ga je inruilen?" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Productcategorie
+          - radiogroup:
+            - img
+            - text: /.+/
+          - list:
+            - listitem:
+              - text: Merk
+              - button "Selecteer merk" [expanded]
+              - region "Selecteer merk":
+                - list:
+                  - button /.+/
+            - listitem:
+              - text: Model
+              - button [disabled]:
+                - textbox "Search field" [disabled]:
+                  - /placeholder: Zoek of selecteer het model
+            - listitem:
+              - text: Geheugen
+              - button "Selecteer het geheugen" [disabled]
+          - separator
+          - heading "Hoe werkt inruilen" [level=2]
+          - list:
+            - listitem:
+              - article:
+                - heading "Ontdek de waarde van je oude toestel" [level=3]
+                - paragraph: Selecteer het toestel dat je wil inruilen, inclusief het model en geheugen om te zien hoeveel jouw oude toestel waard is
+            - listitem:
+              - article:
+                - heading "Voeg het inruilvoordeel toe aan je winkelwagen" [level=3]
+                - paragraph: Bevestig het IMEI nummer of serienummer en de huidige staat van je toestel. Het inruilvoordeel wordt direct in je winkelwagen verrekend
+            - listitem:
+              - article:
+                - heading "Verstuur je oude toestel" [level=3]
+                - paragraph: Verstuur binnen 14 dagen je oude toestel. Zorg ervoor dat alle persoonlijke gegevens zijn verwijderd en dat je het toestel hebt teruggezet naar de fabrieksinstellingen.
+          - text: Indien je niet tijdig je oude toestel verstuurt, kunnen wij je nieuwe toestel blokkeren. Bekijk de algemene voorwaarden voor meer informatie. Wees erop attent dat je na het versturen van je oude toestel, deze niet meer kunt terugkrijgen.
+          - button "Terug"
+          - button "Doorgaan" [disabled]
+          - button "Sluiten"
+    `,
+    BG: `
+        - dialog "Избери твоето устройство":
+          - heading "Избери твоето устройство" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Избери вид на устройството
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Избери производител на устройството
+          - button "Производител" [expanded]
+          - region "Производител":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "Как работи програмата Trade-in" [level=2]
+          - paragraph: Избери своето устройство Избери новото устройство Samsung и устройството, което искаш да замениш, като използваш програмата Trade-in.
+          - separator
+          - paragraph: Определи стойността на устройството, което заменяш. Отговори на няколко прости въпроса, за да ни помогнеш да определим прогнозната стойност на устройство, което заменяш.
+          - separator
+          - paragraph: След като направиш поръчката, ще получиш имейл с информация за доставката на твоето ново устройство. Моля, прочети внимателно инструкциите. След като твоето ново устройство Samsung бъде изпратено, ще получиш имейл с инструкции за изпращане на устройството, което заменяш. Следвай внимателно инструкциите.
+          - separator
+          - paragraph: Потвърждение за състоянието на устройството, което заменяш Когато устройството, което заменяш, стигне до нашия партньор, състоянието му ще бъде проверено и ще бъде определена неговата крайната стойност. Ако крайната стойност на устройство, което заменяш, е различна от първоначалната прогнозна стойност, Samsung ще започне процес на възстановяване на дължимата разлика.
+          - separator
+          - paragraph:
+            - text: Когато използваш нашите услуги за замяна, ти се съгласяваш с Правилата и условията на Samsung и Правилата и условията на Foxway, свързани с програмата Trade-In. За повече подробности посети този
+            - link "линк":
+              - /url: https://www.samsung.com/bg/trade-in/
+            - text: .
+          - button "Назад"
+          - button "Напред" [disabled]
+          - button "Затвори"
+    `,
+    CA_FR: `
+        - dialog "Choisissez votre appareil":
+          - heading "Choisissez votre appareil" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Le type d'appareil
+          - radiogroup:
+            - img
+            - text: /.+/
+          - paragraph:
+            - text: Le but du Programme est de vous offrir la valeur de reprise de votre appareil usagé lorsque vous achetez un nouvel appareil Samsung. Samsung Electronics Canada Inc. (« Samsung ») vous fournit L’outil de cotation de reprise (l’« Outil »), à vous, un consommateur (le « Consommateur », « vous » ou « votre ») en relation avec le programme. Cet Outil et l'ensemble de son contenu, de ses caractéristiques et de sa fonctionnalité sont la propriété de Samsung et sont gérés par elle. Toutefois, le fournisseur tiers de Samsung, Assurant Services Canada Inc. (« Assurant »), est responsable de fournir les étiquettes d'expédition, d'inspecter tous les appareils, d'évaluer et de déterminer la valeur de reprise finale. Toutes les transactions de reprise peuvent être assujetties à des frais de non-retour, des frais de condition de l’appareil ou le rejet des frais de valeur ajustée, selon le cas, et comme indiqué à la section 11 et à la section 12 des
+            - link "conditions générales":
+              - /url: https://pages.samsung.com/ca/promotions/French/SamsungTradeInProgram_TermsofUse_FR.pdf
+            - text: du programme.
+          - paragraph: Services Assurant Canada Inc. et ses filiales et sociétés affiliées exercent leurs activités au Canada sous le nom d’Assurant®.
+          - paragraph: ®Assurant est une marque déposée d’Assurant, Inc.
+          - paragraph: © Samsung Electronics Canada Inc., 2022. Tous droits réservés. Samsung est une marque déposée de Samsung Electronics Co., Ltd., et est utilisée avec permission ».
+          - button "Arrière"
+          - button "Suivant" [disabled]
+          - button "Fermer"
+    `,
+    CH_FR: `
+        - dialog "Merci de sélectionner ton appareil":
+          - heading "Merci de sélectionner ton appareil" [level=1]
+          - separator
+          - separator
+          - separator
+          - separator
+          - text: Type d'appareil
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: "*Le prix du produit est une estimation Fabricant"
+          - button "Merci de sélectionner le fabricant" [expanded]
+          - region "Merci de sélectionner le fabricant":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - paragraph: "Conditions :"
+          - paragraph:
+            - text: Le montant d'échange indiqué pour ton appareil Samsung n'est qu'une estimation provisoire et peut varier en fonction de l'état réel de l'appareil. Le montant d'échange définitif sera déterminé par notre partenaire Trade-In Recommerce AG après examen de l'appareil et te sera communiqué. L'achat de ton appareil et le déroulement du Trade-In sont effectués par notre partenaire Recommerce AG conformément à ses
+            - link "Conditions générales":
+              - /url: https://www.vendre.ch/aide/conditions-generales
+            - text: de vente. Le montant provisoire de l'échange est temporairement bloqué sur ta carte de crédit lors de la conclusion du contrat. Si l'appareil ne parvient pas à Recommerce AG dans les 14 jours ou si le montant définitif de l'échange est inférieur, nous nous réservons le droit de débiter ultérieurement la différence sur ta carte de crédit
+          - button "Retour"
+          - button "CONTINUER" [disabled]
+          - button "Fermer"
+    `,
+    CH: `
+        - dialog "Bitte wähle dein Gerät":
+          - heading "Bitte wähle dein Gerät" [level=1]
+          - separator
+          - separator
+          - separator
+          - separator
+          - text: Gerätetyp
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: "*Produktpreis ist eine Schätzung Hersteller"
+          - button "Bitte wähle den Hersteller" [expanded]
+          - region "Bitte wähle den Hersteller":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - paragraph: "Bedingungen:"
+          - paragraph:
+            - text: Der angegebene Eintauschbetrag für dein Samsung Gerät ist nur ein vorläufiger Schätzwert und kann je nach tatsächlichem Zustand des Gerätes abweichen. Der definitive Eintauschbetrag wird von unserem Trade-In Partner Recommerce AG nach Prüfung des Gerätes ermittelt und dir mitgeteilt. Der Ankauf deines Gerätes und die Abwicklung des Trade-In erfolgen durch unseren Partner Recommerce AG gemäss dessen
+            - link "Allgemeinen Geschäftsbedingungen":
+              - /url: https://www.verkaufen.ch/hilfe/agb
+            - text: . Der vorläufige Eintauschbetrag wird bei Vertragsabschluss auf deiner Kreditkarte vorübergehend blockiert. Sollte das Gerät nicht innerhalb von 14 Tagen bei Recommerce AG eintreffen oder der definitive Eintauschbetrag tiefer sein, behalten wir uns vor, den Differenzbetrag nachträglich von deiner Kreditkarte abzubuchen.
+          - button "Zurück"
+          - button "FORTFAHREN" [disabled]
+          - button "Schliessen"
+    `,
+    CL: `
+        - dialog "Selecciona tu dispositivo":
+          - heading "Selecciona tu dispositivo" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: "Selecciona tipo:"
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: "Selecciona marca:"
+          - button "Selecione la marca" [expanded]
+          - region "Selecione la marca":
+            - separator
+            - list:
+              - listitem: /.+/
+          - button "Regresar"
+          - button "Continuar" [disabled]
+          - button "Cerrar"
+    `,
+    CO: `
+        - dialog "¡Sigue los pasos para aplicar Estreno y Entrego!":
+          - heading "¡Sigue los pasos para aplicar Estreno y Entrego!" [level=1]
+          - paragraph: "Completa la información y recibe una oferta por tu equipo usado:"
+          - separator
+          - separator
+          - separator
+          - separator
+          - text: Categoría
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Marca del dispositivo
+          - button "Seleccione la marca" [expanded]
+          - region "Seleccione la marca":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "¿Cómo aplicar a Estreno y Entrego?" [level=2]
+          - text: "01"
+          - paragraph: Selección del producto
+          - paragraph: Elige el producto que quieres adquirir y haz clic en la opción Estreno y Entrego antes de agregarlo al carrito.
+          - text: "02"
+          - paragraph: Suministro de la información de tu dispositivo
+          - paragraph: Responde algunas preguntas sencillas para que estimemos el valor de tu equipo antiguo.
+          - text: "03"
+          - paragraph: Entrega del dispositivo usado
+          - paragraph: Al finalizar la compra de tu nuevo equipo, dentro de los cuatro (4) días hábiles siguientes, recibirás un correo electrónico con la guía logística y las instrucciones para realizar el envío del dispositivo usado.
+          - text: "04"
+          - paragraph: Verificación del equipo para acceder a Estreno y Entrego
+          - paragraph: Una vez que hayamos recibido tu dispositivo, se verificará su condición y se determinará el valor final para el reembolso. Si estás de acuerdo con el valor, se consignará el dinero a tu cuenta bancaria.
+          - text: "05"
+          - paragraph: Envío de documentos y recepción del dinero
+          - paragraph: Para habilitar la transferencia, deberás enviar por correo electrónico el contrato de venta del dispositivo usado y otros datos relacionados a tu cuenta.
+          - paragraph: Si tu equipo no se encuentra en las opciones indicadas, no será elegible para el programa y, por lo tanto, no recibirás ninguna oferta ni cashback por el mismo. Aplican TyC.
+          - button "Regresar"
+          - button "Continuar" [disabled]
+          - button "Cerrar"
+    `,
+    CZ: `
+        - dialog "Vyber své staré zařízení:":
+          - heading "Vyber své staré zařízení:" [level=1]
+          - text: Kategorie
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Značka
+          - button "Vyber značku svého zařízení" [expanded]
+          - region "Vyber značku svého zařízení":
+            - list:
+              - listitem: /.+/
+          - heading "Jak výměna funguje:" [level=2]
+          - text: "01"
+          - paragraph: Zkontroluj hodnotu zařízení určeného na výměnu
+          - paragraph: Po zodpovězení několika otázek se okamžitě uplatní sleva v odhadované hodnotě tvého zařízení. Slevu je možné využít jen v případě úhrady platební kartou.
+          - text: "02"
+          - paragraph: Příprava na výměnu
+          - paragraph: Zařízení, které se má vyměnit, si můžete ponechat, dokud nedostanete nové zařízení. Následně dostanete e-mail s informací, jak poslat staré zařízení zpět. Mimoto budete moct rychle a jednoduše přenést údaje ze starého zařízení do nového pomocí funkce Smart Switch.
+          - text: "03"
+          - paragraph: Zařízení zašli na výměnu do 20 dní od obdržení nového zařízení
+          - paragraph: Připrav své staré zařízení určené na výměnu, zabal ho tak, aby se s ním v přepravě nic nestalo, nalep na krabici DHL štítek, který jsme ti poslali do e-mailu a zanes balíček do vybraného DHL místa.
+          - text: "04"
+          - paragraph: Dokončení výměny
+          - paragraph: Po přijetí zařízení určeného na výměnu ho zkontrolujeme a posoudíme jeho stav. Pokud se uvedený stav shoduje s tvým, výměna bude dokončena. Jak je zařízení v jiném než uvedeném stavu, obdržíš e-mail s dalšími pokyny.
+          - paragraph: Upozorňujeme, že pokud si zvolíš program „Převod na účet“, musíme obdržet tvé staré zařízení do 20 dnů od převzetí tvého nového telefonu; pokud si zvolíš program „Okamžitá výhoda“, musíš své staré zařízení odeslat společnosti Foxway do 3 pracovních dnů od převzetí nového telefonu. V opačném případě nebudou dodrženy podmínky akce Trade-in a v krajním případě bude tvůj nový telefon zablokován systémem Knox Guard. Více informací najdeš zde Podmínky akce *Společnost Samsung Electronics Czech and Slovak, s.r.o. zpracovává osobní údaje, které jsi poskytl za účelem dokončení výměny (např. kód IMEI). Podmínky akce a informace o zpracování osobních údajů. Více v Informacích o zpracování osobních údajů
+          - button "Zpět"
+          - button "Pokračovat" [disabled]
+          - button "Zavřít"
+    `,
+    DE: `
+        - dialog:
+          - heading "Was möchtest du eintauschen?" [level=1]
+          - text: Kategorie
+          - radiogroup "Choose your payment term":
+            - img
+            - text: /.+/
+          - checkbox "Risse am Gerät (Bildschirm, Rahmen, Rückseite)"
+          - text: Risse am Gerät (Bildschirm, Rahmen, Rückseite) Marke
+          - tablist:
+            - button "Marke auswählen:" [expanded]
+            - region "Marke auswählen:":
+              - list:
+                - listitem: /.+/
+          - paragraph:
+            - img
+            - text: Wähle das Altgerät aus, das du eintauschen möchtest und mache Angaben zu seinem Zustand.
+          - paragraph:
+            - img
+            - text: Erhalte einen Vorabzug in Höhe des Ankaufswerts des Altgeräts direkt im Warenkorb.
+          - paragraph:
+            - img
+            - text: Verpacke das alte Gerät gemäß den
+            - link "Versandhinweisen":
+              - /url: https://www.samsung.com/de/offer/trade-in/#faqs
+            - text: und sende es kostenlos an unseren Partner CTDI.
+          - paragraph:
+            - text: Der oben dargestellte Ankaufswert (Trade-In Betrag) für dein Altgerät gilt nur, sofern dein Altgerät die in den Servicebedingungen definierten Mindestbedingungen erfüllt. Kommt der Kaufvertrag mit CTDI über das Altgerät nicht zustande, bist du verpflichtet, den gewährten Vorabzug (in Höhe des Ankaufswertes des Altgeräts) sowie (soweit gezahlt) die Tauschprämie an Samsung unverzüglich zurückzuzahlen. Die genauen Voraussetzungen für das Zustandekommen der Verträge findest du in den
+            - link "Servicebedingungen":
+              - /url: https://images.samsung.com/is/content/samsung/assets/de/p6_gro2/p6_initial_offer/trade-in/onlineshop-servicebedingungen.pdf
+            - text: .
+          - button "Zurück"
+          - button "Weiter" [disabled]
+          - button "Schließen"
+    `,
+    DK: `
+        - dialog "Vælg din nuværende enhed og start med at bytte!":
+          - heading "Vælg din nuværende enhed og start med at bytte!" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: "Indtast enhedstype:"
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: "Indtast producent:"
+          - button "Indtast producent:" [expanded]
+          - region "Indtast producent:":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "Sådan fungerer indbytte:" [level=2]
+          - paragraph: "01"
+          - paragraph: Find ud af, hvad din indbyttenhed er værd.
+          - paragraph: Besvar nogle spørgsmål om din enheds tilstand og skønnet indbytteværdi. Vurderingen baseres på dine svar og er gyldig, hvis din enhed er i den tilstand, du har angivet.
+          - text: "02"
+          - paragraph: Forbered dig til indbyttet.
+          - paragraph: "Afslut købet med indbyttet. Du kan beholde indbyttenheden, indtil du har modtaget din nye enhed. Du vil modtage en forudbetalt returetiket sammen med din nye enhed. Brug den til at sende din gamle enhed ind. For en nem og problemfri overførsel af dine data mellem den gamle og den nye enhed kan du bruge Smart Switch. Læs mere her: Smart Switch | Apps og tjenester | Samsung Danmark"
+          - text: "03"
+          - paragraph: Send din indbyttenhed inden for 14 dage efter modtagelsen af din nye enhed og få din rabat.
+          - paragraph: Når vi har modtaget din indbyttenhed, vil vi inspicere den og vurdere dens tilstand. Hvis den er i den tilstand, du har angivet, er indbyttet fuldført, og vi vil refundere beløbet til dig. Hvis din enhed ikke er i den tilstand, du har angivet, vil du modtage en e-mail med instruktioner om, hvordan du fortsætter. I e-mailen vil du få en ny vurdering, information om, hvorfor værdien har ændret sig, og mulighed for at annullere indbyttet, hvis du ønsker det.
+          - paragraph:
+            - text: Du vil modtage en forudbetalt returetiket sammen med din nye enhed. Brug den til at sende din gamle enhed ind. Den skal være os i hænde inden for 14 dage fra modtagelsen af din nye enhed, ellers kan vi ikke tilbyde dig indbytterabatten.*Samsung Electronics Nordic vil behandle de personoplysninger, du indtaster for at deltage i indbytte (f.eks. IMEI-nummer). For mere information, læs venligst
+            - link "her":
+              - /url: https://www.samsung.com/dk/info/privacy/
+            - text: .
+          - button "Tilbage"
+          - button "Fortsæt" [disabled]
+          - button "Luk"
+    `,
+    EE: `
+        - dialog "Vali vana seade":
+          - heading "Vali vana seade" [level=1]
+          - text: "Vali seadme tüüp:"
+          - button "Left"
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - heading "Kuidas see töötab?" [level=2]
+          - text: "01"
+          - paragraph: Uuri välja oma vana seadme esialgne väärtus
+          - paragraph: Vasta mõnele lihtsale küsimusele seadme seisukorra kohta, et saada kohe teada selle esialgne tagasiostusumma.
+          - text: "02"
+          - paragraph: Saa kohene allahindlus ostukorvis
+          - paragraph: Uue toote hinda ostukorvis vähendatakse kohe vana seadme esialgse väärtuse võrra. Kohese allahindluse kasutamiseks registreeri tellimuse esitamisel lihtsalt oma maksekaart.
+          - text: "03"
+          - paragraph: Saada meile oma vana seade tasuta
+          - paragraph: Pärast ostu saad e-kirja juhiste ja ettemakstud saatesildiga, et saata seade meie partnerile Foxway. Pärast seadme kontrollimist kinnitame lõpliku hinnangu e-kirjaga (kui see on algsest madalam, arvestatakse vahe maha registreeritud kaardilt).
+          - paragraph: "Enne seadme saatmist: salvesta endale olulised failid ja fotod, kustuta kõik isiklikud andmed, taasta tehaseseaded (Factory Reset) ning eemalda SIM- ja mälukaart."
+          - button "Tagasi"
+          - button "Järgmine" [disabled]
+          - button "Sulge"
+    `,
+    FI: `
+        - dialog "Valitse nykyinen laitteesi ja aloita vaihto!":
+          - heading "Valitse nykyinen laitteesi ja aloita vaihto!" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Luokka
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: Tuotemerkki
+          - button "Anna valmistaja" [expanded]
+          - region "Anna valmistaja":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "Näin Trade-in toimii:" [level=2]
+          - paragraph: 01 Tarkista vaihdossa annettavan laitteen arvo Vastaamalla muutamaan kysymykseen saat arvion laitteesi vaihtoarvosta. Arvio perustuu vastauksiisi ja se on voimassa, jos laitteesi on ilmoittamassasi kunnossa.
+          - paragraph: 02 Valmistaudu vaihtoon Viimeistele ostoksesi vaihdossa annettavan laitteen tiedoilla. Voit pitää vaihdossa annettavan laitteen, kunnes olet saanut uuden laitteesi. Saat uuden laitteesi mukana valmiiksi maksetun palautusetiketin, jolla voit lähettää vanhan laitteesi. i
+          - paragraph: 03 Lähetä vaihdossa annettava laite 14 päivän kuluessa uuden laitteesi vastaanottamisesta, niin saat alennuksen Kun olemme vastaanottaneet vaihdossa antamasi laitteen, tarkastamme sen ja arvioimme sen kunnon. Jos se on ilmoittamassasi kunnossa, vaihto on valmis ja hyvitämme summan sinulle. Jos laitteesi ei ole ilmoittamassasi kunnossa, saat jatko-ohjeita sisältävän sähköpostiviestin. Sähköpostissa saat uuden arvion laitteen arvosta ja tietoa arvon muutoksen syystä. Halutessasi voit tällöin peruuttaa vaihdon.
+          - paragraph:
+            - text: Saat uuden laitteesi mukana valmiiksi maksetun palautusetiketin, jolla voit lähettää vanhan laitteesi. Sen on oltava meillä 14 päivän kuluessa uuden laitteesi vastaanottamisesta, muuten emme voi tarjota sinulle vaihtoalennusta. *Samsung Electronics Nordic käsittelee antamiasi henkilötietoja vaihdon suorittamiseksi (esim. IMEI-koodi). Lue
+            - link "lisää täältä":
+              - /url: https://www.samsung.com/fi/info/privacy/
+            - text: .
+          - button "Takaisin"
+          - button "Jatka" [disabled]
+          - button "Sulje"
+    `,
+    FR: `
+        - dialog "Optez pour la reprise de votre ancien appareil":
+          - heading "Optez pour la reprise de votre ancien appareil" [level=1]
+          - text: Catégorie
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Marque
+          - button "Saisissez le Marque" [expanded]
+          - region "Saisissez le Marque":
+            - list:
+              - listitem: /.+/
+          - heading "Comment ça marche ?" [level=2]
+          - paragraph:
+            - img
+            - text: Estimez la valeur de reprise Après avoir choisi votre produit, estimez la valeur de reprise de votre ancien appareil en répondant au questionnaire Attention, les appareils ne disposant pas du marquage CE* seront repris à la valeur de reprise minimale.
+          - paragraph:
+            - img
+            - text: Obtenez une remise Après estimation, la remise s’applique immédiatement au moment du paiement de votre commande.
+          - paragraph:
+            - img
+            - text: Renvoyez votre ancien appareil À réception de votre nouveau produit, renvoyez votre ancien appareil gratuitement à l’aide du bon prépayé. Un diagnostic approfondi confirmera définitivement le montant de la reprise.
+          - paragraph:
+            - paragraph:
+              - text: Si vous n’envoyez pas votre ancien appareil dans un délai de 7 jours après réception de votre nouvel appareil Samsung ou que l'ancien appareil réceptionné ne correspond pas aux informations que vous avez saisies, c’est-à-dire que l’état diagnostiqué s’avère non conforme à votre estimation en ligne, un nouveau montant de reprise vous sera proposé. L’acte de reprise ne deviendra définitif qu’à l’issue de l’acceptation expresse du nouveau montant de reprise par le client ou à défaut d’opposition à celui-ci dans un délai de 7 jours sous réserve de la prise de connaissance effective des courriels d’information, voir
+              - link "Conditions Générales de Reprise":
+                - /url: https://tradein.evollis.com/conditions-generales-de-reprise.
+              - text: .
+          - button "Retour"
+          - button "Continuer" [disabled]
+          - button "Fermer"
+    `,
+    GR: `
+        - dialog "Επιλέξτε τη συσκευή¹":
+          - heading "Επιλέξτε τη συσκευή¹" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Κατηγορία
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Brand
+          - button "Επιλέξτε Brand" [expanded]
+          - region "Επιλέξτε Brand":
+            - separator
+            - list:
+              - listitem: /.+/
+          - paragraph: "* H ανώτερη τιμή που εμφανίζεται εξαρτάται από το μοντέλο της συσκευής και την άριστη κατάστασή της."
+          - separator
+          - heading "Πώς λειτουργεί το Τrade Ιn" [level=2]
+          - text: "01"
+          - paragraph: Ελέγξτε την αρχική εκτιμώμενη αξία της συσκευής που θέλετε να επιστρέψετε
+          - paragraph: Αρχικά, εάν δεν βρίσκετε τη παλιά σας συσκευή, αυτό σημαίνει ότι αυτή δεν είναι προς το παρόν επιλέξιμη για Trade-In, όπως καθορίζεται από τη Foxway. Aφού εντοπίσετε τη παλιά σας συσκευή, απαντήστε με ακρίβεια λίγες ερωτήσεις που ακολουθούν σχετικά με την κατάσταση της παλιάς σας συσκευής, ώστε να δείτε την εκτιμώμενη αξία αγοράς της παλιάς σας συσκευής από τη Foxway. Η τελική αξία επιστροφής της παλιάς σας συσκευής ενδέχεται να διαφέρει της αρχικής εκτιμώμενης αξίας βάσει της αξιολόγησης της συσκευής σας από τη Foxway όταν τη στείλετε για έλεγχο (δείτε το επόμενο βήμα). Ο τιμοκατάλογος της Foxway υπόκειται σε αλλαγή, συνεπώς και η εκτιμώμενη αξία δεν είναι εγγυημένη και μπορεί να αλλάξει μετά από κάποιο καιρό.
+          - text: "02"
+          - paragraph: Στείλτε την παλιά σας συσκευή για έλεγχο
+          - paragraph:
+            - paragraph: Όταν επιβεβαιωθεί η παραγγελία σας, θα λάβετε απο τη Foxway ένα e-mail επιβεβαίωσης με οδηγίες αποστολής της παλιάς σας συσκευής. Στο email επιβεβαίωσης που θα λάβετε θα περιλαμβάνεται προπληρωμένη ετικέτα αποστολής την οποία θα χρησιμοποιήσετε κατά την παράδοση της παλιάς σας συσκευής σε κάποιο από τα σημεία παράδοσης της συνεργαζόμενης εταιρείας courier της Foxway. Μπορείτε να βρείτε τα σημεία παράδοσης που σας εξυπηρετούν εδώ. Πρέπει να φροντίσετε για την ασφαλή συσκευασία της παλιάς σας συσκευής πριν την παραδώσετε στη συνεργαζόμενη εταιρεία courier της Foxway. Οδηγίες ασφαλούς συσκευασίας παρέχονται από τη Foxway στο e-mail επιβεβαίωσης. Κατά την συσκευασία της παλιάς σας συσκευής πρέπει να αφαιρέσετε τυχών επιπλέον αξεσουάρ και προσωπικά αντικείμενα (π.χ. θήκη). Σε περίπτωση που η συσκευή σας πρέπει να σας επιστραφεί, η Foxway δεν ευθύνεται για οποιαδήποτε απώλεια των αξεσουάρ και προσωπικών αντικειμένων που συμπεριλάβατε. Μόλις σας αποσταλεί το email επιβεβαίωσης από τη Foxway, μπορείτε να ξεκινήσετε κατευθείαν την διαδικασία Trade-In. Εάν δεν παραδώσετε τη συσκευή σε κάποιο από τα σημεία παράδοσης της συνεργαζόμενης με τη Foxway εταιρείας courier εντός 14 ημερών από τη λήψη του email επιβεβαίωσης, η αίτησή σας ακυρώνεται αυτόματα και χάνετε οριστικά το δικαίωμά σας για Trade-In.
+            - paragraph:
+              - text: Για τα δεδομένα της συσκευής σας, ακολουθήστε τις οδηγίες που παρέχονται
+              - link "εδώ":
+                - /url: https://www.samsung.com/gr/shop-faq/trade-in/data-palias-siskeuis/
+              - text: . Για εύκολη μεταφορά των δεδομένων σας στη νέα σας συσκευή, μπορείτε να χρησιμοποιήσετε το SmartSwitch.
+              - link "Μάθετε περισσότερα εδώ":
+                - /url: https://www.samsung.com/gr/apps/smart-switch/
+          - text: "03"
+          - paragraph: Ολοκληρώστε το Trade-In
+          - paragraph:
+            - paragraph: "Μόλις ολοκληρωθεί ο έλεγχος της παλιάς σας συσκευής από τη Foxway (εντός τριών (3) έως δέκα (10) εργάσιμων ημερών από την ημερομηνία παραλαβής), η Foxway θα σας ενημερώσει στο email σας, σχετικά με την τελική αξία αγοράς από αυτή της παλιάς σας συσκευής. Συγκεκριμένα:"
+            - paragraph: α) εάν η τελική αξία αγοράς είναι ίση με την εκτιμώμενη αξία, η Foxway θα σας ενημερώσει μέσω email σχετικά με τη σύναψη της σύμβασης πώλησης από εσάς και αγοράς από τη Foxway της παλιάς σας συσκευής.
+            - paragraph: β) εάν η τελική αξία αγοράς είναι χαμηλότερη από την εκτιμώμενη αξία, η Foxway θα σας ενημερώσει μέσω email σχετικά με την τελική αξία αγοράς και τους λόγους της διαφοροποίησης, και θα έχετε δυνατότητα να αποδεχθείτε εντός επτά (7) ημερών την τελική αξία αγοράς ή να ζητήσετε να σας επιστραφεί η παλιά σας συσκευή (το κόστος μεταφορικών της επιστροφής δεν βαραίνουν τον πελάτη).
+            - paragraph: Εφόσον συμφωνήσετε με τη Foxway σχετικά με την τελική αξία αγοράς, η Foxway θα σας καταβάλει το τίμημα με τη μορφή τραπεζικής πληρωμής εντός πέντε (5) εργάσιμων ημερών από την ημέρα που η Foxway θα σας στείλει το email επιβεβαίωσης σύναψης της σύμβασης πώλησης (ανωτέρω υπό στοιχεία α) περίπτωση) ή από την ημέρα που αποδεχτήκατε την τελική αξία (ανωτέρω υπό στοιχεία β) περίπτωση).
+          - paragraph:
+            - paragraph:
+              - text: "(1) Το πρόγραμμα Trade-In παρέχεται από την εταιρεία FOXWAY OÜ, με έδρα το Killustiku Põik 1, Vahi 60534, κομητεία Tartu, Εσθονία, εγγεγραμμένη στην Εσθονία με αριθμό εταιρείας 12703942. Μπορείτε να επικοινωνείτε με τη Foxway στην ηλεκτρονική διεύθυνση: helpdesk.gr@foxway.com, Δευτέρα-Παρασκευή, όλο το 24ωρο. Ο εκτιμώμενος χρόνος που ένας εκπρόσωπος της Foxway θα σας απαντήσει είναι 24 ώρες από τη λήψη του email σας. (2) Διαβάστε προσεκτικά τους όρους του προγράμματος Trade In της Foxway που μπορείτε να βρείτε"
+              - link "εδώ":
+                - /url: https://samsungonline-gr.foxway.tech/%CE%B3%CE%B5%CE%BD%CE%B9%CE%BA%CE%BF%CE%AF-%CF%8C%CF%81%CE%BF%CE%B9-%CE%BA%CE%B1%CE%B9-%CF%80%CF%81%CE%BF%CF%8B%CF%80%CE%BF%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CF%84%CE%BF%CF%85-%CF%80%CF%81%CE%BF/
+              - text: . Πρέπει να τηρείτε κατά γράμμα τη διαδικασία και ιδιαίτερα τις προθεσμίες που θέτει η Foxway για την πραγματοποίηση του Trade-In. Συμπληρώστε με μεγάλη προσοχή και ακρίβεια τα στοιχεία που θα χρειαστούν στο επόμενο στάδιο. Σε περίπτωση που τα στοιχεία που υποβάλατε κατά την καταχώριση του αιτήματός σας για Trade-In είναι λανθασμένα ή θέλετε να ενημερώσετε τη Foxway για οποιαδήποτε αλλαγή αναφορικά με το αίτημά σας, πρέπει να επικοινωνήσετε άμεσα με τη Foxway στο helpdesk.gr@foxway.com. Λάβετε υπόψη ότι το αίτημα Trade-In υποβάλλεται μόνο κατά την αγορά ενός επιλέξιμου προϊόντος από το Samsung eshop, συνεπώς δεν υπάρχει δυνατότητα επαναληπτικής ή χωριστής υποβολής του. (3) To αίτημά σας για Trade-In ακυρώνεται αυτόματα εάν δεν παραδώσετε την παλιά σας συσκευή σε κάποιο από τα σημεία παράδοσης της συνεργαζόμενης με τη Foxway εταιρείας courier, εντός 14 ημερών, από τη λήψη της επιβεβαίωσης του αιτήματός σας για Trade-In από τη Foxway. Επίσης, εάν η αποστολή σας περιέχει μια συσκευή διαφορετική από αυτή που δεν έχετε καταχωρίσει για Trade-In, αυτή σας επιστρέφεται από τη Foxway και τo αίτημά σας για Trade-In ακυρώνεται αυτόματα. (4) Τα προσωπικά δεδομένα σας που συμπληρώνετε στο Samsung eshop διαβιβάζονται στην εταιρεία FOXWAY OÜ, με έδρα το Killustiku Põik 1, Vahi 60534, κομητεία Tartu, Εσθονία, εγγεγραμμένη στην Εσθονία με αριθμό εταιρείας 12703942, η οποία παρέχει το Πρόγραμμα Trade-In και λειτουργεί ως Υπεύθυνος Επεξεργασίας για να μπορέσει να σας παρέχει το πρόγραμμα Trade-In. Για να πληροφορηθείτε για τον τρόπο που η Foxway επεξεργάζεται τα προσωπικά σας δεδομένα μπορείτε να ανατρέξετε στην
+              - link "Πολιτική Απορρήτου":
+                - /url: https://samsungonline-gr.foxway.tech/wp-content/uploads/2024/10/privacy-policy-greek_final.pdf
+              - text: της Foxway. (5) Για πληροφορίες σχετικά με τους όρους επεξεργασίας των δεδομένων σας από τη Samsung Electronics Ελλας, δείτε την
+              - link "Πολιτική Απορρήτου":
+                - /url: https://www.samsung.com/gr/info/privacy/local/
+              - text: .
+          - button "Πίσω"
+          - button "Επόμενο" [disabled]
+          - button "Κλείσιμο"
+    `,
+    HR: `
+        - dialog "Za koji uređaj želite izvršiti otkup?":
+          - heading "Za koji uređaj želite izvršiti otkup?" [level=1]
+          - paragraph
+          - text: Kategorije
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Proizvođač
+          - button "Odaberite proizvođača" [expanded]
+          - region "Odaberite proizvođača":
+            - list:
+              - listitem: /.+/
+          - paragraph: Mogu se naplatiti troškovi ako nam ne pošaljete svoje uređaje unutar navedenog vremena. Za više informacija pročitajte pune Uvjete i odredbe zamjene za Samsung Shop Online. Vaše osobne podatke koristit ćemo u skladu s našom Politikom privatnosti
+          - button "Povratak"
+          - button "Nastavi" [disabled]
+          - button "Zatvori"
+    `,
+    HU: `
+        - dialog "Válaszd ki a készüléked":
+          - heading "Válaszd ki a készüléked" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Termékkategória
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Gyártó
+          - button "Válaszd ki a gyártót!" [expanded]
+          - region "Válaszd ki a gyártót!":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "A készülékbeszámítás folyamata" [level=2]
+          - text: "01"
+          - paragraph: Nézd meg a régi készüléked becsült beszámítási értékét!
+          - paragraph: Azzal, hogy megválaszolsz néhány kérdést, meg is tudhatod a beszámítandó készülékedért járó becsült összeget. A régi készülékedért járó beszámítási összeget azután kapod meg, hogy a készülék beérkezett, a bevizsgálás megtörtént és a készülékért járó összeg megállapításra került.
+          - text: "02"
+          - paragraph: Készülj fel a váltásra!
+          - paragraph: Az új készülék megérkezéséig megtarthatod a régit. Az új készülék kézhezvételét követően a Smart Switch funkcióval pillanatok alatt átviheted a szükséges adatokat a régi eszközödről az újra.
+          - text: "03"
+          - paragraph: Az új készülék kézhezvételétől számított 3-5 munkanapon belül elszállítjuk a régit.
+          - paragraph: Amint beérkezik a beszámíttatni kívánt készülék, bevizsgálásra kerül. Ezt követően kapni fogsz egy végleges árajánlatot, aminek elfogadására vagy elutastására 14 nap áll rendelkezésedre.
+          - paragraph: A régi készülék becsomagolását neked kell elvégezni, gondoskodj arról, hogy a készülék ne sérüljön meg a szállítás során. A szállítás költségéről gondoskodunk. A régi készülék elszállításától számítva legfeljebb 25 napon belül megkapod a végleges árajánlatot.
+          - button "Vissza"
+          - button "Tovább" [disabled]
+          - button "Elrejtés"
+    `,
+    IL: `
+        - dialog "בחרו את המכשיר שברשותכם":
+          - heading "בחרו את המכשיר שברשותכם" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: קטגוריה
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: מותג
+          - button "בחרו מותג" [expanded]
+          - region "בחרו מותג":
+            - separator
+            - list:
+              - listitem: /.+/
+          - paragraph:
+            - text: ההחזר לא יינתן במעמד הרכישה. לקבלת החזר עבור מכשיר משומש יש למסור את המכשיר לבדיקה באחד מסניפי סמסונג עד 30 ימים ממועד הרכישה.
+            - link "בכפוף לתקנון.":
+              - /url: https://images.samsung.com/is/content/samsung/assets/il/terms-and-conditions/SEIL_tradein.pdf
+          - separator
+          - heading "איך זה עובד" [level=2]
+          - paragraph: 01 בחרו את מכשיר הסמסונג החדש שלכם, הזינו את פרטי המכשיר הישן שברשותכם וקבלו הערכה ראשונית של שווי המכשיר.
+          - paragraph:
+            - text: 02 לאחר המכשיר החדש, הפקידו את המכשיר הישן באחד
+            - link "מסניפי סמסונג":
+              - /url: https://www.samsung.com/il/samsung-experience-store/locations
+            - text: לבדיקה במעבדה שתעריך את שווי המכשיר בהתאם למצבו.
+          - paragraph: 03 בתום הבדיקה בסניף תוכלו לקבל החזר כספי בהתאם לשווי המכשיר.
+          - paragraph:
+            - text: יובהר כי הסכום המצוין לעיל מהווה הערכה ראשונית בלבד, סכום הזיכוי הכספי שיוענק למשתתף בעד מסירת המכשיר המשומש ייקבע ביום מסירת המכשיר ובהתאם לבדיקת המכשיר, ובהצגת חשבונית.
+            - link "בכפוף לתקנון.":
+              - /url: https://images.samsung.com/is/content/samsung/assets/il/terms-and-conditions/SEIL_tradein.pdf
+          - button "סגור"
+          - button "המשך" [disabled]
+          - button "Close"
+    `,
+    KW_AR: `
+        - dialog "حدد جهازك القديم":
+          - heading "حدد جهازك القديم" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: الفئة
+          - button "Left" [disabled]
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: brandName
+          - button "حدد العلامة التجارية" [expanded]
+          - region "حدد العلامة التجارية":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "آلية العمل" [level=2]
+          - paragraph: 01 اختر أحد أجهزة سامسونج الجديدة وقم بتأكيد حالة جهازك القديم. ستلاحظ وجود قيمة استبدال تقديرية.
+          - paragraph: 02 أبقِ جهازك في وضع استعداد دائم. سيتصل بك شريكنا في عملية الاستبدال في غضون 5 - 7 أيام عمل لتقييم واستلام جهازك القديم أينما تكون بعد تسليمك الجهاز الجديد.
+          - paragraph: 03 بمجرد اكتمال التقييم، ستتلقى المبلغ المتفق عليه نقدًا.
+          - paragraph:
+            - text: "يرجى الملاحظة بأن القيمة الموضحة هنا هي تقريبية، وستحصل على القيمة النهائية بعد تقييم الجهاز. وإن كنت ترغب باستبدال جهاز قديم: جهاز محمول، أو لوحي أو جهاز قابل للارتداء، ستحصل على النقود. للاستعلام عن عملية الاستبدال، يرجى الاطلاع على كامل"
+            - link "شروط وأحكام سامسونج المتعلقة بعملية الاستبدال عبر الانترنت":
+              - /url: https://kw.samsungtradein.ae/ae-ar/terms-of-use/
+          - button "رجوع"
+          - button "التالي" [disabled]
+          - button "إغلاق"
+    `,
+    KW: `
+        - dialog "Select your old device":
+          - heading "Select your old device" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Category
+          - button "Left" [disabled]
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: brandName
+          - button "Select brand" [expanded]
+          - region "Select brand":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "How it works?" [level=2]
+          - paragraph: 01 Choose your new Samsung device and confirm the condition of your old one. You will see an estimated trade-in value.
+          - paragraph: 02 Keep your old product ready. Our trade-in partner will get in touch with you for doorstep evaluation after you receive your new product.
+          - paragraph: 03 Once the evaluation is completed, you will receive the amount agreed upon by cash.
+          - paragraph:
+            - text: Please note that this is an estimated value and the final value will be given after device evaluation. If you are trading in an old Mobile, Tablet or Wearable, you will be paid in cash. For more information on our trade-in process, read the full
+            - link "Samsung Online Trade-in T&C's":
+              - /url: https://kw.samsungtradein.ae/ae-en/terms-of-use/
+          - button "Back"
+          - button "Next" [disabled]
+          - button "Close"
+    `,
+    LT: `
+        - dialog:
+          - heading "Kaip tai veikia?" [level=2]
+          - text: "Tipas:"
+          - radiogroup:
+            - img
+            - text: /.+/
+          - heading "Kaip tai veikia?" [level=2]
+          - text: "01"
+          - paragraph: Sužinok preliminarią savo seno įrenginio vertę
+          - paragraph: Atsakyk į kelis paprastus klausimus apie įrenginio būklę, kad iškart sužinotum preliminarią jo išpirkimo sumą.
+          - text: "02"
+          - paragraph: Gauk momentinę nuolaidą pirkinių krepšelyje
+          - paragraph: Naujo produkto kaina krepšelyje iškart bus sumažinta preliminaria seno įrenginio verte. Norint pasinaudoti momentine nuolaida, užsakymo metu tiesiog užregistruok savo mokėjimo kortelę.
+          - text: "03"
+          - paragraph: Išsiųsk mums savo seną įrenginį nemokamai
+          - paragraph: Po pirkimo gausi el. laišką su instrukcija ir apmokėta siuntos etikete įrenginio siuntimui mūsų partneriui „Foxway“. Po įrenginio patikrinimo galutinį įvertinimą patvirtinsime el. paštu (jei jis bus mažesnis už pradinį, skirtumas bus nuskaičiuotas nuo registruotos kortelės).
+          - paragraph: "Prieš išsiunčiant įrenginį: išsaugok tau svarbius failus ir nuotraukas, ištrink visus asmeninius duomenis, atkurk gamyklinius nustatymus („Factory Reset“) ir išimk SIM bei atminties kortelę."
+          - button "Atgal"
+          - button "Tęskite" [disabled]
+          - button "Uždaryti"
+    `,
+    MX: `
+        - dialog "Selecciona el dispositivo":
+          - heading "Selecciona el dispositivo" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Dispositivo
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Marca del dispositivo
+          - button "Selecione la marca" [expanded]
+          - region "Selecione la marca":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "¿Cómo Funciona Galaxy Canje?" [level=2]
+          - text: "01"
+          - paragraph: Selecciona el dispositivo
+          - paragraph: Ingresa tu dispositivo actual y la condición en que se encuentra tu teléfono para Galaxy Canje
+          - separator
+          - text: "02"
+          - paragraph: ¿Cómo determinamos el valor?
+          - paragraph: Una vez concluido el cuestionario conoce el valor de tu bonificación* y realiza la compra de tu nuevo equipo Galaxy. El valor de la bonificación podrá variar de acuerdo a la revisión técnica de tu dispositivo actual por parte de nuestros especialistas.
+          - separator
+          - text: "03"
+          - paragraph: Envío de tu Dispositivo para Galaxy Canje
+          - paragraph: Después de recibir tu pedido, tendrás que iniciar el proceso a través del portal de Galaxy Canje, para esto, te llegará al correo registrado en la compra la confirmación de entrega con un enlace (Link) donde podrás seguir los pasos para proceder con el envío de tu producto usado.
+          - separator
+          - text: "04"
+          - paragraph: Confirmación de la condición de tu dispositivo móvil para Galaxy Canje
+          - paragraph: Nuestros especialistas te contactarán para dar a conocer la valoración de tu dispositivo.
+          - separator
+          - text: "05"
+          - paragraph: Bonificación
+          - paragraph: Si estás de acuerdo con la valoración de tu dispositivo actual, recibirás la bonificación correspondiente.
+          - separator
+          - paragraph:
+            - text: Al momento de la compra pagarás el Precio total de tu nuevo equipo Galaxy. Una vez valorado el dispositivo actual por nuestros especialistas, se concederá la bonificación correspondiente sujeta a tu aceptación. Dicha bonificación será pagada dentro de los 10 a 20 días hábiles posteriores (este término podrá variar de acuerdo a las políticas de uso de tu banco). ¿Necesitas ayuda? Para más detalles haga click en
+            - link "\"Galaxy Canje FAQ\"":
+              - /url: https://www.samsung.com/mx/shop-faq/galaxy-trade-in/
+            - text: "y"
+            - link "\"Terminos y condiciones\"":
+              - /url: https://www.samsung.com/mx/trade-in-legal
+          - button "Regresar"
+          - button "Continuar" [disabled]
+          - button "Cerrar"
+    `,
+    NL: `
+        - dialog "Wat ga je inruilen?":
+          - heading "Wat ga je inruilen?" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Productcategorie
+          - radiogroup:
+            - img
+            - text: /.+/
+          - list:
+            - listitem:
+              - text: Merk
+              - button "Selecteer merk" [expanded]
+              - region "Selecteer merk":
+                - list:
+                  - button /.+/
+            - listitem:
+              - text: Model
+              - button [disabled]:
+                - textbox "Search field" [disabled]:
+                  - /placeholder: Zoek of selecteer het model
+            - listitem:
+              - text: Geheugen
+              - button "Selecteer het geheugen" [disabled]
+          - separator
+          - heading "Hoe werkt inruilen" [level=2]
+          - list:
+            - listitem:
+              - article:
+                - heading "Ontdek de waarde van je oude toestel" [level=3]
+                - paragraph: Selecteer het toestel dat je wil inruilen, inclusief het model en geheugen om te zien hoeveel jouw oude toestel waard is
+            - listitem:
+              - article:
+                - heading "Voeg het inruilvoordeel toe aan je winkelwagen" [level=3]
+                - paragraph: Bevestig het IMEI nummer of serienummer en de huidige staat van je toestel. Het inruilvoordeel wordt direct in je winkelwagen verrekend
+            - listitem:
+              - article:
+                - heading "Verstuur je oude toestel" [level=3]
+                - paragraph: Verstuur binnen 14 dagen je oude toestel. Zorg ervoor dat alle persoonlijke gegevens zijn verwijderd en dat je het toestel hebt teruggezet naar de fabrieksinstellingen.
+          - text: Indien je niet tijdig je oude toestel verstuurt, kunnen wij je nieuwe toestel blokkeren. Bekijk de algemene voorwaarden voor meer informatie. Wees erop attent dat je na het versturen van je oude toestel, deze niet meer kunt terugkrijgen.
+          - button "Terug"
+          - button "Doorgaan" [disabled]
+          - button "Afsluiten"
+    `,
+    NO: `
+        - dialog "Velg din nåværende enhet og start innbytte!":
+          - heading "Velg din nåværende enhet og start innbytte!" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: "Angi type enhet:"
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: "Angi produsent:"
+          - button "Angi produsent:" [expanded]
+          - region "Angi produsent:":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "Slik fungerer innbytte:" [level=2]
+          - paragraph: 01 Se hva innbytteenheten din er verdt Svar på noen spørsmål og få en vurdering av innbytteverdien. Vi krediterer din valgte betalingsmåte når vi har mottatt og vurdert innbytteenheten.
+          - paragraph: 02 Forberede innbyttet Du kan beholde innbytteenheten til du har fått den nye enheten. Vi sender en innbyttepakke som du bruker for å sende den gamle enheten til oss.
+          - paragraph: 03 Send inn innbytteenheten innen 14 dager fra du har mottatt den nye enheten Etter at vi har mottatt innbytteenheten, inspiserer vi den og vurderer tilstanden. Hvis den er i den tilstanden du har oppgitt, er innbyttet fullført. Hvis enheten ikke er i den tilstanden du har oppgitt, får du en e-post med anvisninger om hva du skal gjøre videre.
+          - paragraph:
+            - text: Du vil motta en forhåndsbetalt returetikett sammen med din nye enhet. Bruk den til å sende inn din gamle enhet. Den må være hos oss innen 14 dager fra mottakelsen av din nye enhet, ellers kan vi ikke tilby deg innbytte-rabatten. *Samsung Electronics Nordic vil behandle de personopplysningene du oppgir for å kunne delta i innbytte (for eksempel IMEI-nummer). For mer informasjon, vennligst les
+            - link "her":
+              - /url: https://www.samsung.com/no/info/privacy/
+            - text: .
+          - button "tilbake"
+          - button "Fortsett" [disabled]
+          - button "Lukk"
+    `,
+    PE: `
+        - dialog "Selecciona tu equipo a reciclar":
+          - heading "Selecciona tu equipo a reciclar" [level=1]
+          - paragraph: Introduce el código IMEI (si tienes un dispositivo 3G/4G/5G) o el número de serie (si tienes un dispositivo WiFi)
+          - separator
+          - separator
+          - separator
+          - separator
+          - text: Categoría
+          - radiogroup:
+            - img
+            - text: /.+/
+          - progressbar
+          - text: Cargando contenido... Por favor, espera un momento.
+          - separator
+          - heading "¿Cómo Funciona Plan Canje Galaxy?" [level=2]
+          - text: "01"
+          - paragraph: Selecciona tu smartphone o tablet actual
+          - paragraph: Cuando tengas decidido cuál será tu nuevo smartphone Samsung Galaxy, selecciona el modelo de smartphone actual para empezar el proceso del Plan Canje Galaxy
+          - text: "02"
+          - paragraph: Cotiza
+          - paragraph: Responde tres (3) preguntas simples para determinar el valor estimado del bono que podrá recibir por aplicar al Plan Canje Galaxy
+          - text: "03"
+          - paragraph: Compra tu nuevo Smartphone
+          - paragraph: "Finaliza la compra de tu nuevo smartphone Samsung Galaxy en Samsung.com.Importante : Al momento de la compra pagarás el precio total de tu nuevo Galaxy.A partir del momento en que recibas tu nuevo smartphone Samsung Galaxy, un asesor especialista del Plan Canje Galaxy se pondrá en contacto contigo para acompañarte en el proceso."
+          - text: "04"
+          - paragraph: Entrega tu smartphone actual y recibe tu bonificación
+          - paragraph: Una vez que haya entregado el smartphone a renovar, se verificará su condición y se determinará el valor de bonificación final. Si el valor de bonificación final difiere del valor estimado durante la cotización, le contactaremos. Finalmente, si el valor corresponde a la cotización, se le realizará una transferencia bancaria por el valor de la bonificación final aprobada.
+          - paragraph:
+            - text: Al momento de la compra pagarás el precio de tu nuevo producto. Cuando recibas tu nuevo producto, un asesor especializado de
+            - strong: Plan Canje Galaxy
+            - text: de nuestro proveedor oficial, te enviará un correo electrónico el cual deberás responder para iniciar el proceso. Luego del recojo de tu dispositivo actual, se realizará una evaluación física de tu dispositivo y se enviará una cotización final. Recibirás el valor aceptado en un plazo de 20 días hábiles.
+            - link "Aplican Términos y Condiciones":
+              - /url: https://www.samsung.com/pe/trade-in-legal/
+          - button "Regresar"
+          - button "Continuar" [disabled]
+          - button "Cerrar"
+    `,
+    PK: `
+        - dialog "Select your old device":
+          - heading "Select your old device" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Category
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Brand
+          - button "Select brand" [expanded]
+          - region "Select brand":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "How it works" [level=2]
+          - paragraph: 01 Choose your new Samsung device and confirm the condition of your old one. You will see an estimated trade-in value.
+          - paragraph: 02 Keep your old product ready with device data completely removed / factory reset. Our trade-in partner will get in touch with you within 3-5 business days for doorstep evaluation and pickup of old device as well as handing over of the new device at the same time.
+          - paragraph: 03 Upon successful evaluation, our Trade-In Partner's representative will confirm the initial estimate, and if the physical evaluation doesn't match the request submitted online, the Trade-in partner will collect the difference in the amount along with the new device amount before handing it over
+          - paragraph: 04 Please declare strictly the real condition of your device. In case of misdeclaration, the initial estimate shown, will not be applicable and will be subject to revision on site. You will have the right to refuse or accept the revised estimate based on re-valuation in which case your order will be cancelled or processed accordingly
+          - paragraph: Please note this service is only available in Lahore. In case you select another city, the order will be cancelled
+          - paragraph:
+            - text: Please note that this is an estimated value and the final value will be given after physical device evaluation. If you are trading in an old Smartphone, you will have to pay for the difference amount in cash at the time of new device's delivery. For more information on our trade-in process, read the full
+            - link "Samsung Online Trade-in T&C's":
+              - /url: https://images.samsung.com/is/content/samsung/assets/pk/terms-and-conditions/deals/SEPAK_736_Regen-Trade-In-TnCs.pdf
+          - button "Back"
+          - button "Next" [disabled]
+          - button "Close"
+    `,
+    PL: `
+        - dialog "Wybierz urządzenie, które chcesz użyć w Programie Odkup":
+          - heading "Wybierz urządzenie, które chcesz użyć w Programie Odkup" [level=1]
+          - text: Kategoria
+          - radiogroup:
+            - img
+            - text: /.+/
+          - checkbox "Uszkodzony ekran"
+          - text: Uszkodzony ekran Marka
+          - button "Wybierz model" [expanded]
+          - region "Wybierz model":
+            - list:
+              - listitem: /.+/
+          - paragraph:
+            - paragraph:
+              - text: "Po opłaceniu zamówienia otrzymasz instrukcję drogą mailową. Zostaniesz poinformowany gdzie i jak odesłać stare urządzenie, aby zostało poprawnie zweryfikowane. Kwoty podane w ramach programu Odkup są kwotami szacunkowymi. Wysokość finalnej wyceny jest zależna od faktycznego stanu urządzenia. Szczegółowe informacje na temat stanu urządzenia znajdziesz na stronie:"
+              - link "http://odkup.samsung.pl/":
+                - /url: http://odkup.samsung.pl/
+              - text: "Korzystając z programu Odkup, akceptujesz regulamin usługi. Pełny regulamin:"
+              - link "link":
+                - /url: https://images.samsung.com/is/content/samsung/assets/pl/regulaminy_2025/Regulamin_Programu_Odkup_Instant.pdf
+          - button "Zamknij"
+          - button "Dalej" [disabled]
+          - button "Zamknij"
+    `,
+    PT: `
+        - dialog "Que dispositivo quer entregar?":
+          - heading "Que dispositivo quer entregar?" [level=1]
+          - text: Categoria
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Marca
+          - button "Qual a marca do seu dispositivo?" [expanded]
+          - region "Qual a marca do seu dispositivo?":
+            - list:
+              - listitem: /.+/
+          - paragraph:
+            - text: Note que, quando simula a valorização do seu dispositivo antigo, se trata de uma estimativa. O valor de retoma pode ser ajustado quando a World Business concluir a sua avaliação final. Recomendamos que leia as
+            - link "Perguntas Frequentes":
+              - /url: https://www.samsung.com/pt/campanha-retomas/#Accordion_Mobile
+            - text: e a nossa
+            - link "Política de Privacidade":
+              - /url: https://www.samsung.com/pt/info/privacy/
+          - button "Voltar"
+          - button "Continuar" [disabled]
+          - button "Fechar"
+    `,
+    RO: `
+        - dialog "Alege dispozitivul tău":
+          - heading "Alege dispozitivul tău" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Alege tipul dispozitivului oferit spre vânzare
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Alege producătorul dispozitivului tău
+          - button "Producător" [expanded]
+          - region "Producător":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "Cum funcționează programul Trade-in" [level=2]
+          - text: "01"
+          - paragraph: Alege dispozitivul
+          - paragraph: Alege dispozitivul Samsung și dispozitivul oferit spre vânzare prin programul Trade-in
+          - text: "02"
+          - paragraph: Determină valoarea dispozitivului oferit spre vânzare
+          - paragraph: Răspunde la câteva întrebări simple pentru a determina valoarea estimată a dispozitivului oferit spre vânzare
+          - text: "03"
+          - paragraph: Folosește un dispozitiv eligibil
+          - paragraph: După ce ai plasat comanda, vei primi un e-mail cu informații despre expedierea dispozitivului oferit spre vânzare. Te rugăm să citești cu atenție instrucțiunile.
+          - text: "04"
+          - paragraph: Confirmarea asupra stării dispozitivului oferit spre vânzare
+          - paragraph: În momentul în care dispozitivul oferit spre vânzare ajunge la partener pentru verificare, starea acestuia va fi evaluată, iar valoarea sa finală va fi determinată. Dacă valoarea finală a dispozitivului este diferită de cea estimată inițial, Samsung va iniția un proces de recuperare a creanței aferente diferenței.
+          - paragraph:
+            - text: Folosind serviciile noastre de Trade-in, ești de acord cu Termenii & Condițiile Samsung și Termenii & Condițiile Foxway asociate cu programul Trade-in. Pentru mai multe detalii, accesează acest
+            - link "link":
+              - /url: https://www.samsung.com/ro/trade-in/
+          - button "Înapoi"
+          - button "Pasul următor" [disabled]
+          - button "Închide"
+    `,
+    SA_EN: `
+        - dialog "Select your old device":
+          - heading "Select your old device" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Category
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Brand
+          - button "Select brand or start typing" [expanded]
+          - region "Select brand or start typing":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "How it works?" [level=2]
+          - paragraph: 01 Choose your new Samsung device and confirm the condition of your old one. You will see an estimated trade-in value.
+          - paragraph: 02 Keep your old product ready. Our trade-in partner will get in touch with you for evaluation (doorstep or pick up) 7 business days after you receive your new product.
+          - paragraph: 03 Upon successful evaluation, you will receive cashback for the amount agreed upon.
+          - button "Back"
+          - button "Continue" [disabled]
+          - button "Close"
+    `,
+    SE: `
+        - dialog "Välj din nuvarande enhet och börja inbytet!":
+          - heading "Välj din nuvarande enhet och börja inbytet!" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: "Ange typ av enhet:"
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: "Ange tillverkare:"
+          - button "Ange tillverkare:" [expanded]
+          - region "Ange tillverkare:":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "Så fungerar Trade in" [level=2]
+          - paragraph: 01 Se vad din inbytesenhet är värd Svara på några enkla frågor om modell, minne och skick för ett uppskattat inbytesvärde.
+          - paragraph: 02 Förbered för inbytet Du kan behålla inbytesenheten tills du har fått din nya enhet. Du kommer att få en förbetald returetikett tillsammans med din nya enhet, använd den för att skicka in din gamla enhet.
+          - paragraph: 03 Skicka in din inbytesenhet inom 14 dagar från att du mottagit din nya enhet När vi mottagit din inbytesenhet kontrolleras skicket. Är vi överens slutförs inbytet. Om inte, kontaktar vi dig för en ny värdering.
+          - paragraph:
+            - text: Du kommer att få en förbetald returetikett tillsammans med din nya enhet, använd den för att skicka in din gamla enhet. Den behöver vara oss tillhanda inom 14 dagar från mottagandet av din nya enhet. Packa inbytesenehten väl. Använd gärna emballaget du får din nya enhet i, men behåll originalförpackningen som du behöver om du vill utnyttja din returrätt. *Samsung Electronics Nordic kommer att behandla de personuppgifter som du fyller i för att ta del av inbyte (t.ex. IMEI nummer). För mer information, vänligen läs
+            - link "här":
+              - /url: https://www.samsung.com/se/info/privacy/
+            - text: .
+          - button "Gå tillbaka"
+          - button "Fortsätt" [disabled]
+          - button "Stäng"
+    `,
+    SA: `
+        - dialog "حدد جهازك القديم":
+          - heading "حدد جهازك القديم" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: الفئة
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: العلامة التجارية
+          - button "حدد الجهاز أو ابدأ الكتابة" [expanded]
+          - region "حدد الجهاز أو ابدأ الكتابة":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "آلية العمل" [level=2]
+          - paragraph: 01 اختر أحد أجهزة سامسونج الجديدة وقم بتأكيد حالة جهازك القديم. ستلاحظ وجود قيمة استبدال تقديرية.
+          - paragraph: 02 أبقِ جهازك في وضع استعداد دائم سيتصل بك شريكنا في عملية الاستبدال لتقييم واستلام جهازك القديم 7 أيام عمل بعد استلامك الجهاز الجديد.
+          - paragraph: 03 بعد إتمام عملية التقييم بنجاح، ستحصل على استرداد نقدي بالقيمة المتفق عليها.
+          - button "رجوع"
+          - button "الاستمرار" [disabled]
+          - button "إغلاق"
+    `,
+    SG: `
+        - dialog "Select your device":
+          - heading "Select your device" [level=1]
+          - separator
+          - separator
+          - separator
+          - text: Category
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Brand
+          - button "Select Brand" [expanded]
+          - region "Select Brand":
+            - separator
+            - list:
+              - listitem: /.+/
+          - heading "How Trade-In Works:" [level=2]
+          - paragraph: 01 Choose your new Samsung device and confirm the condition of your existing device. If your existing device is eligible for trade-in, an estimated trade-in value for your existing device will be presented.
+          - separator
+          - paragraph: 02 Get an instant discount on your new Samsung device.
+          - separator
+          - paragraph: 03 Back up your files & photos, perform a factory reset, remove any SIM and microSD cards, and provide your existing device to our trade-in partner within 3 business days of receipt of your new Samsung device. Our trade-in partner will confirm the collection date and time with you.
+          - separator
+          - paragraph: "04 Please declare the model, storage size and condition of your existing device accurately. Any inaccurate declaration may result in clawback of either: (A) the full value of the trade-in and overtrade bonus (if any) OR (B) the difference between (i) the initial estimated trade-in value and (ii) the actual trade-in value based on the device&quot;s actual condition as assessed by CompAsia."
+          - separator
+          - paragraph:
+            - text: Please refer to the
+            - link "Samsung Trade-In Page":
+              - /url: https://www.samsung.com/sg/shop-faq/trade-in/
+            - text: for more information as well as the terms and conditions. We use your IMEI or serial number to check whether you are a New Galaxy Club member and eligible for this trade-in offer. See our
+            - link "Privacy Policy":
+              - /url: https://www.samsung.com/sg/info/privacy/
+            - text: for how we handle your personal data. If you agree, please proceed with entering your IMEI or serial number.
+          - button "Back"
+          - button "Continue" [disabled]
+          - button "Close"
+    `,
+    SI: `
+        - dialog "Katero napravo želite zamenjati?":
+          - heading "Katero napravo želite zamenjati?" [level=1]
+          - text: Kategorije
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Proizvajalec
+          - button "Izberite proizvajalec" [expanded]
+          - region "Izberite proizvajalec":
+            - separator
+            - list:
+              - listitem: /.+/
+          - paragraph: Ne moremo vam zaračunati stroškov, če nam svojih naprav ne pošljete v določenem času. Za več informacij preberite celotne pogoje in pogoje zamenjave za Samsung Shop Online. Vaše osebne podatke bomo uporabljali v skladu z našo politiko zasebnosti.
+          - button "Nazaj"
+          - button "Nadaljuj" [disabled]
+          - button "Zapri"
+    `,
+    TH: `
+        - dialog "เลือกรุ่นสมาร์ทโฟนของคุณ":
+          - heading "เลือกรุ่นสมาร์ทโฟนของคุณ" [level=1]
+          - separator
+          - separator
+          - separator
+          - separator
+          - text: ประเภท
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: แบรนด์
+          - button "เลือกแบรนด์" [expanded]
+          - region "เลือกแบรนด์":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "วิธีการนำมือถือเก่ามาแลกรับส่วนลด" [level=2]
+          - paragraph: 01 เลือกรุ่นสมาร์ทโฟนของคุณ
+          - paragraph: 02 ตอบแบบสอบถามเบื้องต้น เพื่อทำการประเมินมูลค่าสมาร์ทโฟน
+          - paragraph: 03 รับส่วนลดเพื่อซื้อสมาร์ทโฟน
+          - paragraph:
+            - text: เงื่อนไขและข้อกำหนดโปรโมชั่นเก่าแลกใหม่ (Trade-In)
+            - list:
+              - listitem:
+                - text: ลูกค้ารับรองว่าลูกค้าเป็นเจ้าของโทรศัพท์มือถือหรือแท็บแล็ตหรืออุปกรณ์อื่นใดตามที่บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัดกำหนดที่นำมาเข้าร่วมโปรโมชั่นเก่าแลกใหม่ (“สินค้าเครื่องเก่า”) และมีสิทธิ์ในการนำสินค้าเครื่องเก่ามาเข้าร่วมโปรโมชั่นเก่าแลกใหม่
+                - paragraph: ลูกค้าสามารถนำอุปกรณ์แล็ปท็อปมาเข้าร่วมโครงการเก่าแลกใหม่ได้ ภายใต้เงื่อนไขพิเศษดังต่อไปนี้
+                - list:
+                  - listitem: /.+/
+              - listitem:
+                - text: เงื่อนไขโปรโมชั่นเก่าแลกใหม่ จำกัดสิทธิในการขายสินค้าเครื่องเก่าสูงสุด 1 เครื่องต่อการซื้อโทรศัพท์มือถือหรือแท็บแล็ตเครื่องใหม่ 1 เครื่อง (“สินค้าเครื่องใหม่”) โดยราคาประเมินและเงื่อนไขการรับซื้อเป็นไปตามที่บริษัท รีโมบี เทคโนโลยีส์ จำกัด (“บริษัทผู้รับซื้อ”) กำหนด
+                - paragraph:
+                  - text: ตรวจสอบรายละเอียดเพิ่มเติมที่
+                  - link "https://www.samsung.com/th/tradeinpromotion/":
+                    - /url: https://www.samsung.com/th/tradeinpromotion/
+                  - text: ทั้งนี้ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ไม่ได้มีส่วนในการรับซื้อสินค้าเครื่องเก่า บริการทั้งหมดเป็นของบริษัทผู้รับซื้อ ตรวจสอบรายละเอียดเพิ่มเติมที่
+                  - link "https://www.remobie.com":
+                    - /url: https://www.remobie.com
+              - listitem: เงื่อนไขการรับซื้อและราคาซื้อขายสินค้าเครื่องเก่าดำเนินการโดยบริษัทผู้รับซื้อภายใต้บริการและเงื่อนไขที่บริษัทผู้รับซื้อกำหนด
+              - listitem: บริษัทผู้รับซื้อขอสงวนสิทธิ์ในการเป็นผู้พิจารณามูลค่าและสภาพของสินค้าเครื่องเก่าภายใต้ดุลยพินิจจากพนักงานผู้ตรวจสอบของบริษัทผู้รับซื้อ โดยในการเข้าร่วมโปรโมชั่นเก่าแลกใหม่ ถือว่าลูกค้าตกลงยอมรับราคาที่บริษัทผู้รับซื้อกำหนดแล้ว
+              - listitem:
+                - text: ลูกค้ายอมรับว่าราคาประเมินของสินค้าเครื่องเก่าที่ทำการประเมินระหว่างการสั่งซื้อ บน
+                - link "https://www.samsung.com/th":
+                  - /url: https://www.samsung.com/th
+                - text: ไม่ใช่ราคาสุทธิและเป็นราคาที่กำลังรอการประเมินสินค้าเครื่องเก่า และบริษัทผู้รับซื้อจะไม่รับประกันราคาสุทธิจนกว่าจะได้ตรวจสอบสินค้าเครื่องเก่าอย่างเป็นทางการ โดยบริษัทผู้รับซื้อขอสงวนสิทธิ์ปฏิเสธการรับสินค้าเครื่องเก่าหรือเปลี่ยนแปลงราคาสุทธิด้วยเหตุผลใดๆ หากการประเมินสินค้าเครื่องเก่าอย่างเป็นทางการพบว่าสภาพของสินค้าเครื่องเก่าไม่เป็นไปตามที่ลูกค้าได้ประเมินในขั้นตอนสั่งซื้อ ตามดุลยพินิจของบริษัทผู้รับซื้อแต่เพียงผู้เดียว
+              - listitem:
+                - text: หากสินค้าเครื่องเก่าของลูกค้ามีรอยร้าวหรือรอยแตก สามารถนำไปที่ Samsung Experience Store หรือ ร้านค้าที่ร่วมรายการ ตรวจสอบศูนย์บริการที่ร่วมรายการได้ที่
+                - link "https://www.samsung.com/th/samsung-experience-store/locations/":
+                  - /url: https://www.samsung.com/th/samsung-experience-store/locations/
+                - text: เพื่อตรวจสอบและประเมินราคารับซื้อได้ ราคาและเงื่อนไขเป็นไปตามที่บริษัทผู้รับซื้อกำหนด
+              - listitem: สินค้าเครื่องเก่าของลูกค้าต้องสามารถลงชื่อออก (Sign out) จากบัญชีทั้งหมดได้ เช่น บัญชี Google หรือ Samsung Account เป็นต้น
+              - listitem: บริษัทผู้รับซื้อ และ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ไม่สามารถดำเนินการหรือรับผิดชอบในการถ่ายโอนข้อมูลจากสินค้าเครื่องเก่าไปยังโทรศัพท์เครื่องใหม่ได้ ลูกค้าต้องทำการสำรองข้อมูลของตนก่อนวันที่ส่งมอบสินค้าเครื่องเก่าให้แก่บริษัทผู้รับซื้อ
+              - listitem: ลูกค้ายอมรับว่าลูกค้าเป็นผู้รับผิดชอบในการลบและ/หรือสำรองข้อมูลของลูกค้าในสินค้าเครื่องเก่า และ ลูกค้ายืนยันว่าข้อมูลทั้งหมดในสินค้าเครื่องเก่าจะถูกลบก่อนส่งมอบให้แก่บริษัทผู้รับซื้อ ทั้งนี้ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ไม่มีส่วนรับผิดชอบเกี่ยวกับข้อมูลที่ยังอยู่ในสินค้าเครื่องเก่าทุกประการ
+              - listitem: บริษัทผู้รับซื้อ และ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ที่จะไม่คืนสินค้าเครื่องเก่า หลังจากลูกค้ารับเงินและ/หรือส่วนลด และทางบริษัทผู้รับซื้อได้รับสินค้าเครื่องเก่าเป็นที่เรียบร้อยแล้ว ไม่ว่าจะด้วยเหตุผลใดๆ
+              - listitem:
+                - text: หากลูกค้ามีการปฏิเสธการสั่งซื้อ ยกเลิก หรือคืนสินค้าโทรศัพท์มือถือหรือแท็บแล็ตซัมซุงที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ โดยในคำสั่งซื้อมีสินค้าอื่นรวมอยู่ด้วย ลูกค้าจำเป็นต้องคืนทั้งคำสั่งซื้อ ไม่สามารถแยกคืน (partial return) ได้ ลูกค้าสามารถตรวจสอบเงื่อนไขการส่งคืนสินค้าเพิ่มเติมได้ที่
+                - link "https://www.samsung.com/th/shop-faq/returns-and-cancellations/return-policy/":
+                  - /url: https://www.samsung.com/th/shop-faq/returns-and-cancellations/return-policy/
+              - listitem:
+                - text: การรับประกันสินค้าเป็นไปตามที่ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด กำหนด โปรดตรวจสอบรายละเอียดที่
+                - link "https://www.samsung.com/th/support/warranty/":
+                  - /url: https://www.samsung.com/th/support/warranty/
+                - text: ในส่วนของ Samsung Care+ โปรดตรวจสอบรายละเอียดและเงื่อนไขได้ที่
+                - link "https://www.samsung.com/th/offer/samsung-care-plus/":
+                  - /url: https://www.samsung.com/th/offer/samsung-care-plus/
+              - listitem: รายการส่งเสริมการขายนี้ไม่สามารถโอนสิทธิให้ผู้อื่น ซื้อขาย หรือแลกเปลี่ยนเป็นเงินสด ส่วนลด หรือสิ่งของอื่นได้
+              - listitem: ในการเข้าร่วมโปรโมชั่นเก่าแลกใหม่นี้ ถือว่าลูกค้ายินยอมให้บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด บริษัทผู้รับซื้อ และพาร์ทเนอร์ของบริษัทผู้รับซื้อเก็บรวบรวม ใช้ หรือเปิดเผยข้อมูลส่วนบุคคลของลูกค้า ได้แก่ ชื่อ นามสกุล อายุ หมายเลขบัตรประจำตัวประชาชน ข้อมูลตามบัตรประชาชน เบอร์โทรศัพท์ และเลข IMEI ("ข้อมูลส่วนบุคคล") เพื่อวัตถุประสงค์ในการดำเนินรายการส่งเสริมการขายเก่าแลกใหม่ เท่านั้น โดยลูกค้าตกลงยินยอมให้บริษัทผู้รับซื้อ เก็บรักษาข้อมูลส่วนบุคคลของลูกค้า ตราบเท่าที่วัตถุประสงค์ของการนำข้อมูลดังกล่าวไปใช้ยังคงมีอยู่
+              - listitem: หากบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ตรวจพบว่ามีการทุจริต หรือมีการกรอกรายละเอียดที่ผิดพลาด หรือทำผิดเงื่อนไข จะถือว่าลูกค้าหมดสิทธิในการได้รับของสมนาคุณ หรือสิทธิพิเศษทั้งหมด หรือหากบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ได้มีการให้สิทธิแก่ลูกค้าแล้ว บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ในการเรียกค่าเสียหายจากลูกค้า
+              - listitem: ในกรณีที่ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ตรวจสอบและพบการกระทำใดๆ ที่เข้าข่ายทุจริต หรือทำผิดเงื่อนไข ทางบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด มีสิทธิที่จะปฎิเสธการรับซื้อสินค้าเครื่องเก่าของลูกค้า และยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ได้ ทั้งนี้ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ในการดำเนินคดีตามกระบวนการทางกฎหมาย หากตรวจสอบและพบว่าลูกค้ามีความประสงค์ที่กระทำความทุจริตจริง
+              - listitem: กรณีมีข้อพิพาทให้ถือว่าคำตัดสินของบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ถือเป็นที่สิ้นสุด
+              - listitem:
+                - text: ลูกค้าสามารถตรวจสอบรายละเอียดเงื่อนไขการรับซื้อเครื่องเก่าเพิ่มเติมได้ที่ Call Center 02-460-9595 ทุกวัน ระหว่างเวลา 11.00 น. – 20.30 น. และ
+                - link "https://www.samsung.com/th/tradeinpromotion/":
+                  - /url: https://www.samsung.com/th/tradeinpromotion/
+              - listitem: หากลูกค้ามีข้อสงสัยหรือสอบถามเกี่ยวกับรายละเอียดสินค้า ติดต่อ Call Center เบอร์ 1282 ระหว่างเวลา 8.00 น. – 22.00 น.
+            - text: เงื่อนไขและข้อกำหนดโปรโมชั่นเก่าแลกใหม่เพิ่มเติม (เฉพาะลูกค้าที่ซื้อสินค้าผ่าน
+            - link "https://www.samsung.com/th":
+              - /url: https://www.samsung.com/th
+            - text: เท่านั้น) สำหรับพื้นที่จัดส่งภายในเขตกรุงเทพมหานคร, นครปฐม, นนทบุรี, ปทุมธานี และสมุทรปราการ หรือรับเครื่องใหม่พร้อมแลกเครื่องเก่าในวันเดียวกันที่ Samsung Experience Store หรือ ศูนย์บริการ (Samsung Service Center)
+            - list:
+              - listitem:
+                - text: ในกรณีที่ลูกค้าที่อยู่นอกพื้นที่จัดส่งภายในเขตกรุงเทพมหานคร, นครปฐม, นนทบุรี, ปทุมธานี และสมุทรปราการ ต้องการนำโทรศัพท์มือถือหรือแท็บแล็ตที่นำมาเข้าร่วมโปรโมชั่นเก่าแลกใหม่จะต้องทำคำสั่งซื้อที่
+                - link "https://www.samsung.com/th":
+                  - /url: https://www.samsung.com/th
+                - text: ให้เสร็จสิ้นสมบูรณ์ และสามารถไปรับสินค้าเครื่องใหม่ที่ Samsung Experience Store หรือ ศูนย์บริการ ตามที่ปรากฎในเว็บไซต์ข้างต้น
+              - listitem: ในวันที่พนักงานของบริษัทผู้รับซื้อเข้าไปรับสินค้าเครื่องเก่า ณ วัน/เวลา/สถานที่ที่ลูกค้าระบุ หรือในวันที่ลูกค้าทำการรับเครื่องใหม่พร้อมแลกเครื่องเก่าที่ Samsung Experience Store หรือ ศูนย์บริการ ลูกค้าต้องสามารถยืนยันตัวตนซึ่งตรงกับบัตรประจำตัวประชาชนได้ ทั้งนี้ หากลูกค้าไม่สามารถยืนยันตัวตนได้ หรือรายละเอียดของลูกค้าไม่ตรงกับบัตรประชาชน บริษัทผู้รับซื้อขอสงวนสิทธิ์ที่จะไม่รับสินค้าเครื่องเก่า และยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่
+              - listitem: หากลูกค้าไม่สามารถส่งมอบสินค้าเครื่องเก่าให้แก่บริษัทผู้รับซื้อได้ไม่ว่าด้วยสาเหตุใดก็ตาม บริษัทผู้รับซื้อมีสิทธิ์ในการยกเลิกส่วนลดที่เกิดจากโปรโมชั่นเก่าแลกใหม่ รวมถึงการยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ได้ทันที ทั้งนี้ กรณีลูกค้าถูกยกเลิกคำสั่งซื้อสินค้าแล้ว ให้ถือว่าคำสั่งซื้อทั้งรายการ ซึ่งรวมถึงสิทธิ์ประโยชน์ใดๆ ในคำสั่งซื้อนั้นจะถูกยกเลิกทั้งหมดด้วย
+              - listitem: ในกรณีที่พนักงานของบริษัทผู้รับซื้อเข้าไปรับสินค้าเครื่องเก่า ณ วัน/เวลา/สถานที่ที่ลูกค้าระบุ หากสภาพของสินค้าเครื่องเก่าไม่ตรงตามสภาพที่ลูกค้าระบุในการประเมินระหว่างการสั่งซื้อ บริษัทผู้รับซื้ออาจมีการเรียกเก็บเงินส่วนต่างระหว่างมูลค่าสินค้าเครื่องเก่าตามสภาพจริงในขณะส่งมอบกับมูลค่าจากการประเมินระหว่างการสั่งซื้อตามโปรโมชั่นเก่าแลกใหม่ หรืออาจปฏิเสธการรับซื้อสินค้าเครื่องเก่าของลูกค้าและยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ได้ ทั้งนี้ หากลูกค้าปฏิเสธการชำระเงินส่วนต่างดังกล่าว ให้ถือว่าเป็นการยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ด้วย โดยกรณีที่คำสั่งซื้อถูกยกเลิกไม่ว่าจากกรณีใด ให้ถือว่าคำสั่งซื้อทั้งรายการ ซึ่งรวมถึงสิทธิประโยชน์ใดๆ ในคำสั่งซื้อนั้นจะถูกยกเลิกทั้งหมดด้วย
+              - listitem: ในกรณีที่พนักงานของบริษัทผู้รับซื้อเข้าไปรับสินค้าเครื่องเก่า ณ วัน/เวลา/สถานที่ที่ลูกค้าระบุ ลูกค้าจะไม่สามารถยกเลิกหรือเปลี่ยนแปลงแก้ไขข้อมูลใด ๆ หลังจากยืนยันคำสั่งซื้อได้ ทั้งนี้ผู้ขนส่งของบริษัทผู้รับซื้อจะติดต่อลูกค้าเพื่อนัดหมายการส่งสินค้าเครื่องใหม่ตามคำสั่งซื้อ ลูกค้าสามารถขอเลื่อนการส่งมอบสินค้าเครื่องเก่าได้อีกเพียง 1 ครั้ง โดยลูกค้าสามารถแจ้งขอเลื่อนการส่งมอบสินค้าเครื่องเก่าผ่านทางเบอร์โทรศัพท์ที่ทางบริษัทผู้รับซื้อโทรไปยืนยันนัดหมายในครั้งแรก การเลื่อนการส่งมอบสินค้าเครื่องเก่าให้แก่บริษัทผู้รับซื้อ การนัดหมายรับสินค้าเก่าที่เลื่อนนี้ต้องอยู่ภายใน 5 วันทำการนับตั้งแต่ลูกค้าได้รับสินค้าเครื่องใหม่ หากผู้ขนส่งของบริษัทผู้รับซื้อไม่สามารถติดต่อลูกค้าได้ ทางบริษัทผู้รับซื้อจะทำการแจ้งกลับมายัง บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ทั้งนี้ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ในการยกเลิกคำสั่งซื้อและคืนเงินให้แก่ลูกค้า และถือว่าลูกค้าสละสิทธิการรับของสมนาคุณและสิทธิพิเศษทั้งหมด อีกทั้งบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ในการไม่ชดเชยให้ในทุกกรณี และหากลูกค้าต้องการสินค้า ลูกค้าจะต้องทำรายการสั่งซื้อเข้ามาใหม่ โดยถือว่าเป็นการสละสิทธิในส่วนของสมนาคุณหรือสิทธิพิเศษทั้งหมด
+              - listitem: ในกรณีที่ลูกค้าทำการรับเครื่องใหม่พร้อมแลกเครื่องเก่าที่ Samsung Experience Store หรือ ศูนย์บริการ พนักงานผู้ตรวจสอบของบริษัทผู้ซื้อจะประเมินสภาพของสินค้าเครื่องเก่า หากสภาพของสินค้าเครื่องเก่าไม่ตรงตามสภาพที่ลูกค้าประเมินในระหว่างการสั่งซื้อ ลูกค้ามีทางเลือก ดังนี้
+              - list:
+                - listitem: /.+/
+          - button "ย้อนกลับ"
+          - button "ถัดไป" [disabled]
+          - button "ปิด"
+    `,
+    SK: `
+        - dialog "Ako funguje výmena:":
+          - heading "Ako funguje výmena:" [level=1]
+          - separator
+          - separator
+          - separator
+          - separator
+          - text: Kategórie
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: Značka
+          - button "Vyber značku svojho zariadenia" [expanded]
+          - region "Vyber značku svojho zariadenia":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - heading "Ako funguje výmena:" [level=2]
+          - text: "01"
+          - paragraph: Skontroluj hodnotu zariadenia určeného na výmenu
+          - paragraph: Po zodpovedaní niekoľkých otázok sa okamžite uplatní zľava v odhadovanej hodnote tvojho zariadenia. Zľavu je možné využiť len v prípade úhrady platobnou kartou.
+          - text: "02"
+          - paragraph: Príprava na výmenu
+          - paragraph: Zariadenie, ktoré sa má vymeniť, si môžete ponechať, kým nedostanete nové zariadenie. Následne dostanete e-mail s informáciou, ako poslať staré zariadenie späť. Okrem toho budete môcť rýchlo a jednoducho preniesť údaje zo starého zariadenia do nového pomocou funkcie Smart Switch.
+          - text: "03"
+          - paragraph: Zariadenie zašli na výmenu do 20 dní od obdržania nového zariadenia
+          - paragraph: Priprav svoje staré zariadenie určené na výmenu, zabaľ ho tak, aby sa s ním v preprave nič nestalo, nalep na krabicu DHL štítok, ktorý sme ti poslali do emailu a zanes balíček do vybraného DHL miesta.
+          - text: "04"
+          - paragraph: Dokončenie výmeny
+          - paragraph: Po prijatí zariadenia určeného na výmenu ho skontrolujeme a posúdime jeho stav. Ak sa uvedený stav zhoduje s tvojím, výmena bude dokončená. Ak je zariadenie v inom ako uvedenom stave, obdržíš e-mail s ďalšími pokynmi.
+          - paragraph: Upozorňujeme, tvoje staré zariadenie musíme dostať do 20 dní od prijatia tvojho nového telefónu, ak zvolíš Program Prevod na účet, pokiaľ zvolíš Program Okamžitá výhoda, musíš svoje staré zariadenie odoslať Foxway v priebehu 3 pracovných dní od prijatia nového telefónu. V opačnom prípade nebudú dodržané pravidlá akcie Trade-in a v krajnom prípade bude váš nový telefón zablokovaný systémom Knox Guard. Viac informácií nájdeš tu Podmienky akcie *Spoločnosť Samsung Electronics Czech and Slovak, s.r.o. spracúva osobné údaje, ktoré si poskytol na dokončenie výmeny (napr. kód IMEI). Podmienky akcie a informácie o spracovaní osobných údajov. Viac v Informácii o spracúvaní osobných údajov
+          - button "Späť"
+          - button "Ďalšie" [disabled]
+          - button "Zavrieť"
+    `,
+    TW: `
+        - dialog "請選擇您欲回收之舊機型號":
+          - heading "請選擇您欲回收之舊機型號" [level=1]
+          - separator
+          - separator
+          - separator
+          - separator
+          - paragraph:
+            - text: 實際回收價格依檢測結果，若不符合回收標準，將需送返舊機原件並執行舊機折抵差額扣款，請留意訂單交易成立後無法更換舊機型號。 詳細內容請見
+            - link "活動辦法":
+              - /url: https://www.samsung.com/tw/trade-in/#faqs
+            - text: ＊進行流程前，懇請您務必先閱讀：
+            - link "回收裝置檢測標準範例":
+              - /url: https://images.samsung.com/is/content/samsung/assets/tw/downloads/samsung_tradein_standards_guide_202312.pdf?ga=2.207899602.1160743694.1718870731-17958979.1708329371
+          - text: 選擇裝置類型
+          - radiogroup:
+            - img
+            - text: /.+/
+          - text: 選擇品牌
+          - button "選擇品牌" [expanded]
+          - region "選擇品牌":
+            - separator
+            - list:
+              - listitem: /.+/
+          - heading "舊換新服務流程說明" [level=2]
+          - text: "01"
+          - paragraph: 確認舊機型號資訊
+          - paragraph: 確認您在舊換新服務中要選購的舊機型號，並確認被回收的舊機型號符合回收名單。
+          - separator
+          - text: "02"
+          - paragraph: 優惠折抵
+          - paragraph: 確認該舊機符合舊換新的回收名單，線上完成舊機檢測並符合回收資格，將以舊機回收金額優惠折抵選購之新機。付款方式僅適用約定信用卡付款(不適用LINE PAY及SAMSUNG PAY等其他方式)。
+          - separator
+          - text: "03"
+          - paragraph: 回收舊機
+          - paragraph: 新機鑑賞期後，我們將會有專人與您約定時間和回收舊手機，舊機直送至合作舊換新夥伴-台灣美迅進行實體裝置檢測。
+          - separator
+          - text: "04"
+          - paragraph: 舊機檢測結果
+          - paragraph:
+            - text: 檢測後若舊機符合回收標準，則完成本次舊換新專案，不另行通知；不符合回收標準者，將依活動辦法對已折抵差額進行扣款。
+            - link "回收裝置檢測標準範例":
+              - /url: https://images.samsung.com/is/content/samsung/assets/tw/downloads/samsung_tradein_standards_guide_202312.pdf?ga=2.207899602.1160743694.1718870731-17958979.1708329371
+          - separator
+          - paragraph:
+            - text: 本服務中關於舊機折抵之金額，以台灣三星電子之合作廠商(美迅)之最終檢測結果為準。 本服務消費者登錄資料之目的係作為確認身份，以便進行舊機折抵，消費者同意台灣三星電子得使用登錄資料寄發本服務相關資訊。消費者於參與本服務之同時，即同意接受本服務之服務辦法與注意事項之規範。如有違反，台灣三星電子得取消其參加資格並請求損害賠償。如有任何不可歸責於台灣三星電子之事由，而使消費者所寄出或登錄之資料有遲延、遺失、錯誤、無法辨識或毀損之情況，台灣三星電子不負任何法律責任。台灣三星電子保留本服務最終解釋權與隨時修改或終止本服務之權利。 *最高回饋優惠係指指定機型/活動加碼等優惠條件且符合回收標準之舊機可享有之折抵金額，實際折抵金額以回收後最終判定為準。
+            - link "回收裝置檢測標準範例":
+              - /url: https://images.samsung.com/is/content/samsung/assets/tw/downloads/samsung_tradein_standards_guide_202312.pdf?ga=2.207899602.1160743694.1718870731-17958979.1708329371
+          - button "返回"
+          - button "繼續" [disabled]
+          - button "關閉"
+    `,
+    UA: `
+        - dialog "Виберіть свій пристрій":
+          - heading "Виберіть свій пристрій" [level=1]
+          - separator
+          - separator
+          - separator
+          - separator
+          - text: Категорія
+          - button "Left"
+          - radiogroup:
+            - img
+            - text: /.+/
+          - button "Right"
+          - text: Бренд
+          - button "Оберіть бренд" [expanded]
+          - region "Оберіть бренд":
+            - separator
+            - list:
+              - listitem: /.+/
+          - separator
+          - paragraph
+          - paragraph
+          - button "Назад"
+          - button "Продовжити" [disabled]
+          - button "Закрити"
+    `,
+  },
+
+}

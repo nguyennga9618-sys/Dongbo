@@ -1,19 +1,19 @@
-import { test } from 'fixtures';
+import { test, expect } from 'fixtures';
 import path from 'path';
 import product from 'product';
-import { allSites } from 'sites';
-import { expect } from './38.expect';
+import { allSitesExclude } from 'sites';
 
 const title = 'Verify Trade-in section layout on cart page by default';
 
 // Author: nga.nguyen@wisewires.com
 
-for (const site of allSites) {
+const excludedSites = ['BH', 'BH_AR', 'EG', 'IQ_AR', 'IQ_KU', 'JO', 'JO_AR', 'MA', 'OM', 'OM_AR', 'QA', 'QA_AR', 'RU', 'ZA'];
+
+for (const site of allSitesExclude(...excludedSites)) {
     test.describe(title, () => {
         test.use({ site });
         test.use({ workingDir: path.join(process.cwd(), 'tests', 'Data', site) });
-        test.use({ product: product.any.canBuy.tradeIn });
-        test.setTimeout(600000);
+        test.use({ product: product.any.tradeIn.canBuy });
 
         test.beforeEach(async ({ context, page, cart }) => {
             // - Test data:

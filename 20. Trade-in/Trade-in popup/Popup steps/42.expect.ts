@@ -1,0 +1,1515 @@
+export default {
+    tradeInDeviceConditions: {
+        AE: `
+            - dialog "Last step, is your device in good condition?":
+              - heading "Last step, is your device in good condition?" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: What is your device condition
+              - radiogroup:
+                - radio "Flawless Tooltip"
+                - text: Flawless Tooltip
+                - radio "Average Tooltip"
+                - text: Average Tooltip
+              - paragraph:
+                - text: Please note that this is an estimated value and the final value will be given after device evaluation. For more information on our trade-in process, read the full
+                - link "Samsung Online Trade-in T&C's":
+                  - /url: https://www.samsungtradein.ae/ae-en/terms-of-use/
+              - button "Back"
+              - button "Next" [disabled]
+              - button "Close"
+        `,
+        AE_AR: `
+            - dialog "الخطوة الأخيرة، هل جهازك بحالة جيدة؟":
+              - heading "الخطوة الأخيرة، هل جهازك بحالة جيدة؟" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: ما هي حالة جهازك؟
+              - radiogroup:
+                - radio "بلا عيوب Tooltip"
+                - text: بلا عيوب Tooltip
+                - radio "متوسط Tooltip"
+                - text: متوسط Tooltip
+              - paragraph:
+                - text: يرجى الملاحظة بأن القيمة الموضحة هنا هي تقريبية، وستحصل على القيمة النهائية بعد تقييم الجهاز. للاستعلام عن عملية الاستبدال، يرجى الاطلاع على كامل
+                - link "شروط وأحكام سامسونج المتعلقة بعملية الاستبدال عبر الانترنت":
+                  - /url: https://www.samsungtradein.ae/ae-en/terms-of-use/
+              - button "رجوع"
+              - button "التالي" [disabled]
+              - button "إغلاق"
+        `,
+        AT: `
+            - dialog "Ist dein Gerät in einem guten Zustand?":
+              - heading "Ist dein Gerät in einem guten Zustand?" [level=1]
+              - text: "01"
+              - paragraph: Lässt sich das Gerät einschalten und funktioniert ohne Ladegerät?
+              - radiogroup:
+                - radio "Nein"
+                - text: Nein
+                - radio "Ja"
+                - text: Ja
+              - text: Tooltip 02
+              - paragraph: Funktioniert der LCD-Bildschirm und ist er unbeschädigt?
+              - radiogroup:
+                - radio "Nein"
+                - text: Nein
+                - radio "Ja"
+                - text: Ja
+              - text: Tooltip 03
+              - paragraph: Ist die Vorderseite, die Rückseite und der Rahmen frei von offensichtlichen Beschädigungen (allgemeine Abnutzung ist akzeptabel)?
+              - radiogroup:
+                - radio "Nein"
+                - text: Nein
+                - radio "Ja"
+                - text: Ja
+              - text: Tooltip 04
+              - paragraph: Alle Knöpfe vorhanden und funktionieren einwandfrei?
+              - radiogroup:
+                - radio "Nein"
+                - text: Nein
+                - radio "Ja"
+                - text: Ja
+              - text: Tooltip
+              - paragraph: "*Der errechnete Betrag ist ein vorläufiger Wert, dieser kann sich nach Prüfung noch ändern. Alle Details unter tradein.samsung.at"
+              - button "Zurück"
+              - button "Fortfahren" [disabled]
+              - button "Abbrechen"
+        `,
+        BG: `
+            - 'dialog "Последна стъпка: Устройството, което заменяте в добро състояние ли е?"':
+              - 'heading "Последна стъпка: Устройството, което заменяте в добро състояние ли е?" [level=1]'
+              - paragraph: 01 Стартира ли устройството и остава ли включено без зареждане?
+              - radiogroup:
+                - radio "Да"
+                - text: Да
+                - radio "Не"
+                - text: Не
+              - text: Tooltip
+              - paragraph: 02 Дали LCD дисплеят работи и няма повреди?
+              - radiogroup:
+                - radio "Да"
+                - text: Да
+                - radio "Не"
+                - text: Не
+              - text: Tooltip
+              - paragraph: 03 Предният и заден капак и рамката са в добро състояние (общото износване е приемливо)?
+              - radiogroup:
+                - radio "Да"
+                - text: Да
+                - radio "Не"
+                - text: Не
+              - text: Tooltip
+              - paragraph: 04 Има ли всички бутони и работят ли?
+              - radiogroup:
+                - radio "Да"
+                - text: Да
+                - radio "Не"
+                - text: Не
+              - text: Tooltip
+              - paragraph:
+                - text: Когато използваш нашите услуги за замяна, ти се съгласяваш с Правилата и условията на Samsung и Правилата и условията на Foxway, свързани с програмата Trade-In. За повече подробности посети този
+                - link "линк":
+                  - /url: https://www.samsung.com/bg/trade-in/
+                - text: .
+              - button "Назад"
+              - button "Напред" [disabled]
+              - button "Затвори"
+        `,
+        CA_FR: `
+            - dialog "Votre appareil est-il en bon état?":
+              - heading "Votre appareil est-il en bon état?" [level=1]
+              - separator
+              - separator
+              - separator
+              - text: Votre appareil est-il entièrement fonctionnel et exempt de dommages ou de défauts visibles? Sélectionnez
+              - strong: Oui
+              - text: "si votre appareil répond aux conditions suivantes:"
+              - img "trade-in-info-1"
+              - text: Se met sous tension, conserve une charge et peut se connecter à un réseau sans fil, Wi-Fi et Bluetooth
+              - img "trade-in-info-2"
+              - text: "Toutes les fonctions suivantes fonctionnent : Appareils photo, haut-parleurs, boutons, ports, microphone, batterie"
+              - img "trade-in-info-3"
+              - text: Aucun dommage, y compris fissures, rayures profondes ou éclats sur le cadre, l’écran ou la vitre arrière (y compris les caméras)
+              - img "trade-in-info-4"
+              - text: L’écran est entièrement fonctionnel et exempt d’images fantômes, des rémanences ou des pixels morts visibles
+              - img "trade-in-info-5"
+              - text: Aucun signe de dommages causés par un liquide
+              - radiogroup:
+                - radio "Oui"
+                - text: Oui
+                - radio "Non"
+                - text: Non
+              - link "En savoir plus":
+                - /url: https://www.samsung.com/ca_fr/trade-in/diagnostic/
+              - text: sur la façon d’évaluer l’état de votre appareil de reprise
+              - separator
+              - paragraph:
+                - text: Le but du Programme est de vous offrir la valeur de reprise de votre appareil usagé lorsque vous achetez un nouvel appareil Samsung. Samsung Electronics Canada Inc. (« Samsung ») vous fournit L’outil de cotation de reprise (l’« Outil »), à vous, un consommateur (le « Consommateur », « vous » ou « votre ») en relation avec le programme. Cet Outil et l'ensemble de son contenu, de ses caractéristiques et de sa fonctionnalité sont la propriété de Samsung et sont gérés par elle. Toutefois, le fournisseur tiers de Samsung, Assurant Services Canada Inc. (« Assurant »), est responsable de fournir les étiquettes d'expédition, d'inspecter tous les appareils, d'évaluer et de déterminer la valeur de reprise finale. Toutes les transactions de reprise peuvent être assujetties à des frais de non-retour, des frais de condition de l’appareil ou le rejet des frais de valeur ajustée, selon le cas, et comme indiqué à la section 11 et à la section 12 des
+                - link "conditions générales":
+                  - /url: https://pages.samsung.com/ca/promotions/French/SamsungTradeInProgram_TermsofUse_FR.pdf
+                - text: du programme.
+              - paragraph: Services Assurant Canada Inc. et ses filiales et sociétés affiliées exercent leurs activités au Canada sous le nom d’Assurant®.
+              - paragraph: ®Assurant est une marque déposée d’Assurant, Inc.
+              - paragraph: © Samsung Electronics Canada Inc., 2022. Tous droits réservés. Samsung est une marque déposée de Samsung Electronics Co., Ltd., et est utilisée avec permission ».
+              - button "Arrière"
+              - button "Suivant" [disabled]
+              - button "Fermer"
+        `,
+        CZ: `
+            - dialog "Zhodnoť své staré zařízení":
+              - heading "Zhodnoť své staré zařízení" [level=1]
+              - paragraph: Zařízení se zapne a zůstane zapnuté i bez nabíječky?
+              - radiogroup:
+                - radio "Ano"
+                - text: Ano
+                - radio "Ne"
+                - text: Ne
+              - text: Bublina s nápovědou
+              - paragraph: Je LCD funkční a bez fyzického poškození?
+              - radiogroup:
+                - radio "Ano"
+                - text: Ano
+                - radio "Ne"
+                - text: Ne
+              - text: Bublina s nápovědou
+              - paragraph: Je přední část, rám i zadní kryt produktu v dobrém stavu? (Drobné opotřebení je přijatelné)
+              - radiogroup:
+                - radio "Ano"
+                - text: Ano
+                - radio "Ne"
+                - text: Ne
+              - text: Bublina s nápovědou
+              - paragraph: Má produkt všechna tlačítka, která řádně fungují?
+              - radiogroup:
+                - radio "Ano"
+                - text: Ano
+                - radio "Ne"
+                - text: Ne
+              - text: Bublina s nápovědou
+              - paragraph: Zkontroluj podmínky
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Potvrzuji, že jsem si pravidla kampaně i Informace o zpracování osobních údajů přečetl/la a souhlasím s nimi.
+                - link "Pravidla akce a Informace o zpracování osobních údajů":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/cz/pravidla/2024/trade-in/Podrobne_pravidla_TradeIn.pdf
+              - paragraph: "*Povinné pole"
+              - paragraph: Upozorňujeme, že pokud si zvolíš program „Převod na účet“, musíme obdržet tvé staré zařízení do 20 dnů od převzetí tvého nového telefonu; pokud si zvolíš program „Okamžitá výhoda“, musíš své staré zařízení odeslat společnosti Foxway do 3 pracovních dnů od převzetí nového telefonu. V opačném případě nebudou dodrženy podmínky akce Trade-in a v krajním případě bude tvůj nový telefon zablokován systémem Knox Guard. Více informací najdeš zde Podmínky akce *Společnost Samsung Electronics Czech and Slovak, s.r.o. zpracovává osobní údaje, které jsi poskytl za účelem dokončení výměny (např. kód IMEI). Podmínky akce a informace o zpracování osobních údajů. Více v Informacích o zpracování osobních údajů
+              - button "Zpět"
+              - button "Pokračovat"
+              - button "Zavřít"
+        `,
+        CO: `
+            - dialog "Último paso ¿Tu dispositivo está en buenas condiciones?":
+              - heading "Último paso ¿Tu dispositivo está en buenas condiciones?" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph: ¿El producto funciona y prende correctamente?
+              - radiogroup:
+                - radio "Si"
+                - text: Si
+                - radio "No"
+                - text: "No"
+              - paragraph: "¿La pantalla se encuentra en buen estado? : *El dispositivo enciende y funciona con normalidad *Todos los botones funcionan *Las camaras funcinan correctamente *La carcaza se encuentra en buen estado no golpes ni rayones *La pantalla no esta rota"
+              - radiogroup:
+                - radio "Si"
+                - text: Si
+                - radio "No"
+                - text: "No"
+              - paragraph: ¿ El dispositivo se encuentra libre de golpes y rayones?
+              - radiogroup:
+                - radio "Si"
+                - text: Si
+                - radio "No"
+                - text: "No"
+              - paragraph: Si tu equipo no se encuentra en las opciones indicadas, no será elegible para el programa y, por lo tanto, no recibirás ninguna oferta ni cashback por el mismo. Aplican TyC.
+              - button "Regresar"
+              - button "Continuar" [disabled]
+              - button "Cerrar"
+        `,
+        DK: `
+            - dialog "Er din enhed i god stand?":
+              - heading "Er din enhed i god stand?" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: Tænder enheden og forbliver den tændt uden en oplader?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nej"
+                - text: Nej
+              - text: Værktøjstip
+              - paragraph: Virker LCD-skærmen og er uden fysiske skader?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nej"
+                - text: Nej
+              - text: Værktøjstip
+              - paragraph: Er front, ramme og bagcover i god stand (almindeligt slid er acceptabelt)?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nej"
+                - text: Nej
+              - text: Værktøjstip
+              - paragraph: Er alle knapper til stede og virker de?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nej"
+                - text: Nej
+              - text: Værktøjstip
+              - paragraph: Se vilkårene
+              - checkbox "Jeg bekræfter, at jeg har læst og accepterer vilkår og betingelser. * Obligatorisk felt"
+              - paragraph:
+                - text: Jeg bekræfter, at jeg har læst og accepterer
+                - link "vilkår og betingelser":
+                  - /url: https://www.samsung.com/dk/offer/trade-in-flex-terms/
+                - text: .
+              - paragraph: "* Obligatorisk felt"
+              - paragraph:
+                - text: Du vil modtage en forudbetalt returetiket sammen med din nye enhed. Brug den til at sende din gamle enhed ind. Den skal være os i hænde inden for 14 dage fra modtagelsen af din nye enhed, ellers kan vi ikke tilbyde dig indbytterabatten.*Samsung Electronics Nordic vil behandle de personoplysninger, du indtaster for at deltage i indbytte (f.eks. IMEI-nummer). For mere information, læs venligst
+                - link "her":
+                  - /url: https://www.samsung.com/dk/info/privacy/
+                - text: .
+              - button "Tilbage"
+              - button "Fortsæt" [disabled]
+              - button "Luk"
+        `,
+        EE: `
+            - dialog "Palun hinda oma vana seadet:":
+              - heading "Palun hinda oma vana seadet:" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph: Kas seade lülitub sisse ja töötab ilma laadijata?
+              - radiogroup:
+                - radio "Jah"
+                - text: Jah
+                - radio "Ei"
+                - text: Ei
+              - text: Teavitustöötlus
+              - paragraph: Kas LCD ekraan töötab ja on füüsiliselt terve?
+              - radiogroup:
+                - radio "Jah"
+                - text: Jah
+                - radio "Ei"
+                - text: Ei
+              - text: Teavitustöötlus
+              - paragraph: Kas eesmine ja tagumine kaas ning raam on heas korras (tavapärane kulumine on lubatud)?
+              - radiogroup:
+                - radio "Jah"
+                - text: Jah
+                - radio "Ei"
+                - text: Ei
+              - text: Teavitustöötlus
+              - paragraph: Kas kõik nupud on olemas ja töötavad?
+              - radiogroup:
+                - radio "Jah"
+                - text: Jah
+                - radio "Ei"
+                - text: Ei
+              - text: Teavitustöötlus
+              - paragraph: Tingimused
+              - paragraph: "Enne seadme saatmist: salvesta endale olulised failid ja fotod, kustuta kõik isiklikud andmed, taasta tehaseseaded (Factory Reset) ning eemalda SIM- ja mälukaart."
+              - button "Tagasi"
+              - button "Järgmine"
+              - button "Sulge"
+        `,
+        FI: `
+            - dialog "Arvioi vanha laitteesi":
+              - heading "Arvioi vanha laitteesi" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: Käynnistyykö ja pysyykö laite käynnistettynä ilman laturia?
+              - radiogroup:
+                - radio "Kyllä"
+                - text: Kyllä
+                - radio "Ei"
+                - text: Ei
+              - paragraph: Onko LCD-näyttö toimiva ilman fyysisiä vikoja?
+              - radiogroup:
+                - radio "Kyllä"
+                - text: Kyllä
+                - radio "Ei"
+                - text: Ei
+              - paragraph: Onko etu-, runko- ja takakansi hyvässä kunnossa (normaali kuluma on hyväksyttävää)?
+              - radiogroup:
+                - radio "Kyllä"
+                - text: Kyllä
+                - radio "Ei"
+                - text: Ei
+              - paragraph: Ovatko kaikki näppäimet paikallaan ja toimivatko ne?
+              - radiogroup:
+                - radio "Kyllä"
+                - text: Kyllä
+                - radio "Ei"
+                - text: Ei
+              - text: Tarkista ehdot
+              - checkbox "Vahvistan, että olen lukenut ja hyväksyn ehdot."
+              - text: Vahvistan, että olen lukenut ja hyväksyn
+              - link "ehdot":
+                - /url: https://www.samsung.com/fi/offer/trade-in-flex-terms
+              - text: . * Pakollinen kenttä
+              - paragraph:
+                - text: Saat uuden laitteesi mukana valmiiksi maksetun palautusetiketin, jolla voit lähettää vanhan laitteesi. Sen on oltava meillä 14 päivän kuluessa uuden laitteesi vastaanottamisesta, muuten emme voi tarjota sinulle vaihtoalennusta. *Samsung Electronics Nordic käsittelee antamiasi henkilötietoja vaihdon suorittamiseksi (esim. IMEI-koodi). Lue
+                - link "lisää täältä":
+                  - /url: https://www.samsung.com/fi/info/privacy/
+                - text: .
+              - button "Takaisin"
+              - button "Jatka" [disabled]
+              - button "Sulje"
+        `,
+        FR: `
+            - dialog "Estimer la valeur de reprise de mon appareil":
+              - heading "Estimer la valeur de reprise de mon appareil" [level=1]
+              - paragraph: 01 Votre appareil est-il fonctionnel ? Infobulle
+              - radiogroup:
+                - radio "Oui"
+                - text: Oui
+                - radio "Non"
+                - text: Non
+              - link "En savoir plus":
+                - /url: https://samsung.com/fr/trade-in/diagnostic/#smartphone-tablet-watch-one
+              - paragraph: 02 Quel est l’état général de votre appareil ? Infobulle
+              - radiogroup:
+                - radio "Intact"
+                - text: Intact
+                - radio "Défectueux"
+                - text: Défectueux
+              - link "En savoir plus":
+                - /url: https://samsung.com/fr/trade-in/diagnostic/#smartphone-tablet-watch-two
+              - paragraph: 03 Quel est l’état de votre écran ? Infobulle
+              - radiogroup:
+                - radio "Intact"
+                - text: Intact
+                - radio "Micro rayures/Micro impacts"
+                - text: Micro rayures/Micro impacts
+                - radio "Rayures/impacts"
+                - text: Rayures/impacts
+                - radio "Cassé / écran brûlé / pixel defectueux / tâche noire"
+                - text: Cassé / écran brûlé / pixel defectueux / tâche noire
+              - link "En savoir plus":
+                - /url: https://samsung.com/fr/trade-in/diagnostic/#smartphone-tablet-watch-three
+              - paragraph: 04 Quel est l’état de l'arrière de l’appareil ? Infobulle
+              - radiogroup:
+                - radio "Intact"
+                - text: Intact
+                - radio "Micro impacts / Micro rayures"
+                - text: Micro impacts / Micro rayures
+                - radio "Rayures/impacts"
+                - text: Rayures/impacts
+                - radio "Cassé"
+                - text: Cassé
+              - link "En savoir plus":
+                - /url: https://samsung.com/fr/trade-in/diagnostic/#smartphone-tablet-watch-four
+              - paragraph: 05 Quel est l’état du contour de l’appareil ? Infobulle
+              - radiogroup:
+                - radio "Intact"
+                - text: Intact
+                - radio "Micro impacts / Micro rayures"
+                - text: Micro impacts / Micro rayures
+                - radio "Rayures/impacts"
+                - text: Rayures/impacts
+                - radio "Cassé"
+                - text: Cassé
+              - link "En savoir plus":
+                - /url: https://samsung.com/fr/trade-in/diagnostic/#smartphone-tablet-watch-five
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: "En cochant cette case :"
+                - paragraph: "- Je m'engage à réinitialiser mon appareil en mode usine, à le dégéolocaliser et désimlocker avant de vous l'envoyer ou je m'engage à parfaitement nettoyer mes anciens écouteurs et leur boitier avant de vous l'envoyer ainsi que mon ordinateur (non customisé/ sans traces de peinture/ sans auto-collants) . Le broker se réserve le droit d'appliquer une décote le cas échéant."
+                - paragraph: "- Je certifie que le marquage CE est apposé sur mon produit (à défaut, l'appareil sera repris à la valeur minimale)"
+                - paragraph:
+                  - text: "- J’accepte"
+                  - link "les Conditions Générales de Reprise":
+                    - /url: https://tradein.evollis.com/conditions-generales-de-reprise
+                  - text: et certifie également que mon auto-évaluation et ma saisie d’informations sont conformes à l’état réel de mon appareil.
+                - paragraph:
+                  - text: Pour plus d'information sur les critères d'évaluation, consultez la
+                  - link "FAQ":
+                    - /url: https://www.samsung.com/fr/trade-in-mobile/faq/diagnostic_mobile/
+                - paragraph: "* Obligatoire"
+              - paragraph:
+                - paragraph:
+                  - text: Si vous n’envoyez pas votre ancien appareil dans un délai de 7 jours après réception de votre nouvel appareil Samsung ou que l'ancien appareil réceptionné ne correspond pas aux informations que vous avez saisies, c’est-à-dire que l’état diagnostiqué s’avère non conforme à votre estimation en ligne, un nouveau montant de reprise vous sera proposé. L’acte de reprise ne deviendra définitif qu’à l’issue de l’acceptation expresse du nouveau montant de reprise par le client ou à défaut d’opposition à celui-ci dans un délai de 7 jours sous réserve de la prise de connaissance effective des courriels d’information, voir
+                  - link "Conditions Générales de Reprise":
+                    - /url: https://tradein.evollis.com/conditions-generales-de-reprise.
+                  - text: .
+              - button "Retour"
+              - button "Continuer" [disabled]
+              - button "Fermer"
+        `,
+        GR: `
+            - dialog "Αξιολογήστε την παλιά σας συσκευή²":
+              - heading "Αξιολογήστε την παλιά σας συσκευή²" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: Η συσκευή ανάβει και παραμένει αναμμένη χωρίς φορτιστή;
+              - radiogroup:
+                - radio "condition-radio-button"
+                - text: Ναι
+                - radio "condition-radio-button"
+                - text: Όχι
+              - text: Υπόδειξη
+              - paragraph: Η οθόνη δεν έχει υλικές ζημιές και λειτουργεί κανονικά;
+              - radiogroup:
+                - radio "condition-radio-button"
+                - text: Ναι
+                - radio "condition-radio-button"
+                - text: Όχι
+              - text: Υπόδειξη
+              - paragraph: Είναι το μπροστινό, το πλαίσιο και το πίσω κάλυμμα σε καλή κατάσταση (η μικρή φθορά είναι αποδεκτή);
+              - radiogroup:
+                - radio "condition-radio-button"
+                - text: Ναι
+                - radio "condition-radio-button"
+                - text: Όχι
+              - text: Υπόδειξη
+              - paragraph: Είναι όλα τα κουμπιά παρόντα και λειτουργούν;
+              - radiogroup:
+                - radio "condition-radio-button"
+                - text: Ναι
+                - radio "condition-radio-button"
+                - text: Όχι
+              - text: Υπόδειξη
+              - paragraph: Δείτε τους Όρους και Προϋποθέσεις
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Επιβεβαιώνω ότι διάβασα και αποδέχομαι τους
+                - link "Όρους και Προϋποθέσεις του Προγράμματος Trade In της Foxway.":
+                  - /url: https://samsungonline-gr.foxway.tech/%CE%B3%CE%B5%CE%BD%CE%B9%CE%BA%CE%BF%CE%AF-%CF%8C%CF%81%CE%BF%CE%B9-%CE%BA%CE%B1%CE%B9-%CF%80%CF%81%CE%BF%CF%8B%CF%80%CE%BF%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CF%84%CE%BF%CF%85-%CF%80%CF%81%CE%BF/
+              - paragraph: "*Υποχρεωτικό πεδίο"
+              - paragraph
+              - paragraph:
+                - paragraph:
+                  - text: "(1) Το πρόγραμμα Trade-In παρέχεται από την εταιρεία FOXWAY OÜ, με έδρα το Killustiku Põik 1, Vahi 60534, κομητεία Tartu, Εσθονία, εγγεγραμμένη στην Εσθονία με αριθμό εταιρείας 12703942. Μπορείτε να επικοινωνείτε με τη Foxway στην ηλεκτρονική διεύθυνση: helpdesk.gr@foxway.com, Δευτέρα-Παρασκευή, όλο το 24ωρο. Ο εκτιμώμενος χρόνος που ένας εκπρόσωπος της Foxway θα σας απαντήσει είναι 24 ώρες από τη λήψη του email σας. (2) Διαβάστε προσεκτικά τους όρους του προγράμματος Trade In της Foxway που μπορείτε να βρείτε"
+                  - link "εδώ":
+                    - /url: https://samsungonline-gr.foxway.tech/%CE%B3%CE%B5%CE%BD%CE%B9%CE%BA%CE%BF%CE%AF-%CF%8C%CF%81%CE%BF%CE%B9-%CE%BA%CE%B1%CE%B9-%CF%80%CF%81%CE%BF%CF%8B%CF%80%CE%BF%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CF%84%CE%BF%CF%85-%CF%80%CF%81%CE%BF/
+                  - text: . Πρέπει να τηρείτε κατά γράμμα τη διαδικασία και ιδιαίτερα τις προθεσμίες που θέτει η Foxway για την πραγματοποίηση του Trade-In. Συμπληρώστε με μεγάλη προσοχή και ακρίβεια τα στοιχεία που θα χρειαστούν στο επόμενο στάδιο. Σε περίπτωση που τα στοιχεία που υποβάλατε κατά την καταχώριση του αιτήματός σας για Trade-In είναι λανθασμένα ή θέλετε να ενημερώσετε τη Foxway για οποιαδήποτε αλλαγή αναφορικά με το αίτημά σας, πρέπει να επικοινωνήσετε άμεσα με τη Foxway στο helpdesk.gr@foxway.com. Λάβετε υπόψη ότι το αίτημα Trade-In υποβάλλεται μόνο κατά την αγορά ενός επιλέξιμου προϊόντος από το Samsung eshop, συνεπώς δεν υπάρχει δυνατότητα επαναληπτικής ή χωριστής υποβολής του. (3) To αίτημά σας για Trade-In ακυρώνεται αυτόματα εάν δεν παραδώσετε την παλιά σας συσκευή σε κάποιο από τα σημεία παράδοσης της συνεργαζόμενης με τη Foxway εταιρείας courier, εντός 14 ημερών, από τη λήψη της επιβεβαίωσης του αιτήματός σας για Trade-In από τη Foxway. Επίσης, εάν η αποστολή σας περιέχει μια συσκευή διαφορετική από αυτή που δεν έχετε καταχωρίσει για Trade-In, αυτή σας επιστρέφεται από τη Foxway και τo αίτημά σας για Trade-In ακυρώνεται αυτόματα. (4) Τα προσωπικά δεδομένα σας που συμπληρώνετε στο Samsung eshop διαβιβάζονται στην εταιρεία FOXWAY OÜ, με έδρα το Killustiku Põik 1, Vahi 60534, κομητεία Tartu, Εσθονία, εγγεγραμμένη στην Εσθονία με αριθμό εταιρείας 12703942, η οποία παρέχει το Πρόγραμμα Trade-In και λειτουργεί ως Υπεύθυνος Επεξεργασίας για να μπορέσει να σας παρέχει το πρόγραμμα Trade-In. Για να πληροφορηθείτε για τον τρόπο που η Foxway επεξεργάζεται τα προσωπικά σας δεδομένα μπορείτε να ανατρέξετε στην
+                  - link "Πολιτική Απορρήτου":
+                    - /url: https://samsungonline-gr.foxway.tech/wp-content/uploads/2024/10/privacy-policy-greek_final.pdf
+                  - text: της Foxway. (5) Για πληροφορίες σχετικά με τους όρους επεξεργασίας των δεδομένων σας από τη Samsung Electronics Ελλας, δείτε την
+                  - link "Πολιτική Απορρήτου":
+                    - /url: https://www.samsung.com/gr/info/privacy/local/
+                  - text: .
+              - button "Πίσω"
+              - button "Επόμενο"
+              - button "Κλείσιμο"
+        `,
+        HR: `
+            - dialog "Za koji uređaj želite izvršiti otkup?":
+              - heading "Za koji uređaj želite izvršiti otkup?" [level=1]
+              - paragraph: Uključuje li se uređaj i ostaje li uključen bez punjača?
+              - radiogroup:
+                - radio "Da"
+                - text: Da
+                - radio "Ne"
+                - text: Ne
+              - text: Objašnjenje
+              - paragraph: Radi li LCD i je li bez fizičkih oštećenja?
+              - radiogroup:
+                - radio "Da"
+                - text: Da
+                - radio "Ne"
+                - text: Ne
+              - text: Objašnjenje
+              - paragraph: Jesu li prednji i stražnji poklopac i okvir u dobrom stanju (prihvatljivo je normalno habanje)?
+              - radiogroup:
+                - radio "Da"
+                - text: Da
+                - radio "Ne"
+                - text: Ne
+              - text: Objašnjenje
+              - paragraph: Jesu li na mjestu i rade li sve tipke?
+              - radiogroup:
+                - radio "Da"
+                - text: Da
+                - radio "Ne"
+                - text: Ne
+              - text: Objašnjenje
+              - paragraph
+              - paragraph: Mogu se naplatiti troškovi ako nam ne pošaljete svoje uređaje unutar navedenog vremena. Za više informacija pročitajte pune Uvjete i odredbe zamjene za Samsung Shop Online. Vaše osobne podatke koristit ćemo u skladu s našom Politikom privatnosti
+              - button "Povratak"
+              - button "Nastavi"
+              - button "Zatvori"
+        `,
+        HU: `
+            - dialog "Add meg régi készüléked állapotát!":
+              - heading "Add meg régi készüléked állapotát!" [level=1]
+              - paragraph: Bekapcsol a készülék és bekapcsolva marad töltő nélkül?
+              - radiogroup:
+                - radio "Igen"
+                - text: Igen
+                - radio "Nem"
+                - text: Nem
+              - text: Tooltip
+              - paragraph: Sértetlen és működőképes a kijelző?
+              - radiogroup:
+                - radio "Igen"
+                - text: Igen
+                - radio "Nem"
+                - text: Nem
+              - text: Tooltip
+              - paragraph: A készülék előlapja, kerete és hátlapja jó állapotban van? (használati kopás elfogadható)
+              - radiogroup:
+                - radio "Igen"
+                - text: Igen
+                - radio "Nem"
+                - text: Nem
+              - text: Tooltip
+              - paragraph: Minden gomb megtalálható és működőképes?
+              - radiogroup:
+                - radio "Igen"
+                - text: Igen
+                - radio "Nem"
+                - text: Nem
+              - text: Tooltip
+              - paragraph: Általános szerződési feltételek
+              - paragraph: A régi készülék becsomagolását neked kell elvégezni, gondoskodj arról, hogy a készülék ne sérüljön meg a szállítás során. A szállítás költségéről gondoskodunk. A régi készülék elszállításától számítva legfeljebb 25 napon belül megkapod a végleges árajánlatot.
+              - button "Vissza"
+              - button "Tovább" [disabled]
+              - button "Elrejtés"
+        `,
+        ID: `
+            - dialog "Tahap terakhir, apakah perangkat lama Anda dalam kondisi baik?":
+              - heading "Tahap terakhir, apakah perangkat lama Anda dalam kondisi baik?" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph: 01 Apakah kondisi layar dan display memiliki tampilan baik (tanpa retak/pixel hitam/lecet/baret/pecah/garis)?
+              - radiogroup:
+                - radio "Ya"
+                - text: Ya
+                - radio "Tidak"
+                - text: Tidak
+              - paragraph: 02 Apakah kondisi body bebas dari kerusakan (tanpa retak/penyok/lecet/tombol hilang)?
+              - radiogroup:
+                - radio "Ya"
+                - text: Ya
+                - radio "Tidak"
+                - text: Tidak
+              - paragraph: 03 Apakah tombol, sensor, dan slot sim berfungsi sempurna?
+              - radiogroup:
+                - radio "Ya"
+                - text: Ya
+                - radio "Tidak"
+                - text: Tidak
+              - paragraph: 04 Apakah koneksi berfungsi sempurna? (Wi-Fi dan sinyal Operator)
+              - radiogroup:
+                - radio "Ya"
+                - text: Ya
+                - radio "Tidak"
+                - text: Tidak
+              - paragraph: 05 Apakah kamera depan dan belakang berfungsi?
+              - radiogroup:
+                - radio "Ya"
+                - text: Ya
+                - radio "Tidak"
+                - text: Tidak
+              - paragraph: 06 Apakah kondisi layar smartphone bebas dari shadow (shadow tipis/bayangan keyboard/bayangan icon menu)?
+              - radiogroup:
+                - radio "Ya"
+                - text: Ya
+                - radio "Tidak"
+                - text: Tidak
+              - paragraph:
+                - strong: "PENTING:"
+                - text: Harap pastikan informasi & kondisi perangkat sudah sesuai. Ketidaksesuaian dapat berdampak perbedaan nilai taksir kondisi fisik pada saat pengiriman/pengambilan pesanan. Baca
+                - link "FAQ Toko Online":
+                  - /url: https://www.samsung.com/id/shop-faq/
+                - text: untuk syarat & ketentuan berbelanja di Samsung.com. Kami akan menggunakan data pribadi Anda sesuai dengan
+                - link "Kebijakan Privasi":
+                  - /url: https://www.samsung.com/id/info/privacy/
+                - text: kami.
+              - button "Kembali"
+              - button "Lanjutkan" [disabled]
+              - button "Tutup"
+        `,
+        LT: `
+            - dialog "Įvertinkite savo seną įrenginį:":
+              - heading "Įvertinkite savo seną įrenginį:" [level=1]
+              - paragraph: Ar įrenginys įsijungia ir lieka įsijungęs nenaudojant įkroviklio?
+              - radiogroup:
+                - radio "Taip"
+                - text: Taip
+                - radio "Ne"
+                - text: Ne
+              - text: Patarimas
+              - paragraph: Ar LCD veikia ir nėra fiziškai pažeistas?
+              - radiogroup:
+                - radio "Taip"
+                - text: Taip
+                - radio "Ne"
+                - text: Ne
+              - text: Patarimas
+              - paragraph: Ar priekis, rėmas ir užpakalinis gaubtas yra geros būklės (bendrasis nusidėvėjimas yra priimtinas)?
+              - radiogroup:
+                - radio "Taip"
+                - text: Taip
+                - radio "Ne"
+                - text: Ne
+              - text: Patarimas
+              - paragraph: Ar yra visi mygtukai ir ar jie veikia?
+              - radiogroup:
+                - radio "Taip"
+                - text: Taip
+                - radio "Ne"
+                - text: Ne
+              - text: Patarimas
+              - paragraph: Taisyklės ir sąlygos
+              - paragraph: "Prieš išsiunčiant įrenginį: išsaugok tau svarbius failus ir nuotraukas, ištrink visus asmeninius duomenis, atkurk gamyklinius nustatymus („Factory Reset“) ir išimk SIM bei atminties kortelę."
+              - button "Atgal"
+              - button "Tęskite"
+              - button "Uždaryti"
+        `,
+        LV: `
+            - dialog "Lūdzu, novērtē savu vecās ierīces stāvokli:":
+              - heading "Lūdzu, novērtē savu vecās ierīces stāvokli:" [level=1]
+              - paragraph: Vai ierīce ieslēdzas un paliek ieslēgta bez lādētāja?
+              - radiogroup:
+                - radio "Jā"
+                - text: Jā
+                - radio "Nē"
+                - text: Nē
+              - text: Padoms
+              - paragraph: Vai LCD darbojas un ir bez fiziskiem bojājumiem?
+              - radiogroup:
+                - radio "Jā"
+                - text: Jā
+                - radio "Nē"
+                - text: Nē
+              - text: Padoms
+              - paragraph: Vai priekšpuse, rāmis un aizmugures virsma ir labā stāvoklī? (vispārējs nolietojums ir pieļaujams)
+              - radiogroup:
+                - radio "Jā"
+                - text: Jā
+                - radio "Nē"
+                - text: Nē
+              - text: Padoms
+              - paragraph: Vai visas pogas ir vietā un darbojas?
+              - radiogroup:
+                - radio "Jā"
+                - text: Jā
+                - radio "Nē"
+                - text: Nē
+              - text: Padoms
+              - paragraph: Noteikumi un nosacījumi
+              - paragraph: "Pirms ierīces nosūtīšanas: Izdzēs visus personīgos datus un atjauno ierīci rūpnīcas iestatījumos. Noņem SIM un atmiņas kartes. Ja nepieciešams, saglabā sev svarīgos failus un fotogrāfijas."
+              - button "Atpakaļ"
+              - button "Nākamais"
+              - button "Aizvērt"
+        `,
+        MY: `
+            - dialog "Is your phone in good condition?":
+              - heading "Is your phone in good condition?" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: 01 Does the device power on and can it display key information such as IMEI or serial number?
+              - radiogroup:
+                - radio "NO"
+                - text: "NO"
+                - radio "YES"
+                - text: "YES"
+              - button "Tooltip"
+              - paragraph: 02 Are the buttons OR card slots OR sensors (NFC OR Bluetooth OR WIFI OR GPS OR proximity sensors) and cameras (front OR back) functioning?
+              - radiogroup:
+                - radio "NO"
+                - text: "NO"
+                - radio "YES"
+                - text: "YES"
+              - button "Tooltip"
+              - paragraph: 03 Does your device LCD and screen have less than 4 visible scratches that are less than 3 mm?
+              - radiogroup:
+                - radio "NO"
+                - text: "NO"
+                - radio "YES"
+                - text: "YES"
+              - button "Tooltip"
+              - paragraph: 04 Is your device LCD OR screen and body free from any cracks/ LCD lines/ burns/ shadows/ dead pixel?
+              - radiogroup:
+                - radio "NO"
+                - text: "NO"
+                - radio "YES"
+                - text: "YES"
+              - button "Tooltip"
+              - paragraph: 05 Does your device body have less than 4 visible scratches and dents that are less than 3 mm?
+              - radiogroup:
+                - radio "NO"
+                - text: "NO"
+                - radio "YES"
+                - text: "YES"
+              - button "Tooltip"
+              - paragraph: 06 I will perform a factory reset and log out from all accounts completely prior to trade-in.
+              - radiogroup:
+                - radio "NO"
+                - text: "NO"
+                - radio "YES"
+                - text: "YES"
+              - button "Tooltip"
+              - paragraph: 07 Are you the legitimate owner of this device?
+              - radiogroup:
+                - radio "NO"
+                - text: "NO"
+                - radio "YES"
+                - text: "YES"
+              - button "Tooltip"
+              - paragraph:
+                - text: "*For East Malaysia Trade-in, only drop off option is available By requesting to trade in your device, you agree to the terms of service listed in"
+                - link "Samsung Mobile Online Trade-In Terms & Conditions.":
+                  - /url: https://www.samsung.com/my/trade-in/
+              - button "Back"
+              - button "Continue" [disabled]
+              - button "Close"
+        `,
+        NO: `
+            - dialog "Er enheten din i god stand?":
+              - heading "Er enheten din i god stand?" [level=1]
+              - paragraph: Skrur enheten seg på og forblir på uten lader tilkoblet?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nei"
+                - text: Nei
+              - paragraph: Fungerer LCD skjerm og er den uten fysiske skader?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nei"
+                - text: Nei
+              - paragraph: Er front, ramme og bakside i god stand (Normale bruksmerker er ok)?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nei"
+                - text: Nei
+              - paragraph: Er alle knapper fysisk tilstede og fungerer?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nei"
+                - text: Nei
+              - text: Kontroller vilkårene
+              - checkbox "Jeg bekrefter at jeg har lest og godtar vilkår."
+              - text: Jeg bekrefter at jeg har lest og godtar
+              - link "vilkår":
+                - /url: https://www.samsung.com/no/offer/trade-in-flex-terms/
+              - text: . * Obligatorisk
+              - paragraph:
+                - text: Du vil motta en forhåndsbetalt returetikett sammen med din nye enhet. Bruk den til å sende inn din gamle enhet. Den må være hos oss innen 14 dager fra mottakelsen av din nye enhet, ellers kan vi ikke tilby deg innbytte-rabatten. *Samsung Electronics Nordic vil behandle de personopplysningene du oppgir for å kunne delta i innbytte (for eksempel IMEI-nummer). For mer informasjon, vennligst les
+                - link "her":
+                  - /url: https://www.samsung.com/no/info/privacy/
+                - text: .
+              - button "tilbake"
+              - button "Fortsett" [disabled]
+              - button "Lukk"
+        `,
+        NZ: `
+            - dialog "Device Condition Check":
+              - heading "Device Condition Check" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: 01 Is the display fully functional (i.e no Touch issues) with the LCD free of discolouration, dead pixels or burn-in; and is the device free of 3rd party parts?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - paragraph: 02 If applicable, has the activation lock on the device been disabled and free from tampered software?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - paragraph: 03 Is the device free of physical damage?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - paragraph: 04 Is the device fully functional?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - paragraph: 05 Does the device power on, charge and free of liquid damage?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - checkbox "* I confirm that the information I have provided regarding the Condition of my device I wish to trade in is accurate." [checked]
+              - text: "* I confirm that the information I have provided regarding the Condition of my device I wish to trade in is accurate."
+              - paragraph:
+                - text: "Please Note: Failure to provide accurate information regarding your Old Device may result in changes to the final trade-in value and corresponding discount you receive. You may be charged or credited with the difference between the estimated trade-in value and the fair market value of your Old Device once grading of your Old Device is confirmed by Assurant. Please refer to"
+                - link "Trade-in Terms and Conditions":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/nz/samsung-instant-trade-in-tncs/samsung_instant_trade_in_tncs.pdf
+                - text: . for details on applicable fees and charges.
+              - button "Back"
+              - button "Continue" [disabled]
+              - button "Close"
+        `,
+        PE: `
+            - dialog "Último paso ¿Tu dispositivo está en buenas condiciones?":
+              - heading "Último paso ¿Tu dispositivo está en buenas condiciones?" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph: ¿El dispositivo prende y funciona correctamente? Responder Sí significa que las funcionalidades del dispositivo son comparables al equipo nuevo.
+              - radiogroup:
+                - radio "Si"
+                - text: Si
+                - radio "No"
+                - text: "No"
+              - paragraph: ¿La pantalla se encuentra en buen estado? Responder SI significa que el dispositivo no tiene la pantalla rota y funciona con normalidad.
+              - radiogroup:
+                - radio "Si"
+                - text: Si
+                - radio "No"
+                - text: "No"
+              - paragraph: ¿El Dispositivo se encuentra libre de Golpes y Rayones?
+              - radiogroup:
+                - radio "Si"
+                - text: Si
+                - radio "No"
+                - text: "No"
+              - paragraph:
+                - text: Al momento de la compra pagarás el precio de tu nuevo producto. Cuando recibas tu nuevo producto, un asesor especializado de
+                - strong: Plan Canje Galaxy
+                - text: de nuestro proveedor oficial, te enviará un correo electrónico el cual deberás responder para iniciar el proceso. Luego del recojo de tu dispositivo actual, se realizará una evaluación física de tu dispositivo y se enviará una cotización final. Recibirás el valor aceptado en un plazo de 20 días hábiles.
+                - link "Aplican Términos y Condiciones":
+                  - /url: https://www.samsung.com/pe/trade-in-legal/
+              - button "Regresar"
+              - button "Continuar" [disabled]
+              - button "Cerrar"
+        `,
+        PL: `
+            - dialog "Wybierz urządzenie, które chcesz użyć w Programie Odkup":
+              - heading "Wybierz urządzenie, które chcesz użyć w Programie Odkup" [level=1]
+              - paragraph: Czy urządzenie włącza się i pozostaje włączone bez ładowarki?
+              - radiogroup:
+                - radio "Tak"
+                - text: Tak
+                - radio "Nie"
+                - text: Nie
+              - text: Podpowiedź
+              - paragraph: Czy ekran działa i nie ma uszkodzeń fizycznych?
+              - radiogroup:
+                - radio "Tak"
+                - text: Tak
+                - radio "Nie"
+                - text: Nie
+              - text: Podpowiedź
+              - paragraph: Czy obudowa z przodu, z tyłu i ramka są w dobrym stanie (dopuszczalne zwykłe zużycie)?
+              - radiogroup:
+                - radio "Tak"
+                - text: Tak
+                - radio "Nie"
+                - text: Nie
+              - text: Podpowiedź
+              - paragraph: Czy urządzenie ma wszystkie przyciski oraz są one sprawne?
+              - radiogroup:
+                - radio "Tak"
+                - text: Tak
+                - radio "Nie"
+                - text: Nie
+              - text: Podpowiedź
+              - img "trade-in-info-1"
+              - text: Urządzenie nie jest zalane
+              - img "trade-in-info-2"
+              - text: Urządzenie jest w pełni funkcjonalne. Dozwolone lekkie ślady zużycia (np. małe zadrapania).
+              - img "trade-in-info-3"
+              - text: "Zły stan: wyświetlacz może być pęknięty lub zdeformowany, ale w pełni działający."
+              - img "trade-in-info-4"
+              - text: Można je włączyć/wyłączyć, brak błędów oprogramowania, brak niedziałających przycisków, brak problemów z baterią
+              - img "trade-in-info-5"
+              - text: Urządzenie nie jest zablokowane (FMIP/iCloud, Google account).
+              - paragraph
+              - paragraph:
+                - paragraph:
+                  - text: "Po opłaceniu zamówienia otrzymasz instrukcję drogą mailową. Zostaniesz poinformowany gdzie i jak odesłać stare urządzenie, aby zostało poprawnie zweryfikowane. Kwoty podane w ramach programu Odkup są kwotami szacunkowymi. Wysokość finalnej wyceny jest zależna od faktycznego stanu urządzenia. Szczegółowe informacje na temat stanu urządzenia znajdziesz na stronie:"
+                  - link "http://odkup.samsung.pl/":
+                    - /url: http://odkup.samsung.pl/
+                  - text: "Korzystając z programu Odkup, akceptujesz regulamin usługi. Pełny regulamin:"
+                  - link "link":
+                    - /url: https://images.samsung.com/is/content/samsung/assets/pl/regulaminy_2025/Regulamin_Programu_Odkup_Instant.pdf
+              - button "Powrót"
+              - button "Dalej"
+              - button "Zamknij"
+        `,
+        SA_EN: `
+            - dialog "Last step, is your device in good condition?":
+              - heading "Last step, is your device in good condition?" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: What is your device condition
+              - radiogroup:
+                - radio "Flawless Tooltip"
+                - text: Flawless Tooltip
+                - radio "Broken But Working Tooltip"
+                - text: Broken But Working Tooltip
+              - button "Back"
+              - button "Continue" [disabled]
+              - button "Close"
+        `,
+        SA: `
+            - dialog "الخطوة الأخيرة، هل جهازك في حالة جيدة؟":
+              - heading "الخطوة الأخيرة، هل جهازك في حالة جيدة؟" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: What is your device condition
+              - radiogroup:
+                - radio "Flawless Tooltip"
+                - text: Flawless Tooltip
+                - radio "Broken But Working Tooltip"
+                - text: Broken But Working Tooltip
+              - button "رجوع"
+              - button "الاستمرار" [disabled]
+              - button "إغلاق"
+        `,
+        SG: `
+            - dialog "Is your device in good condition?":
+              - heading "Is your device in good condition?" [level=1]
+              - separator
+              - separator
+              - separator
+              - paragraph: "Is your device: (i) able to power on; (ii) free from issues (e.g., liquid damage, jailbreak, use of unauthorised parts, etc.); and (iii) not locked in such a way that it is not usable (e.g., Knox Guard)?"
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - text: Tooltip
+              - paragraph: Does your device’s screen(s) have less than four (4) visible scratches that are each less than 3mm in length?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - text: Tooltip
+              - paragraph: Does your device have any screen issues such as cracks and/or chips?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - text: Tooltip
+              - paragraph: Does the body of your device have less than four (4) visible scratches that are each less than 3mm in length?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - text: Tooltip
+              - paragraph: Does the body of your device have any cracks, chips and/or dents?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - text: Tooltip
+              - paragraph: Are your device’s card slots and connectivity sensors (e.g., NFC, Bluetooth, WiFi, GPS, proximity) working normally?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - text: Tooltip
+              - paragraph: Are your device’s speakers, microphones, buttons, facial and/or fingerprint sensors functioning properly and free from issues such as battery bloating?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - text: Tooltip
+              - paragraph: Are your device’s front and rear cameras functioning properly without any blackspots or issues?
+              - radiogroup:
+                - radio "No"
+                - text: "No"
+                - radio "Yes"
+                - text: "Yes"
+              - text: Tooltip
+              - paragraph: Help us to further validate your trade-in device
+              - paragraph: Enter IMEI number of your device (or if you have a Wi-Fi only device, enter the serial number)
+              - textbox
+              - img "Trade In IMEI"
+              - paragraph: How do I find my IMEI number?
+              - paragraph: Open your device"s call screen and enter *#06# or look for the number in a general “About” section in settings
+              - paragraph: How do I find my serial number?
+              - paragraph: "Go to your device \\"About\\" settings or device packaging to locate the serial number. Please enter the serial number without any spaces or special characters (e.g. / , -, #, :, @, ~, ^)"
+              - paragraph:
+                - text: Please refer to the
+                - link "Samsung Trade-In Page":
+                  - /url: https://www.samsung.com/sg/shop-faq/trade-in/
+                - text: for more information as well as the terms and conditions. We use your IMEI or serial number to check whether you are a New Galaxy Club member and eligible for this trade-in offer. See our
+                - link "Privacy Policy":
+                  - /url: https://www.samsung.com/sg/info/privacy/
+                - text: for how we handle your personal data. If you agree, please proceed with entering your IMEI or serial number.
+              - button "Back"
+              - button "Continue" [disabled]
+              - button "Close"
+        `,
+        SE: `
+            - dialog "Är din enhet i gott skick?":
+              - heading "Är din enhet i gott skick?" [level=1]
+              - paragraph: Startar enheten?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nej"
+                - text: Nej
+              - paragraph: Är skärmen ok?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nej"
+                - text: Nej
+              - paragraph: Startar operativsystemet?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nej"
+                - text: Nej
+              - paragraph: Är datorn fysiskt ok?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Nej"
+                - text: Nej
+              - text: Kontrollera villkoren
+              - checkbox "Jag bekräftar att jag tagit del av och accepterar villkor för inbytet."
+              - text: Jag bekräftar att jag tagit del av och accepterar
+              - link "villkor för inbytet":
+                - /url: https://www.samsung.com/se/offer/trade-in-flex-terms/
+              - text: . * Obligatorisk felt
+              - paragraph:
+                - text: Du kommer att få en förbetald returetikett tillsammans med din nya enhet, använd den för att skicka in din gamla enhet. Den behöver vara oss tillhanda inom 14 dagar från mottagandet av din nya enhet. Packa inbytesenehten väl. Använd gärna emballaget du får din nya enhet i, men behåll originalförpackningen som du behöver om du vill utnyttja din returrätt. *Samsung Electronics Nordic kommer att behandla de personuppgifter som du fyller i för att ta del av inbyte (t.ex. IMEI nummer). För mer information, vänligen läs
+                - link "här":
+                  - /url: https://www.samsung.com/se/info/privacy/
+                - text: .
+              - button "Gå tillbaka"
+              - button "Fortsätt" [disabled]
+              - button "Stäng"
+        `,
+        SK: `
+            - dialog "Zhodnoť svoje staré zariadenie":
+              - heading "Zhodnoť svoje staré zariadenie" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph: Zariadenie sa zapne a zostane zapnuté aj bez nabíjačky?
+              - radiogroup:
+                - radio "condition-radio-button"
+                - text: Áno
+                - radio "condition-radio-button"
+                - text: Nie
+              - text: Tooltip
+              - paragraph: Je LCD funkčný a bez fyzického poškodenia?
+              - radiogroup:
+                - radio "condition-radio-button"
+                - text: Áno
+                - radio "condition-radio-button"
+                - text: Nie
+              - text: Tooltip
+              - paragraph: Sú predná strana, rám a zadný kryt v dobrom stave (všeobecné opotrebenie je prijateľné)?
+              - radiogroup:
+                - radio "condition-radio-button"
+                - text: Áno
+                - radio "condition-radio-button"
+                - text: Nie
+              - text: Tooltip
+              - paragraph: Má produkt všetky tlačidlá a sú plne funkčné?
+              - radiogroup:
+                - radio "condition-radio-button"
+                - text: Áno
+                - radio "condition-radio-button"
+                - text: Nie
+              - text: Tooltip
+              - paragraph: Skontroluj stav
+              - text: "*"
+              - checkbox
+              - paragraph:
+                - text: Potvrdzujem, že som si prečítal/a podmienky a súhlasím s nimi.
+                - link "Pravidlá akcie":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/sk/pravidla/2024/trade-in/Podrobne_pravidla_TradeIn.pdf
+              - paragraph: "*Povinné pole"
+              - paragraph: Upozorňujeme, tvoje staré zariadenie musíme dostať do 20 dní od prijatia tvojho nového telefónu, ak zvolíš Program Prevod na účet, pokiaľ zvolíš Program Okamžitá výhoda, musíš svoje staré zariadenie odoslať Foxway v priebehu 3 pracovných dní od prijatia nového telefónu. V opačnom prípade nebudú dodržané pravidlá akcie Trade-in a v krajnom prípade bude váš nový telefón zablokovaný systémom Knox Guard. Viac informácií nájdeš tu Podmienky akcie *Spoločnosť Samsung Electronics Czech and Slovak, s.r.o. spracúva osobné údaje, ktoré si poskytol na dokončenie výmeny (napr. kód IMEI). Podmienky akcie a informácie o spracovaní osobných údajov. Viac v Informácii o spracúvaní osobných údajov
+              - button "Späť"
+              - button "Ďalšie"
+              - button "Zavrieť"
+        `,
+        SI: `
+            - dialog "Katero napravo želite zamenjati?":
+              - heading "Katero napravo želite zamenjati?" [level=1]
+              - paragraph: Naprava se vklopi in dela brez napajalnika?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Ne"
+                - text: Ne
+              - text: Namig orodja
+              - paragraph: LCD-zaslon dela in ni fizičnih poškodb na njem?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Ne"
+                - text: Ne
+              - text: Namig orodja
+              - paragraph: Sprednja plošča, okvir in zadnji pokrov v dobrem stanju (splošna obraba je dopustna)?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Ne"
+                - text: Ne
+              - text: Namig orodja
+              - paragraph: Vse tipke prisotne in delajo?
+              - radiogroup:
+                - radio "Ja"
+                - text: Ja
+                - radio "Ne"
+                - text: Ne
+              - text: Namig orodja
+              - paragraph
+              - paragraph: Ne moremo vam zaračunati stroškov, če nam svojih naprav ne pošljete v določenem času. Za več informacij preberite celotne pogoje in pogoje zamenjave za Samsung Shop Online. Vaše osebne podatke bomo uporabljali v skladu z našo politiko zasebnosti.
+              - button "Nazaj"
+              - button "Nadaljuj"
+              - button "Zapri"
+        `,
+        TH: `
+            - dialog "กรุณาตอบแบบสอบถามเพื่อประเมินราคาสินค้า":
+              - heading "กรุณาตอบแบบสอบถามเพื่อประเมินราคาสินค้า" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph: อุปกรณ์ของคุณสามารถเปิดเครื่อง หรือ เข้าสู่หน้า Home ได้ หรือ ไม่ติดล็อคเครือข่าย /ซิม (สำหรับโทรศัพท์) ใช่หรือไม่
+              - radiogroup:
+                - radio "ใช่"
+                - text: ใช่
+                - radio "ไม่ใช่"
+                - text: ไม่ใช่
+              - paragraph: อุปกรณ์ของคุณมีปัญหาจอเขียว (หน้าจอแสดงเป็นสีเขียวส่วนใหญ่ของหน้าจอ) หรือมืด หรือกระพริบใช่หรือไม่ ?
+              - radiogroup:
+                - radio "ใช่"
+                - text: ใช่
+                - radio "ไม่ใช่"
+                - text: ไม่ใช่
+              - paragraph:
+                - text: อุปกรณ์ของคุณมีปัญหารุนแรงดังต่อไปนี้หรือไม่ ?
+                - list:
+                  - listitem: จอแตก หรือเป็นรอยขนาดใหญ่
+                  - listitem: หน้าจอเบิร์น / หน้าจอเป็นเส้น / จุด Dead Pixel
+                  - listitem: หน้าจอปลอม
+                  - listitem: ระบบสัมผัสหน้าจอใช้งานไม่ได้
+                  - listitem: ไม่สามารถโทรออกได้
+              - radiogroup:
+                - radio "ใช่"
+                - text: ใช่
+                - radio "ไม่ใช่"
+                - text: ไม่ใช่
+              - paragraph:
+                - text: อุปกรณ์ของคุณมีปัญหาดังต่อไปนี้หรือไม่ - กลุ่มอาการที่ 1?
+                - list:
+                  - listitem: กล้องใช้งานไม่ปกติ
+                  - listitem: ระแบบสแกนนิ้ว/สแกนหน้าใช้งานไม่ได้
+                  - listitem: งอ หรือมีปัญหาข้อพับ
+              - radiogroup:
+                - radio "ใช่"
+                - text: ใช่
+                - radio "ไม่ใช่"
+                - text: ไม่ใช่
+              - paragraph:
+                - text: อุปกรณ์ของคุณมีปัญหาดังต่อไปนี้หรือไม่ - กลุ่มอาการที่ 2
+                - list:
+                  - listitem: ฝา/กระจกหลังแตก
+                  - listitem: ฝาหลังปิดไม่สนิท
+                  - listitem: ปุ่มใช้งานไม่ได้
+                  - listitem: เครื่องนอก(Not Thai model)
+                  - listitem: แบตเตอรี่บวม
+                  - listitem: เซ็นเซอร์ระยะห่าง/Bluetooth/WiFi/GPS
+                  - listitem: ปากกาไม่เชื่อมต่อหรือไม่มี
+                  - list
+              - radiogroup:
+                - radio "ใช่"
+                - text: ใช่
+                - radio "ไม่ใช่"
+                - text: ไม่ใช่
+              - paragraph: อุปกรณ์ของคุณมีรอยบิ่นหรือบุบ ใช่หรือไม่
+              - radiogroup:
+                - radio "ใช่"
+                - text: ใช่
+                - radio "ไม่ใช่"
+                - text: ไม่ใช่
+              - paragraph: อุปกรณ์ของคุณมีรอยมากกว่าหรือเท่ากับ 3 รอย ใช่หรือไม่ ?
+              - radiogroup:
+                - radio "ใช่"
+                - text: ใช่
+                - radio "ไม่ใช่"
+                - text: ไม่ใช่
+              - paragraph:
+                - text: เงื่อนไขและข้อกำหนดโปรโมชั่นเก่าแลกใหม่ (Trade-In)
+                - list:
+                  - listitem:
+                    - text: ลูกค้ารับรองว่าลูกค้าเป็นเจ้าของโทรศัพท์มือถือหรือแท็บแล็ตหรืออุปกรณ์อื่นใดตามที่บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัดกำหนดที่นำมาเข้าร่วมโปรโมชั่นเก่าแลกใหม่ (“สินค้าเครื่องเก่า”) และมีสิทธิ์ในการนำสินค้าเครื่องเก่ามาเข้าร่วมโปรโมชั่นเก่าแลกใหม่
+                    - paragraph: ลูกค้าสามารถนำอุปกรณ์แล็ปท็อปมาเข้าร่วมโครงการเก่าแลกใหม่ได้ ภายใต้เงื่อนไขพิเศษดังต่อไปนี้
+                    - list:
+                      - listitem: การนำอุปกรณ์แล็ปท็อปมาเข้าโครงการเก่าแลกใหม่สามารถทำได้เฉพาะภายในระยะเวลาตั้งแต่ วันที่ 17 พฤศจิกายน 2568 ถึงวันที่ 30 พฤศจิกายน 2568 เท่านั้น
+                      - listitem: สินค้าเครื่องใหม่จะสามารถจัดส่งได้เฉพาะวิธีการจัดส่งตามที่อยู่จัดส่งเท่านั้น ไม่สามารถจัดส่งโดยการรับสินค้าหน้าร้านได้
+                      - listitem: บริษัท ขอสงวนสิทธิ์ในการยกเลิกคำสั่งซื้อสินค้าในทุกกรณีหากลูกค้าเลือกจัดส่งโดยการไปรับสินค้าหน้าร้าน
+                      - listitem: เงื่อนไขในข้อ 1.1 นี้ มีผลเฉพาะกับการนำอุปกรณ์แล็ปท็อปมาเข้าโครงการเก่าแลกใหม่ภายในระยะเวลาที่กำหนดข้างต้นเท่านั้น ทั้งนี้ เป็นไปตามเงื่อนไขและข้อกำหนดโปรโมชั่นเก่าแลกใหม่ (Trade-In) และเงื่อนไขและข้อกำหนดโปรโมชั่นเก่าแลกใหม่เพิ่มเติมด้านล่าง โดยที่ข้อกำหนดที่เกี่ยวข้องกับการรับสินค้าหน้าร้าน จะไม่นำมาปรับใช้กับการนำอุปกรณ์แล็ปท็อปมาเข้าร่วมโครงการ
+                  - listitem:
+                    - text: เงื่อนไขโปรโมชั่นเก่าแลกใหม่ จำกัดสิทธิในการขายสินค้าเครื่องเก่าสูงสุด 1 เครื่องต่อการซื้อโทรศัพท์มือถือหรือแท็บแล็ตเครื่องใหม่ 1 เครื่อง (“สินค้าเครื่องใหม่”) โดยราคาประเมินและเงื่อนไขการรับซื้อเป็นไปตามที่บริษัท รีโมบี เทคโนโลยีส์ จำกัด (“บริษัทผู้รับซื้อ”) กำหนด
+                    - paragraph:
+                      - text: ตรวจสอบรายละเอียดเพิ่มเติมที่
+                      - link "https://www.samsung.com/th/tradeinpromotion/":
+                        - /url: https://www.samsung.com/th/tradeinpromotion/
+                      - text: ทั้งนี้ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ไม่ได้มีส่วนในการรับซื้อสินค้าเครื่องเก่า บริการทั้งหมดเป็นของบริษัทผู้รับซื้อ ตรวจสอบรายละเอียดเพิ่มเติมที่
+                      - link "https://www.remobie.com":
+                        - /url: https://www.remobie.com
+                  - listitem: เงื่อนไขการรับซื้อและราคาซื้อขายสินค้าเครื่องเก่าดำเนินการโดยบริษัทผู้รับซื้อภายใต้บริการและเงื่อนไขที่บริษัทผู้รับซื้อกำหนด
+                  - listitem: บริษัทผู้รับซื้อขอสงวนสิทธิ์ในการเป็นผู้พิจารณามูลค่าและสภาพของสินค้าเครื่องเก่าภายใต้ดุลยพินิจจากพนักงานผู้ตรวจสอบของบริษัทผู้รับซื้อ โดยในการเข้าร่วมโปรโมชั่นเก่าแลกใหม่ ถือว่าลูกค้าตกลงยอมรับราคาที่บริษัทผู้รับซื้อกำหนดแล้ว
+                  - listitem:
+                    - text: ลูกค้ายอมรับว่าราคาประเมินของสินค้าเครื่องเก่าที่ทำการประเมินระหว่างการสั่งซื้อ บน
+                    - link "https://www.samsung.com/th":
+                      - /url: https://www.samsung.com/th
+                    - text: ไม่ใช่ราคาสุทธิและเป็นราคาที่กำลังรอการประเมินสินค้าเครื่องเก่า และบริษัทผู้รับซื้อจะไม่รับประกันราคาสุทธิจนกว่าจะได้ตรวจสอบสินค้าเครื่องเก่าอย่างเป็นทางการ โดยบริษัทผู้รับซื้อขอสงวนสิทธิ์ปฏิเสธการรับสินค้าเครื่องเก่าหรือเปลี่ยนแปลงราคาสุทธิด้วยเหตุผลใดๆ หากการประเมินสินค้าเครื่องเก่าอย่างเป็นทางการพบว่าสภาพของสินค้าเครื่องเก่าไม่เป็นไปตามที่ลูกค้าได้ประเมินในขั้นตอนสั่งซื้อ ตามดุลยพินิจของบริษัทผู้รับซื้อแต่เพียงผู้เดียว
+                  - listitem:
+                    - text: หากสินค้าเครื่องเก่าของลูกค้ามีรอยร้าวหรือรอยแตก สามารถนำไปที่ Samsung Experience Store หรือ ร้านค้าที่ร่วมรายการ ตรวจสอบศูนย์บริการที่ร่วมรายการได้ที่
+                    - link "https://www.samsung.com/th/samsung-experience-store/locations/":
+                      - /url: https://www.samsung.com/th/samsung-experience-store/locations/
+                    - text: เพื่อตรวจสอบและประเมินราคารับซื้อได้ ราคาและเงื่อนไขเป็นไปตามที่บริษัทผู้รับซื้อกำหนด
+                  - listitem: สินค้าเครื่องเก่าของลูกค้าต้องสามารถลงชื่อออก (Sign out) จากบัญชีทั้งหมดได้ เช่น บัญชี Google หรือ Samsung Account เป็นต้น
+                  - listitem: บริษัทผู้รับซื้อ และ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ไม่สามารถดำเนินการหรือรับผิดชอบในการถ่ายโอนข้อมูลจากสินค้าเครื่องเก่าไปยังโทรศัพท์เครื่องใหม่ได้ ลูกค้าต้องทำการสำรองข้อมูลของตนก่อนวันที่ส่งมอบสินค้าเครื่องเก่าให้แก่บริษัทผู้รับซื้อ
+                  - listitem: ลูกค้ายอมรับว่าลูกค้าเป็นผู้รับผิดชอบในการลบและ/หรือสำรองข้อมูลของลูกค้าในสินค้าเครื่องเก่า และ ลูกค้ายืนยันว่าข้อมูลทั้งหมดในสินค้าเครื่องเก่าจะถูกลบก่อนส่งมอบให้แก่บริษัทผู้รับซื้อ ทั้งนี้ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ไม่มีส่วนรับผิดชอบเกี่ยวกับข้อมูลที่ยังอยู่ในสินค้าเครื่องเก่าทุกประการ
+                  - listitem: บริษัทผู้รับซื้อ และ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ที่จะไม่คืนสินค้าเครื่องเก่า หลังจากลูกค้ารับเงินและ/หรือส่วนลด และทางบริษัทผู้รับซื้อได้รับสินค้าเครื่องเก่าเป็นที่เรียบร้อยแล้ว ไม่ว่าจะด้วยเหตุผลใดๆ
+                  - listitem:
+                    - text: หากลูกค้ามีการปฏิเสธการสั่งซื้อ ยกเลิก หรือคืนสินค้าโทรศัพท์มือถือหรือแท็บแล็ตซัมซุงที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ โดยในคำสั่งซื้อมีสินค้าอื่นรวมอยู่ด้วย ลูกค้าจำเป็นต้องคืนทั้งคำสั่งซื้อ ไม่สามารถแยกคืน (partial return) ได้ ลูกค้าสามารถตรวจสอบเงื่อนไขการส่งคืนสินค้าเพิ่มเติมได้ที่
+                    - link "https://www.samsung.com/th/shop-faq/returns-and-cancellations/return-policy/":
+                      - /url: https://www.samsung.com/th/shop-faq/returns-and-cancellations/return-policy/
+                  - listitem:
+                    - text: การรับประกันสินค้าเป็นไปตามที่ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด กำหนด โปรดตรวจสอบรายละเอียดที่
+                    - link "https://www.samsung.com/th/support/warranty/":
+                      - /url: https://www.samsung.com/th/support/warranty/
+                    - text: ในส่วนของ Samsung Care+ โปรดตรวจสอบรายละเอียดและเงื่อนไขได้ที่
+                    - link "https://www.samsung.com/th/offer/samsung-care-plus/":
+                      - /url: https://www.samsung.com/th/offer/samsung-care-plus/
+                  - listitem: รายการส่งเสริมการขายนี้ไม่สามารถโอนสิทธิให้ผู้อื่น ซื้อขาย หรือแลกเปลี่ยนเป็นเงินสด ส่วนลด หรือสิ่งของอื่นได้
+                  - listitem: ในการเข้าร่วมโปรโมชั่นเก่าแลกใหม่นี้ ถือว่าลูกค้ายินยอมให้บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด บริษัทผู้รับซื้อ และพาร์ทเนอร์ของบริษัทผู้รับซื้อเก็บรวบรวม ใช้ หรือเปิดเผยข้อมูลส่วนบุคคลของลูกค้า ได้แก่ ชื่อ นามสกุล อายุ หมายเลขบัตรประจำตัวประชาชน ข้อมูลตามบัตรประชาชน เบอร์โทรศัพท์ และเลข IMEI ("ข้อมูลส่วนบุคคล") เพื่อวัตถุประสงค์ในการดำเนินรายการส่งเสริมการขายเก่าแลกใหม่ เท่านั้น โดยลูกค้าตกลงยินยอมให้บริษัทผู้รับซื้อ เก็บรักษาข้อมูลส่วนบุคคลของลูกค้า ตราบเท่าที่วัตถุประสงค์ของการนำข้อมูลดังกล่าวไปใช้ยังคงมีอยู่
+                  - listitem: หากบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ตรวจพบว่ามีการทุจริต หรือมีการกรอกรายละเอียดที่ผิดพลาด หรือทำผิดเงื่อนไข จะถือว่าลูกค้าหมดสิทธิในการได้รับของสมนาคุณ หรือสิทธิพิเศษทั้งหมด หรือหากบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ได้มีการให้สิทธิแก่ลูกค้าแล้ว บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ในการเรียกค่าเสียหายจากลูกค้า
+                  - listitem: ในกรณีที่ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ตรวจสอบและพบการกระทำใดๆ ที่เข้าข่ายทุจริต หรือทำผิดเงื่อนไข ทางบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด มีสิทธิที่จะปฎิเสธการรับซื้อสินค้าเครื่องเก่าของลูกค้า และยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ได้ ทั้งนี้ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ในการดำเนินคดีตามกระบวนการทางกฎหมาย หากตรวจสอบและพบว่าลูกค้ามีความประสงค์ที่กระทำความทุจริตจริง
+                  - listitem: กรณีมีข้อพิพาทให้ถือว่าคำตัดสินของบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ถือเป็นที่สิ้นสุด
+                  - listitem:
+                    - text: ลูกค้าสามารถตรวจสอบรายละเอียดเงื่อนไขการรับซื้อเครื่องเก่าเพิ่มเติมได้ที่ Call Center 02-460-9595 ทุกวัน ระหว่างเวลา 11.00 น. – 20.30 น. และ
+                    - link "https://www.samsung.com/th/tradeinpromotion/":
+                      - /url: https://www.samsung.com/th/tradeinpromotion/
+                  - listitem: หากลูกค้ามีข้อสงสัยหรือสอบถามเกี่ยวกับรายละเอียดสินค้า ติดต่อ Call Center เบอร์ 1282 ระหว่างเวลา 8.00 น. – 22.00 น.
+                - text: เงื่อนไขและข้อกำหนดโปรโมชั่นเก่าแลกใหม่เพิ่มเติม (เฉพาะลูกค้าที่ซื้อสินค้าผ่าน
+                - link "https://www.samsung.com/th":
+                  - /url: https://www.samsung.com/th
+                - text: เท่านั้น) สำหรับพื้นที่จัดส่งภายในเขตกรุงเทพมหานคร, นครปฐม, นนทบุรี, ปทุมธานี และสมุทรปราการ หรือรับเครื่องใหม่พร้อมแลกเครื่องเก่าในวันเดียวกันที่ Samsung Experience Store หรือ ศูนย์บริการ (Samsung Service Center)
+                - list:
+                  - listitem:
+                    - text: ในกรณีที่ลูกค้าที่อยู่นอกพื้นที่จัดส่งภายในเขตกรุงเทพมหานคร, นครปฐม, นนทบุรี, ปทุมธานี และสมุทรปราการ ต้องการนำโทรศัพท์มือถือหรือแท็บแล็ตที่นำมาเข้าร่วมโปรโมชั่นเก่าแลกใหม่จะต้องทำคำสั่งซื้อที่
+                    - link "https://www.samsung.com/th":
+                      - /url: https://www.samsung.com/th
+                    - text: ให้เสร็จสิ้นสมบูรณ์ และสามารถไปรับสินค้าเครื่องใหม่ที่ Samsung Experience Store หรือ ศูนย์บริการ ตามที่ปรากฎในเว็บไซต์ข้างต้น
+                  - listitem: ในวันที่พนักงานของบริษัทผู้รับซื้อเข้าไปรับสินค้าเครื่องเก่า ณ วัน/เวลา/สถานที่ที่ลูกค้าระบุ หรือในวันที่ลูกค้าทำการรับเครื่องใหม่พร้อมแลกเครื่องเก่าที่ Samsung Experience Store หรือ ศูนย์บริการ ลูกค้าต้องสามารถยืนยันตัวตนซึ่งตรงกับบัตรประจำตัวประชาชนได้ ทั้งนี้ หากลูกค้าไม่สามารถยืนยันตัวตนได้ หรือรายละเอียดของลูกค้าไม่ตรงกับบัตรประชาชน บริษัทผู้รับซื้อขอสงวนสิทธิ์ที่จะไม่รับสินค้าเครื่องเก่า และยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่
+                  - listitem: หากลูกค้าไม่สามารถส่งมอบสินค้าเครื่องเก่าให้แก่บริษัทผู้รับซื้อได้ไม่ว่าด้วยสาเหตุใดก็ตาม บริษัทผู้รับซื้อมีสิทธิ์ในการยกเลิกส่วนลดที่เกิดจากโปรโมชั่นเก่าแลกใหม่ รวมถึงการยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ได้ทันที ทั้งนี้ กรณีลูกค้าถูกยกเลิกคำสั่งซื้อสินค้าแล้ว ให้ถือว่าคำสั่งซื้อทั้งรายการ ซึ่งรวมถึงสิทธิ์ประโยชน์ใดๆ ในคำสั่งซื้อนั้นจะถูกยกเลิกทั้งหมดด้วย
+                  - listitem: ในกรณีที่พนักงานของบริษัทผู้รับซื้อเข้าไปรับสินค้าเครื่องเก่า ณ วัน/เวลา/สถานที่ที่ลูกค้าระบุ หากสภาพของสินค้าเครื่องเก่าไม่ตรงตามสภาพที่ลูกค้าระบุในการประเมินระหว่างการสั่งซื้อ บริษัทผู้รับซื้ออาจมีการเรียกเก็บเงินส่วนต่างระหว่างมูลค่าสินค้าเครื่องเก่าตามสภาพจริงในขณะส่งมอบกับมูลค่าจากการประเมินระหว่างการสั่งซื้อตามโปรโมชั่นเก่าแลกใหม่ หรืออาจปฏิเสธการรับซื้อสินค้าเครื่องเก่าของลูกค้าและยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ได้ ทั้งนี้ หากลูกค้าปฏิเสธการชำระเงินส่วนต่างดังกล่าว ให้ถือว่าเป็นการยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ด้วย โดยกรณีที่คำสั่งซื้อถูกยกเลิกไม่ว่าจากกรณีใด ให้ถือว่าคำสั่งซื้อทั้งรายการ ซึ่งรวมถึงสิทธิประโยชน์ใดๆ ในคำสั่งซื้อนั้นจะถูกยกเลิกทั้งหมดด้วย
+                  - listitem: ในกรณีที่พนักงานของบริษัทผู้รับซื้อเข้าไปรับสินค้าเครื่องเก่า ณ วัน/เวลา/สถานที่ที่ลูกค้าระบุ ลูกค้าจะไม่สามารถยกเลิกหรือเปลี่ยนแปลงแก้ไขข้อมูลใด ๆ หลังจากยืนยันคำสั่งซื้อได้ ทั้งนี้ผู้ขนส่งของบริษัทผู้รับซื้อจะติดต่อลูกค้าเพื่อนัดหมายการส่งสินค้าเครื่องใหม่ตามคำสั่งซื้อ ลูกค้าสามารถขอเลื่อนการส่งมอบสินค้าเครื่องเก่าได้อีกเพียง 1 ครั้ง โดยลูกค้าสามารถแจ้งขอเลื่อนการส่งมอบสินค้าเครื่องเก่าผ่านทางเบอร์โทรศัพท์ที่ทางบริษัทผู้รับซื้อโทรไปยืนยันนัดหมายในครั้งแรก การเลื่อนการส่งมอบสินค้าเครื่องเก่าให้แก่บริษัทผู้รับซื้อ การนัดหมายรับสินค้าเก่าที่เลื่อนนี้ต้องอยู่ภายใน 5 วันทำการนับตั้งแต่ลูกค้าได้รับสินค้าเครื่องใหม่ หากผู้ขนส่งของบริษัทผู้รับซื้อไม่สามารถติดต่อลูกค้าได้ ทางบริษัทผู้รับซื้อจะทำการแจ้งกลับมายัง บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ทั้งนี้ บริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ในการยกเลิกคำสั่งซื้อและคืนเงินให้แก่ลูกค้า และถือว่าลูกค้าสละสิทธิการรับของสมนาคุณและสิทธิพิเศษทั้งหมด อีกทั้งบริษัท ไทยซัมซุง อิเลคโทรนิคส์ จำกัด ขอสงวนสิทธิ์ในการไม่ชดเชยให้ในทุกกรณี และหากลูกค้าต้องการสินค้า ลูกค้าจะต้องทำรายการสั่งซื้อเข้ามาใหม่ โดยถือว่าเป็นการสละสิทธิในส่วนของสมนาคุณหรือสิทธิพิเศษทั้งหมด
+                  - listitem: ในกรณีที่ลูกค้าทำการรับเครื่องใหม่พร้อมแลกเครื่องเก่าที่ Samsung Experience Store หรือ ศูนย์บริการ พนักงานผู้ตรวจสอบของบริษัทผู้ซื้อจะประเมินสภาพของสินค้าเครื่องเก่า หากสภาพของสินค้าเครื่องเก่าไม่ตรงตามสภาพที่ลูกค้าประเมินในระหว่างการสั่งซื้อ ลูกค้ามีทางเลือก ดังนี้
+                  - list:
+                    - listitem: ในกรณีที่ลูกค้ายังคงต้องการสินค้าเครื่องใหม่ตามโปรแกรมเก่าแลกใหม่ พนักงานขายอาจมีการเรียกเก็บเงินส่วนต่างระหว่างมูลค่าสินค้าเครื่องเก่าตามสภาพจริง ตามแนวทางปฏิบัติที่บริษัทผู้รับซื้อกำหนดในขณะส่งมอบกับมูลค่าเครื่องเก่าตามที่ลูกค้าประเมินในระหว่างการสั่งซื้อตามโปรโมชั่นเก่าแลกใหม่
+                    - listitem: ในกรณีที่ลูกค้ายังคงต้องการสินค้าเครื่องใหม่ตามโปรแกรมเก่าแลกใหม่ ลูกค้าสามารถเปลี่ยนสินค้าเก่าที่ได้นำเข้าโปรแกรมโดยนำโทรศัพท์มือถือหรือแท็บแล็ตอื่นมาเข้าร่วมโปรแกรมแทนได้ ซึ่งโทรศัพท์มือถือหรือแท็บเล็ตดังกล่าวจะต้องเป็นไปตามแนวทางปฏิบัติที่บริษัทผู้รับซื้อกำหนด
+                    - listitem: ในกรณีที่ลูกค้าไม่ต้องการสินค้าเครื่องใหม่ จะถือเป็นการยกเลิกคำสั่งซื้อสินค้าเครื่องใหม่ที่ลูกค้าซื้อจากโปรโมชั่นเก่าแลกใหม่ด้วย โดยกรณีที่คำสั่งซื้อถูกยกเลิกไม่ว่าจากกรณีใด ให้ถือว่าคำสั่งซื้อทั้งรายการ ซึ่งรวมถึงสิทธิประโยชน์ใดๆ ในคำสั่งซื้อนั้นจะถูกยกเลิกทั้งหมดด้วย
+              - button "ย้อนกลับ"
+              - button "ถัดไป" [disabled]
+              - button "ปิด"
+        `,
+        TW: `
+            - dialog "舊機自我檢測項目":
+              - heading "舊機自我檢測項目" [level=1]
+              - separator
+              - separator
+              - separator
+              - separator
+              - paragraph:
+                - text: 請依實際舊機情況，確實填寫檢測項目，若回收舊機與實際檢測結果不相符，將進行折抵差額扣款。 詳細內容請見
+                - link "活動辦法":
+                  - /url: https://www.samsung.com/tw/trade-in/#faqs
+                - text: ＊進行舊機自我檢測前，懇請您務必先閱讀：
+                - link "回收裝置檢測標準範例":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/tw/downloads/samsung_tradein_standards_guide_202312.pdf?ga=2.207899602.1160743694.1718870731-17958979.1708329371
+              - paragraph: 電源開/關機功能正常，且通過NCC審核為台灣版本。
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph: 通話功能正常
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph: Wi-Fi/藍牙功能正常
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph: 前/後鏡頭功能可以正常運作，可正常對焦且無污點。
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph: 三星/Google/Apple帳號及密碼鎖已移除，並且裝置恢復原廠設定。
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph: 螢幕觸控及內外顯示功能正常(無顯示異常，如：黑點、線條、色塊)。
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph: 螢幕外觀無刮傷或有小於1公分內的刮傷；摺疊機須有螢幕貼層(無不密合/摺痕/穿刺傷/浮起/分層)。
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph: 後殼外觀無刮傷或有總長小於5公分內的刮傷或有小於0.1公分的凹痕受損。摺疊機機身可攤平、無變形、無缺墊片、無裂痕。
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph: 機身沒有進過液體。
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph: 全機(含螢幕)無任何刮傷受損及殘影。
+              - radiogroup:
+                - radio "是的"
+                - text: 是的
+                - radio "不"
+                - text: 不
+              - paragraph:
+                - text: 本服務中關於舊機折抵之金額，以台灣三星電子之合作廠商(美迅)之最終檢測結果為準。 本服務消費者登錄資料之目的係作為確認身份，以便進行舊機折抵，消費者同意台灣三星電子得使用登錄資料寄發本服務相關資訊。消費者於參與本服務之同時，即同意接受本服務之服務辦法與注意事項之規範。如有違反，台灣三星電子得取消其參加資格並請求損害賠償。如有任何不可歸責於台灣三星電子之事由，而使消費者所寄出或登錄之資料有遲延、遺失、錯誤、無法辨識或毀損之情況，台灣三星電子不負任何法律責任。台灣三星電子保留本服務最終解釋權與隨時修改或終止本服務之權利。 *最高回饋優惠係指指定機型/活動加碼等優惠條件且符合回收標準之舊機可享有之折抵金額，實際折抵金額以回收後最終判定為準。
+                - link "回收裝置檢測標準範例":
+                  - /url: https://images.samsung.com/is/content/samsung/assets/tw/downloads/samsung_tradein_standards_guide_202312.pdf?ga=2.207899602.1160743694.1718870731-17958979.1708329371
+              - button "返回"
+              - button "繼續" [disabled]
+              - button "關閉"
+        `,
+        UA: `
+            - 'dialog "Останній крок: чи ваш пристрій у хорошому стані?"':
+              - 'heading "Останній крок: чи ваш пристрій у хорошому стані?" [level=1]'
+              - separator
+              - separator
+              - separator
+              - paragraph: Пристрій включається, перезавантажується, всі паролі відомі?
+              - radiogroup:
+                - radio "Так"
+                - text: Так
+                - radio "Ні"
+                - text: Ні
+              - paragraph: Чи можливо робити дзвінки з Вашого пристрою, використовуючи українську SIM-картку?
+              - radiogroup:
+                - radio "Так"
+                - text: Так
+                - radio "Ні"
+                - text: Ні
+              - paragraph: Дисплей в ідеальному стані?
+              - radiogroup:
+                - radio "Так"
+                - text: Так
+                - radio "Ні"
+                - text: Ні
+              - paragraph: Корпус в ідеальному стані?
+              - radiogroup:
+                - radio "Так"
+                - text: Так
+                - radio "Ні"
+                - text: Ні
+              - paragraph: Чи всі функції працюють належним чином?
+              - radiogroup:
+                - radio "Так"
+                - text: Так
+                - radio "Ні"
+                - text: Ні
+              - paragraph:
+                - text: Обробка персональних даних згідно з
+                - link "умовами":
+                  - /url: https://www.samsung.com/ua/shop-info/privacy/
+              - button "Назад"
+              - button "Продовжити" [disabled]
+              - button "Закрити"
+        `,
+        US: `
+            - dialog "Trade-in":
+              - img "Trade-in"
+              - heading "Trade-in" [level=1]
+              - separator
+              - separator
+              - text: Category
+              - radiogroup:
+                - img "Mobile Phone"
+                - text: Mobile Phone
+                - img "Tablet"
+                - text: Tablet
+              - paragraph: Is your device eligible for trade-in?
+              - radiogroup:
+                - radio "Yes, my device is eligible and in good condition Good condition (Full trade-in value) Your device is fully functional, free of any damage or cracks, with only minimal wear on the display and body. No cracks on the display, camera, or body, with minimal wear and has no physical damage. Device turns on and battery not swollen. Charging port works and battery holds a charge. All buttons, camera, speakers, and other features work as expected, with no defects. The display works properly with no major defects (No dead pixels, dark spots, or lines; No touchscreen issues; No burn-in). All activation and screen locks are disabled, accounts are removed, and device is factory reset. Device cannot be counterfeit or contain aftermarket parts." [checked]
+                - text: Yes, my device is eligible and in good condition Good condition (Full trade-in value)
+                - list:
+                  - listitem: Your device is fully functional, free of any damage or cracks, with only minimal wear on the display and body.
+                  - listitem: No cracks on the display, camera, or body, with minimal wear and has no physical damage.
+                  - listitem: Device turns on and battery not swollen.
+                  - listitem: Charging port works and battery holds a charge.
+                  - listitem: All buttons, camera, speakers, and other features work as expected, with no defects.
+                  - listitem: The display works properly with no major defects (No dead pixels, dark spots, or lines; No touchscreen issues; No burn-in).
+                  - listitem: All activation and screen locks are disabled, accounts are removed, and device is factory reset.
+                  - listitem: Device cannot be counterfeit or contain aftermarket parts.
+                - radio "Yes, my device is eligible but is cracked Cracked (Partial trade-in value) Has cracks on the display or camera, shows normal wear to the body, and has no other physical damage. Device turns on and battery not swollen. Charging port works and battery holds a charge. All buttons, speakers, and other features work as expected, with no defects. Camera works properly; any lens damage does not impact photos or videos. The display works properly with no major defects (No dead pixels, dark spots, or lines; No touchscreen issues; No burn-in). All activation and screen locks are disabled, accounts are removed, and device is factory reset. Device cannot be counterfeit or contain aftermarket parts."
+                - text: Yes, my device is eligible but is cracked Cracked (Partial trade-in value)
+                - list:
+                  - listitem: Has cracks on the display or camera, shows normal wear to the body, and has no other physical damage.
+                  - listitem: Device turns on and battery not swollen.
+                  - listitem: Charging port works and battery holds a charge.
+                  - listitem: All buttons, speakers, and other features work as expected, with no defects.
+                  - listitem: Camera works properly; any lens damage does not impact photos or videos.
+                  - listitem: The display works properly with no major defects (No dead pixels, dark spots, or lines; No touchscreen issues; No burn-in).
+                  - listitem: All activation and screen locks are disabled, accounts are removed, and device is factory reset.
+                  - listitem: Device cannot be counterfeit or contain aftermarket parts.
+              - button "Close"
+              - button "Continue"
+              - button "Close"
+        `,
+    }
+}

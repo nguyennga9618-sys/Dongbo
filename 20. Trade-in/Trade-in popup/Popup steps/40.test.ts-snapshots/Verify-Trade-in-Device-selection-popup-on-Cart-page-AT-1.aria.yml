@@ -1,0 +1,27 @@
+- dialog "Welches Gerät möchtest du eintauschen?":
+  - heading "Welches Gerät möchtest du eintauschen?" [level=1]
+  - paragraph
+  - text: Kategorie
+  - radiogroup:
+    - img
+    - text: /Tablets Bis zu -\d+\.\d+,\d+ €/
+    - img
+    - text: /Smartwatches Bis zu -\d+,\d+ €/
+    - img
+    - text: /Handys Bis zu -\d+\.\d+,\d+ €/
+  - text: Marke
+  - button "Marke auswählen" [expanded]
+  - region "Marke auswählen":
+    - list:
+      - listitem: /Samsung Bis zu \d+\.\d+,\d+ €/
+      - listitem: /Apple Bis zu \d+\.\d+,\d+ €/
+      - listitem: /Google Bis zu \d+,\d+ €/
+      - listitem: /Huawei Bis zu \d+\.\d+,\d+ €/
+      - listitem: /Lenovo Bis zu \d+\.\d+,\d+ €/
+      - listitem: /OnePlus Bis zu \d+,\d+ €/
+      - listitem: /Xiaomi Bis zu \d+,\d+ €/
+      - listitem: /Garantierter Trade-In, Marke irrelevant Bis zu \d+,\d+ €/
+  - paragraph: "*Der errechnete Betrag ist ein vorläufiger Wert, dieser kann sich nach Prüfung noch ändern. Alle Details unter tradein.samsung.at"
+  - button "Zurück"
+  - button "Fortfahren" [disabled]
+  - button "Abbrechen"
