@@ -1,41 +1,23 @@
 
 import HAC from './hac';
-import { quote } from './promotion';
-
-type CatalogVersion = 'Online' | 'Staged';
+import { CatalogVersion } from './product';
 
 type PriceType =
+    | 'RRP'
+    | 'SPECIAL'
     | 'PREMIUM'
     | 'RANGE_INCREMENT'
     | 'RANGE_MAX'
     | 'RANGE_MIN'
-    | 'RRP'
-    | 'SPECIAL'
     | 'TOKEN'
     | (string & {});
 
-type currency =
-    | 'USD'
-    | 'EUR'
-    | 'GBP'
-    | 'AED'
-    | 'JOD'
-    | 'THB'
-    | 'VND'
-    | 'SGD'
-    | 'MYR'
-    | 'IDR'
-    | 'PHP'
-    | 'AUD'
-    | 'KRW'
-    | (string & {});
-
-type Unit = 'pieces' | 'unit' | (string & {});
+type Unit = 'pieces' | 'Pieces (Old)' | 'Months';
 
 export type PriceRowInfo = {
     pk?: string;
     price?: string;
-    currency?: currency;
+    currency?: string;
     unit?: Unit;
     net?: boolean;
     minqtd?: number;
@@ -49,9 +31,9 @@ export class PriceCollection {
     constructor(private readonly hac: HAC) { }
 
     private query(sku: string, { catalog, version }: { catalog?: string; version?: CatalogVersion } = {}) {
-        const conditions = [`{p.code} = ${quote(sku, 'sku')}`];
-        if (catalog) conditions.push(`{c.id} = ${quote(catalog, 'catalog')}`);
-        if (version) conditions.push(`{cv.version} = ${quote(version, 'version')}`);
+        const conditions = [`{p.code} = '${sku}'`];
+        if (catalog) conditions.push(`{c.id} = '${catalog}'`);
+        if (version) conditions.push(`{cv.version} = '${version}'`);
         return `SELECT {pr.pk}
                 FROM {PriceRow AS pr
                 JOIN Product AS p ON {pr.product} = {p.pk}
@@ -77,7 +59,7 @@ export class PriceCollection {
                     type     : pr.priceType?.code?.toString(),
                     startDate: pr.startTime?.toInstant()?.toString(),
                     endDate  : pr.endTime?.toInstant()?.toString(),
-                    userGroup: pr.ug?.uid?.toString()
+                    userGroup: pr.ug?.code?.toString()
                 ]
             }
             JsonOutput.toJson(rows)
@@ -85,6 +67,11 @@ export class PriceCollection {
         return JSON.parse(result);
     }
 
+    /**
+     * Call getPrice to get the pk, then call changePrice.
+     * Currency defaults to the site profile when omitted.
+     * Returns { updated, before, after }.
+     */
     async changePrice(
         pk: string,
         newPrice: string | number,
@@ -99,20 +86,20 @@ export class PriceCollection {
             endDate?: string | Date | null;
         } = {}
     ) {
-        const { currency, unit, net = false, minqtd = 1, type, userGroup, startDate, endDate } = options;
-        const setCurrency = currency ? `priceRow.setCurrency(commonI18NService.getCurrency(${quote(currency, 'currency')}))` : '';
-        const setUnit = unit ? `priceRow.setUnit(productService.getUnitForCode(${quote(unit, 'unit')}))` : '';
-        const setNet = net != undefined ? `priceRow.setNet(${net})` : '';
-        const setMinqtd = minqtd != undefined ? `priceRow.setMinqtd(${Number(minqtd)})` : '';
-        const setType = type ? `priceRow.setPriceType(enumerationService.getEnumerationValue('PriceType', ${quote(type, 'type')}))` : '';
-        const setUg = userGroup ? `priceRow.setUg(userService.getUserGroupForUID(${quote(userGroup, 'userGroup')}))` : '';
+        const { currency = this.hac.context.profile.currencyCode, unit, net = false, minqtd = 1, type, userGroup, startDate, endDate } = options;
+        const setCurrency = `priceRow.setCurrency(commonI18NService.getCurrency('${currency}'))`;
+        const setUnit = unit ? `priceRow.setUnit(unitService.getUnitForCode('${unit}'))` : '';
+        const setNet = `priceRow.setNet(${net})`;
+        const setMinqtd = `priceRow.setMinqtd(${Number(minqtd)})`;
+        const setType = type ? `priceRow.setPriceType(enumerationService.getEnumerationValue('PriceType', '${type}'))` : '';
+        const setUg = userGroup == undefined ? '' : userGroup == null ? 'priceRow.setUg(null)' : `priceRow.setUg(enumerationService.getEnumerationValue('UserPriceGroup', '${userGroup}'))`;
         const setStart = startDate == undefined ? '' : startDate == null ? 'priceRow.setStartTime(null)' : `priceRow.setStartTime(new Date(${new Date(startDate).getTime()}L))`;
         const setEnd = endDate == undefined ? '' : endDate == null ? 'priceRow.setEndTime(null)' : `priceRow.setEndTime(new Date(${new Date(endDate).getTime()}L))`;
 
         const result = await this.hac.executeGroovy(`
             import de.hybris.platform.core.PK
             import groovy.json.JsonOutput
-            def priceRow = modelService.get(PK.parse(${quote(pk, 'pk')}))
+            def priceRow = modelService.get(PK.parse('${pk}'))
             def before = [:]
             def after = [:]
             def updated = false
@@ -127,7 +114,7 @@ export class PriceCollection {
                     type     : priceRow.priceType?.code?.toString(),
                     startDate: priceRow.startTime?.toInstant()?.toString(),
                     endDate  : priceRow.endTime?.toInstant()?.toString(),
-                    userGroup: priceRow.ug?.uid?.toString()
+                    userGroup: priceRow.ug?.code?.toString()
                 ]
                 priceRow.setPrice(${Number(newPrice)}d)
                 ${setCurrency}
@@ -150,7 +137,7 @@ export class PriceCollection {
                     type     : priceRow.priceType?.code?.toString(),
                     startDate: priceRow.startTime?.toInstant()?.toString(),
                     endDate  : priceRow.endTime?.toInstant()?.toString(),
-                    userGroup: priceRow.ug?.uid?.toString()
+                    userGroup: priceRow.ug?.code?.toString()
                 ]
             }
             JsonOutput.toJson([
@@ -163,21 +150,18 @@ export class PriceCollection {
     }
 
     /**
-     * Delete one PriceRow by pk.
-     * Call getPrice(sku, catalog, version) first, then use the pk from that result.
-     * Removes the row only when the pk is a PriceRow.
-     * Returns { removed: boolean, data } for that row.
+     * Call getPrice to get the pk, then call removePrice.
+     * Returns { removed, data }.
      */
     async removePrice(pk: string) {
         const result = await this.hac.executeGroovy(`
             import de.hybris.platform.core.PK
             import de.hybris.platform.europe1.model.PriceRowModel
             import groovy.json.JsonOutput
-            def item = modelService.get(PK.parse(${quote(pk, 'pk')}))
+            def priceRow = modelService.get(PK.parse('${pk}'))
             def removed = false
             def data = [:]
-            if (item instanceof PriceRowModel) {
-                def priceRow = item
+            if (priceRow instanceof PriceRowModel) {
                 data = [
                     pk       : priceRow.pk?.toString(),
                     sku      : priceRow.product?.code?.toString(),
@@ -191,7 +175,7 @@ export class PriceCollection {
                     type     : priceRow.priceType?.code?.toString(),
                     startDate: priceRow.startTime?.toInstant()?.toString(),
                     endDate  : priceRow.endTime?.toInstant()?.toString(),
-                    userGroup: priceRow.ug?.uid?.toString()
+                    userGroup: priceRow.ug?.code?.toString()
                 ]
                 modelService.remove(priceRow)
                 removed = true
@@ -205,19 +189,16 @@ export class PriceCollection {
     }
 
     /**
-     * Delete every PriceRow of one price type.
-     * Arguments: sku, catalog, version, and type (RRP, SPECIAL, ...).
-     * Call getPrice first if you need to see which rows match before deleting.
-     * Rows with a different price type are left in place.
-     * Returns { removed: number, data: rows }.
+     * Delete every PriceRow of one type (RRP, SPECIAL, ...). Other types stay.
+     * Returns { removed, data }.
      */
     async removePriceByType(sku: string, catalog: string, version: CatalogVersion, type: PriceType) {
         const result = await this.hac.executeGroovy(`
             import de.hybris.platform.servicelayer.search.FlexibleSearchQuery
             import groovy.json.JsonOutput
             def q = new FlexibleSearchQuery('''${this.query(sku, { catalog, version })}''')
-            def rows = flexibleSearchService.search(q).result.findAll { pr ->
-                pr.priceType?.code?.toString() == ${quote(type, 'type')}
+            def rows = flexibleSearchService.search(q).result.findAll {
+                it.priceType?.code?.toString() == '${type}'
             }
             def data = rows.collect { priceRow ->
                 def row = [
@@ -233,7 +214,7 @@ export class PriceCollection {
                     type     : priceRow.priceType?.code?.toString(),
                     startDate: priceRow.startTime?.toInstant()?.toString(),
                     endDate  : priceRow.endTime?.toInstant()?.toString(),
-                    userGroup: priceRow.ug?.uid?.toString()
+                    userGroup: priceRow.ug?.code?.toString()
                 ]
                 modelService.remove(priceRow)
                 row
@@ -246,13 +227,19 @@ export class PriceCollection {
         return JSON.parse(result);
     }
 
+    /**
+     * Create a PriceRow for the SKU.
+     * Currency defaults to the site profile when omitted.
+     * Unit pieces, type RRP, net false, minqtd 1.
+     * Returns { created, data }.
+     */
     async addPrice(
         sku: string,
         price: string | number,
-        currency: currency,
         catalog: string,
         version: CatalogVersion = 'Online',
         options: {
+            currency?: string;
             unit?: Unit;
             type?: PriceType;
             net?: boolean;
@@ -262,26 +249,26 @@ export class PriceCollection {
             endDate?: string | Date | null;
         } = {}
     ): Promise<{ created: boolean; data: PriceRowInfo | Record<string, never> }> {
-        const { unit = 'pieces', type = 'RRP', net = false, minqtd = 1, userGroup, startDate, endDate } = options;
-        const setUg = userGroup ? `priceRow.setUg(userService.getUserGroupForUID(${quote(userGroup, 'userGroup')}))` : '';
-        const setStart = startDate == null ? 'priceRow.setStartTime(null)' : startDate ? `priceRow.setStartTime(new Date(${new Date(startDate).getTime()}L))` : '';
-        const setEnd = endDate == null ? 'priceRow.setEndTime(null)' : endDate ? `priceRow.setEndTime(new Date(${new Date(endDate).getTime()}L))` : '';
+        const { currency = this.hac.context.profile.currencyCode, unit = 'pieces', type = 'RRP', net = false, minqtd = 1, userGroup, startDate, endDate } = options;
+        const setUg = userGroup ? `priceRow.setUg(enumerationService.getEnumerationValue('UserPriceGroup', '${userGroup}'))` : '';
+        const setStart = startDate ? `priceRow.setStartTime(new Date(${new Date(startDate).getTime()}L))` : 'priceRow.setStartTime(null)';
+        const setEnd = endDate ? `priceRow.setEndTime(new Date(${new Date(endDate).getTime()}L))` : 'priceRow.setEndTime(null)';
 
         const result = await this.hac.executeGroovy(`
             import de.hybris.platform.europe1.model.PriceRowModel
             import groovy.json.JsonOutput
 
-            def cv = catalogVersionService.getCatalogVersion(${quote(catalog, 'catalog')}, ${quote(version, 'version')})
-            def product = productService.getProductForCode(cv, ${quote(sku, 'sku')})
+            def cv = catalogVersionService.getCatalogVersion('${catalog}', '${version}')
+            def product = productService.getProductForCode(cv, '${sku}')
             def created = false
             def data = [:]
             if (product) {
                 def priceRow = modelService.create(PriceRowModel.class)
                 priceRow.setProduct(product)
-                priceRow.setCurrency(commonI18NService.getCurrency(${quote(currency, 'currency')}))
-                priceRow.setUnit(unitService.getUnitForCode(${quote(unit, 'unit')}))
-                priceRow.setPrice(${Number(price)})
-                priceRow.setPriceType(enumerationService.getEnumerationValue('PriceType', ${quote(type, 'type')}))
+                priceRow.setCurrency(commonI18NService.getCurrency('${currency}'))
+                priceRow.setUnit(unitService.getUnitForCode('${unit}'))
+                priceRow.setPrice(${Number(price)}d)
+                priceRow.setPriceType(enumerationService.getEnumerationValue('PriceType', '${type}'))
                 priceRow.setNet(${Boolean(net)})
                 priceRow.setMinqtd(${Number(minqtd)})
                 ${setUg}
@@ -300,7 +287,7 @@ export class PriceCollection {
                     type     : priceRow.priceType?.code?.toString(),
                     net      : priceRow.net as boolean,
                     minqtd   : priceRow.minqtd as int,
-                    userGroup: priceRow.ug?.uid?.toString(),
+                    userGroup: priceRow.ug?.code?.toString(),
                     startDate: priceRow.startTime?.toInstant()?.toString(),
                     endDate  : priceRow.endTime?.toInstant()?.toString()
                 ]
