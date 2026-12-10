@@ -36,10 +36,9 @@ export default class TradeIn {
     readonly selectedSubseries: Locator;
     readonly selectedStorage: Locator;
     readonly selectedColor: Locator;
+    readonly selectedVariant: Locator;
+    readonly selectedCaseType: Locator;
     readonly selectedPurchasedFrom: Locator;
-    readonly estimatedTradeInValueInitial: Locator;
-    readonly estimatedTradeInValueFinal: Locator;
-    readonly selectedTradeInProductModel: Locator;
     readonly deviceConditions: Locator;
     readonly deviceConditionTitles: Locator;
     readonly howItWorks: Locator;
@@ -48,11 +47,16 @@ export default class TradeIn {
     readonly imeiSuccessMessage: Locator;
     readonly imeiErrorMessage: Locator;
     readonly termsAndConditions: Locator;
+    readonly disclaimer: Locator;
     readonly summary: Locator;
     readonly nextBtn: Locator;
     readonly backBtn: Locator;
     readonly estimatedValue: Locator;
     readonly confirmationSummary: Locator;
+    readonly estimatedTradeInValueInitial: Locator;
+    readonly estimatedTradeInValueFinal: Locator;
+    readonly selectedTradeInProductModel: Locator;
+    private deviceOptions: Locator;
     private listItems: Locator;
 
     constructor(private page: Page) {
@@ -100,7 +104,7 @@ export default class TradeIn {
             [class*="choose-title"]:has-text("Избери производител") + * li[role="listitem"],
             .js-trade-in-dropbox-brandName .js-dropbox-item
         `).or(this.modal.locator('.trade-in__dropdown-header').filter({
-            hasText: /Brand|Manufacturer|Fabricant|Producent|Hersteller|Marque|Marca|Marke|Značka|Bränd|Tuotemerkki|品牌|選擇品牌|Gyártó|Gamintojas|Ražotājs|Produsent|Tillverkare|แบรนด์|Nhà sản xuất|Proizvođač|Producător|Бренд|Избери производител/i
+            hasText: /Brand|Manufacturer|Fabricant|Producent|Hersteller|Marque|Marca|Marke|Značka|Bränd|Tuotemerkki|品牌|Gyártó|Gamintojas|Ražotājs|Produsent|Tillverkare|แบรนด์|Nhà sản xuất|Proizvođač|Бренд|Избери производител/i
         }).locator('+ mat-accordion li'));
 
         this.models = this.modal.locator(`
@@ -149,22 +153,28 @@ export default class TradeIn {
             hasText: /Purchased from|購買地點/i
         }).locator('+ mat-accordion li'));
 
-        this.selectedBrand = this.modal.locator('.brand [class$="__placeholder-name"]');
-        this.selectedModel = this.modal.locator('.model [class$="__placeholder-name"]');
-        this.selectedDevice = this.modal.locator('.device [class$="__placeholder-name"]');
-        this.selectedScreenSize = this.modal.locator('.screen-size [class$="__placeholder-name"]');
-        this.selectedSubseries = this.modal.locator('.subseries [class$="__placeholder-name"]');
+        this.selectedBrand = this.modal.locator(`
+            .brand [class$="__placeholder-name"], .brandName [class$="__placeholder-name"], .manufacturer [class$="__placeholder-name"]
+            `);
+        this.selectedModel = this.modal.locator(`
+            .model [class$="__placeholder-name"], .modelName [class$="__placeholder-name"], .stockModel [class$="__placeholder-name"]
+            `);
+        this.selectedDevice = this.modal.locator(`
+            .device [class$="__placeholder-name"], .Model [class$="__placeholder-name"]
+            `);
+        this.selectedScreenSize = this.modal.locator(`.screen-size [class$="__placeholder-name"]`);
+        this.selectedSubseries = this.modal.locator(`
+            .subseries [class$="__placeholder-name"], .Subseries [class$="__placeholder-name"]
+            `);
         this.selectedStorage = this.modal.locator(`
-            .storage [class$="__placeholder-name"],
+            [class*="storage"i] [class$="__placeholder-name"],
             .capacity [class$="__placeholder-name"],
             .memory [class$="__placeholder-name"]
              `);
-        this.selectedColor = this.modal.locator('.color [class$="__placeholder-name"]');
-        this.selectedPurchasedFrom = this.modal.locator('.purchased-from [class$="__placeholder-name"]');
-
-        this.estimatedTradeInValueInitial = this.modal.locator('[class$="__tradeIn-select-summary-dis"] .price').first();
-        this.estimatedTradeInValueFinal = this.modal.locator('[class$="__summary-price-num"]').last();
-        this.selectedTradeInProductModel = this.modal.locator('[class$="__summary-product-model"]').visible();
+        this.selectedColor = this.modal.locator(`.color [class$="__placeholder-name"]`);
+        this.selectedVariant = this.modal.locator(`.variant [class$="__placeholder-name"]`);
+        this.selectedCaseType = this.modal.locator(`.case-type [class$="__placeholder-name"]`);
+        this.selectedPurchasedFrom = this.modal.locator(`.purchased-from [class$="__placeholder-name"]`);
 
         this.deviceConditions = this.modal.locator(`
             ul[class*="summary-accept-list"],
@@ -176,9 +186,18 @@ export default class TradeIn {
             .condition-radio,
             .question-entry
         `).filter({ visible: true });
-        this.deviceConditionTitles = this.deviceConditions.locator('[class$="__condition-list-item-option-title"]');
+        this.deviceConditionTitles = this.page.locator('[class$="__condition-list-item-option-title"], [class$="__apply-check-title"]').visible();
 
-        this.howItWorks = this.modal.locator('.how-trade-in-works').filter({ visible: true });
+        this.howItWorks = this.modal.locator(`
+            .how-trade-in-works,
+            app-step-one-au .modal__footnotes,
+            app-step-one-cn:has-text("如何以旧换新"),
+            app-step-one-jp-v2:has-text("下取りサービスの仕組み"),
+            app-step-one-kz:has-text("Как работает Trade-in"),
+            app-step-one-nl-v2:has-text("Hoe werkt inruilen"),
+            app-step-one-tr:has-text("Kapıda Değişim kampanyası nasıl çalışır?"),
+            app-step-one:has-text("How Trade-In Works")
+        `).filter({ visible: true });
 
         this.imeiInput = this.modal.locator(`
             [type="text"][id*="imei"i], [type="text"][name*="imei"],
@@ -193,7 +212,7 @@ export default class TradeIn {
             .trade-in-devices-radio__button
         `);
         this.imeiSuccessMessage = this.modal.locator(`
-            .trade-in-summary__imei-success
+            .trade-in-summary__imei-success, [class$='imei'] .text-field-v2__text.success
         `);
         this.imeiErrorMessage = this.modal.locator(`
             .trade-in-summary__imei-error
@@ -202,6 +221,9 @@ export default class TradeIn {
             [class*="terms"] :has(> [type="checkbox"]),
             [class*="tnc"] :has(> [type="checkbox"]),
             [formcontrolname="tnc"]
+        `).filter({ visible: true });
+        this.disclaimer = this.modal.locator(`
+            [class$='__disclaimer-wrap']
         `).filter({ visible: true });
 
         this.summary = this.modal.locator('[class$="__summary"], .summary-product-card');
@@ -224,25 +246,18 @@ export default class TradeIn {
             .modal__footer .primary,
             [class*="__btn-continue"],
             [class*="__btn-apply"]
-        `).or(this.modal.getByRole('button', { name: /^(继续|下一步)$/ })).filter({ visible: true }).last();
+        `).filter({ visible: true });
 
-        this.backBtn = this.modal.locator('.modal__footer').locator(`
+        this.backBtn = this.modal.locator('.modal__footer, [class$="__btn-wrap"]').locator(`
             [data-an-la^="trade-in:"][data-an-la$=":close"],
-            [data-an-la^="trade-in:"][data-an-la$=":back"]
+            [data-an-la^="trade-in:"][data-an-la$=":back"],
+            [an-la^="trade-in:"][an-la$=":close"],
+            [an-la^="trade-in:"][an-la$=":back"]
         `).filter({ visible: true });
         this.estimatedValue = this.modal.locator(`
             .option-price,
             .trade-in-summary__price-num
         `).filter({ visible: true });
-        this.listItems = this.modal.locator(`
-            mat-option,
-            mat-accordion li,
-            [class*="dropdownitem"],
-            .trade-in__dropdown-option,
-            .trade-in-select__options li,
-            .trade-in__dropdown-list li,
-            button[aria-expanded="true"] ~ [role="region"] [role="listitem"]
-        `).or(this.page.locator('.cdk-overlay-container mat-option, .cdk-overlay-container [role="option"]')).visible();
 
         this.confirmationSummary = this.modal.locator(`
             app-step-five-at,
@@ -305,6 +320,12 @@ export default class TradeIn {
             app-step-three-tr,
             app-step-one-kz
         `).filter({ visible: true }).first();
+        this.estimatedTradeInValueInitial = this.modal.locator('[class$="__tradeIn-select-summary"] [class$="__tradeIn-select-summary-dis"] .price').visible();
+        this.estimatedTradeInValueFinal = this.modal.locator('[class$="__summary"] [class$="__summary-price-num"]').visible();
+        this.selectedTradeInProductModel = this.modal.locator('[class$="__summary"] [class$="__summary-product-model"]').visible();
+
+        this.deviceOptions = this.modal.locator('.trade-in-select__options:visible, .trade-in__dropdown-list:visible');
+        this.listItems = this.modal.locator('mat-option, mat-accordion li, [class*="dropdownitem"], .trade-in-select__options li').visible();
     }
 
     category(name: string): Locator {
@@ -354,7 +375,100 @@ export default class TradeIn {
         }
     }
 
-    private async _process(tradeInData?: TradeInData) {
+    async selectListItem(locator: Locator, data?: string): Promise<string | undefined> {
+        if (await locator.first().getAttribute('formcontrolname') || await locator.locator('[class*="dropdownbutton"]').isVisible()) {
+            await locator.first().click({ force: true });
+            const option = data?.toLowerCase() === 'second'
+                ? this.listItems.nth(1)
+                : data
+                    ? this.listItems.filter({ hasText: data }).first()
+                    : this.listItems.first();
+            const optionElm = await option.elementHandle({ timeout: 5000 });
+            const optionTextLocator = option.locator('[class$="__choose-name"], .option-brand');
+            let optionText
+            await optionTextLocator.isVisible() ? optionText = await optionTextLocator.innerText() : optionText = undefined;
+            await option.click({ timeout: 5000 });
+            await optionElm!.waitForElementState('hidden', { timeout: 5000 });
+            await this.page.waitForTimeout(1000);
+            return optionText;
+        }
+        const option = data?.toLowerCase() === 'second'
+            ? this.listItems.nth(1)
+            : data
+                ? this.listItems.filter({ hasText: data }).first()
+                : this.listItems.first();
+        const optionElm = await option.elementHandle({ timeout: 5000 });
+        const optionTextLocator = option.locator('[class$="__choose-name"], .option-brand');
+        let optionText
+        await optionTextLocator.isVisible() ? optionText = await optionTextLocator.innerText() : optionText = undefined;
+        await option.click({ timeout: 5000 });
+        await optionElm!.waitForElementState('hidden', { timeout: 5000 });
+        await this.deviceOptions.waitFor({ timeout: 3000 }).catch(noop);
+        return optionText;
+    }
+
+    async selectProductCombination(tradeInData?: TradeInData): Promise<Record<string, string | undefined>> {
+        const context = this.page.context();
+        const data = { ...context.profile.tradeIn, ...tradeInData }
+        let record: Record<string, string | undefined> = {};
+        for (let tries = 1; tries <= 3; tries++) {
+            try {
+                if (await this.brands.first().isVisible()) {
+                    record.Brand = await this.selectListItem(this.brands, data!.brand);
+                }
+                if (await this.models.first().isVisible()) {
+                    record.Model = await this.selectListItem(this.models, data!.model);
+                }
+                if (await this.devices.first().isVisible()) {
+                    record.Device = await this.selectListItem(this.devices, data!.device);
+                }
+                if (await this.screenSizes.first().isVisible()) {
+                    record.ScreenSize = await this.selectListItem(this.screenSizes, data!.screenSize);
+                }
+                if (await this.subseries.first().isVisible()) {
+                    record.Subseries = await this.selectListItem(this.subseries, data!.subseries);
+                }
+                if (await this.storages.first().isVisible()) {
+                    record.Storage = await this.selectListItem(this.storages, data!.storage);
+                }
+                if (await this.colors.first().isVisible()) {
+                    record.Color = await this.selectListItem(this.colors, data!.color);
+                }
+                if (await this.variants.first().isVisible()) {
+                    record.Variant = await this.selectListItem(this.variants, data!.variant);
+                }
+                if (await this.caseTypes.first().isVisible()) {
+                    record.CaseType = await this.selectListItem(this.caseTypes, data!.caseType);
+                }
+                if (await this.purchasedFrom.first().isVisible()) {
+                    record.PurchasedFrom = await this.selectListItem(this.purchasedFrom);
+                }
+            } catch (error) {
+                if (tries == 3) throw error;
+            }
+        }
+        return record;
+    }
+
+    async selectDeviceConditions(tradeInData?: TradeInData): Promise<void> {
+        let { deviceConditions } = tradeInData!;
+        for (const condition of await this.deviceConditions.all()) {
+            const options = condition.locator(':has(> input), button[value], [role="button"], .condition-item-button');
+            if (deviceConditions === 'last') {
+                await options.last().click();
+            } else if (deviceConditions === 'first-then-last') {
+                await options.first().click();
+                deviceConditions = 'last';
+            } else if (deviceConditions === 'last-then-first') {
+                await options.last().click();
+                deviceConditions = 'first';
+            } else {
+                await options.first().click();
+            }
+        }
+    }
+
+    private async _process(tradeInData?: TradeInData, stop?: Locator) {
         const context = this.page.context();
         const data = { ...context.profile.tradeIn, ...tradeInData };
 
@@ -385,146 +499,45 @@ export default class TradeIn {
             await this.postalCodeInput.fill(data!.postalCode!);
             await this.postalCodeInput.press('Enter');
         }
-        const deviceOptions = this.modal.locator('.trade-in-select__options:visible, .trade-in__dropdown-list:visible');
-        const categoryChoice = this.modal.locator('[role="radiogroup"] [role="radio"], [role="radiogroup"] mat-radio-button, [role="radiogroup"] label').first();
-        const busy = this.modal.locator('.circular-progress:visible, mat-spinner:visible, mat-progress-spinner:visible').first();
-        if (await busy.isVisible() && !await categoryChoice.isVisible()) {
-            const filter = this.modal.getByRole('checkbox').first();
-            if (await filter.isVisible() && !await filter.isChecked()) await filter.click({ force: true });
-            await busy.waitFor({ state: 'hidden', timeout: 20000 }).catch(noop);
-            if (await busy.isVisible() && !await categoryChoice.isVisible()) throw new Error('Unable to process to next step');
-        }
         if (await this.categories.first().isVisible()) {
             const category = data!.category ? this.category(data!.category) : this.categories.first();
             if (!await category.evaluate(e => e.className.includes('checked') || e.querySelector('input:checked'))) {
                 await category.click();
-                await deviceOptions.waitFor({ timeout: 3000 }).catch(noop);
+                await this.deviceOptions.waitFor({ timeout: 3000 }).catch(noop);
             }
         }
-        const expanded = this.modal.locator('button[aria-expanded="true"] + [role="region"] [role="listitem"]:visible');
-        if (await expanded.first().isVisible()) {
-            const wanted = [data!.brand, data!.model, data!.storage, data!.device].filter(Boolean) as string[];
-            let option = expanded.filter({ hasNotText: /<script|alert\s*\(/i }).first();
-            for (const text of wanted) {
-                const match = expanded.filter({ hasText: text }).first();
-                if (await match.isVisible()) { option = match; break; }
-            }
-            await option.click({ force: true });
-            await option.waitFor({ state: 'hidden', timeout: 5000 }).catch(noop);
-        }
-        if (await this.nextBtn.isVisible() && await this.nextBtn.isDisabled()) {
-            for (const group of await this.modal.locator('[role="radiogroup"]:visible').all()) {
-                const taken = await group.evaluate(el => !!el.querySelector('[aria-checked="true"], input:checked, [class*="checked"], [class*="selected"], [class*="active"]'));
-                if (taken) continue;
-                const choice = group.locator('[role="radio"], mat-radio-button, label, > *').first();
-                if (await choice.isVisible()) await choice.click();
-            }
-        }
-        const junk = /<script|alert\s*\(/i;
-        const openList = this.modal.locator(`
-            .trade-in-select__options:visible li,
-            .trade-in__dropdown-list:visible li,
-            .trade-in__dropdown-option:visible,
-            button[aria-expanded="true"] ~ [role="region"] [role="listitem"],
-            [role="listbox"]:visible [role="option"],
-            mat-expansion-panel.mat-expanded li
-        `).or(this.page.locator('.cdk-overlay-container mat-option:visible, .cdk-overlay-container [role="option"]:visible')).filter({ hasNotText: junk });
-        const pick = async (label?: string) => {
-            const pool = await openList.first().isVisible() ? openList : this.listItems.filter({ hasNotText: junk });
-            if (label?.toLowerCase() === 'second') return pool.nth(1);
-            if (label) {
-                const named = pool.filter({ hasText: label }).first();
-                if (await named.isVisible()) return named;
-            }
-            return pool.first();
-        };
-        const selectListItem = async (locator: Locator, label?: string) => {
-            const control = locator.first();
-            if (await control.isDisabled()) return;
-            const expanded = await control.getAttribute('aria-expanded');
-            const dropdown = !!(await control.getAttribute('formcontrolname'))
-                || await locator.locator('[class*="dropdownbutton"]').first().isVisible()
-                || (await control.getAttribute('role')) === 'combobox'
-                || expanded !== null;
-            if ((await control.getAttribute('role')) === 'combobox') {
-                await control.click({ force: true });
-                const overlay = this.page.locator('.cdk-overlay-pane:visible [role="option"], .cdk-overlay-pane:visible li, .cdk-overlay-pane:visible [class*="option"]').first();
-                await overlay.waitFor({ timeout: 3000 }).catch(noop);
-                if (await overlay.isVisible()) {
-                    await overlay.click({ force: true });
-                } else {
-                    await this.page.keyboard.press('ArrowDown');
-                    await this.page.keyboard.press('Enter');
-                }
-                await this.page.waitForTimeout(500);
-                return;
-            }
-            if (dropdown && expanded !== 'true') {
-                await control.click({ force: true });
-                await openList.first().waitFor({ timeout: 3000 }).catch(noop);
-            }
-            const direct = label?.toLowerCase() === 'second'
-                ? locator.filter({ hasNotText: junk }).nth(1)
-                : label
-                    ? locator.filter({ hasText: label }).first()
-                    : locator.filter({ hasNotText: junk }).first();
-            const option = dropdown || !await direct.isVisible() ? await pick(label) : direct;
-            await option.click({ force: true, timeout: 5000 });
-            await option.waitFor({ state: 'hidden', timeout: 5000 }).catch(noop);
-        };
-        if (!await this.brands.first().isVisible() && !await this.models.first().isVisible()
-            && !await this.devices.first().isVisible() && !await this.storages.first().isVisible()
-            && await openList.first().isVisible()) {
-            await option.click({ force: true, timeout: 5000 });
-            await option.waitFor({ state: 'hidden', timeout: 5000 }).catch(noop);
-        }
+
         if (await this.brands.first().isVisible()) {
-            await selectListItem(this.brands, data!.brand);
+            await this.selectListItem(this.brands, data!.brand);
         }
         if (await this.models.first().isVisible()) {
-            await selectListItem(this.models, data!.model);
+            await this.selectListItem(this.models, data!.model);
         }
         if (await this.subseries.first().isVisible()) {
-            await selectListItem(this.subseries, data!.subseries);
+            await this.selectListItem(this.subseries, data!.subseries);
         }
         if (await this.devices.first().isVisible()) {
-            await selectListItem(this.devices, data!.device);
+            await this.selectListItem(this.devices, data!.device);
         }
         if (await this.screenSizes.first().isVisible()) {
-            await selectListItem(this.screenSizes, data!.screenSize);
+            await this.selectListItem(this.screenSizes, data!.screenSize);
         }
         if (await this.storages.first().isVisible()) {
-            await selectListItem(this.storages, data!.storage);
+            await this.selectListItem(this.storages, data!.storage);
         }
         if (await this.colors.first().isVisible()) {
-            await selectListItem(this.colors, data!.color);
+            await this.selectListItem(this.colors, data!.color);
         }
         if (await this.variants.first().isVisible()) {
-            await selectListItem(this.variants, data!.variant);
+            await this.selectListItem(this.variants, data!.variant);
         }
         if (await this.caseTypes.first().isVisible()) {
-            await selectListItem(this.caseTypes, data!.caseType);
+            await this.selectListItem(this.caseTypes, data!.caseType);
         }
         if (await this.purchasedFrom.first().isVisible()) {
-            await selectListItem(this.purchasedFrom);
+            await this.selectListItem(this.purchasedFrom);
         }
-        const combo = this.modal.locator('[role="combobox"]:visible:not([disabled])').filter({ hasText: /请选择|选择品牌|选择系列|选择产品|Select/ }).first();
-        if (await combo.isVisible()) await selectListItem(combo, data!.brand || data!.model || data!.device);
-        if (await this.nextBtn.isDisabled()) {
-            const collapsed = this.modal.locator('button[aria-expanded="false"]:has(+ [role="region"]):visible').first();
-            if (await collapsed.isVisible()) await selectListItem(collapsed, data!.brand || data!.model || data!.storage || data!.device);
-        }
-        let { deviceConditions } = data!;
-        for (const condition of await this.deviceConditions.all()) {
-            const options = condition.locator(':has(> input), button[value], [role="button"], .condition-item-button');
-            if (deviceConditions === 'last') {
-                await options.last().click({ timeout: 3000 }).catch(noop);
-            } else {
-                await options.first().click({ timeout: 3000 }).catch(noop);
-                if (deviceConditions?.includes('then-skip')) break;
-                if (deviceConditions?.includes('then-last')) deviceConditions = 'last';
-            }
-        }
+        await this.selectDeviceConditions(data);
         if (await this.modal.locator('mat-spinner').isVisible()) {
             await this.modal.locator('mat-spinner').waitFor({ state: 'hidden', timeout: 15000 }).catch(noop);
         }
@@ -544,23 +557,17 @@ export default class TradeIn {
             }
         }
         await this.acceptTermsAndConditions();
+        if (stop && await stop.first().isVisible()) return;
 
-        await expect(this.nextBtn).not.toHaveAttribute('disabled');
-        const before = (await this.modal.locator('h1').first().innerText().catch(() => '')).trim();
+        await expect(this.nextBtn, 'next/apply button is disabled').not.toHaveAttribute('disabled');
         const btn = await this.nextBtn.elementHandle({ timeout: 5000 });
         await btn!.click({ force: true });
         await btn!.waitForElementState('hidden', { timeout: 10000 }).catch((e) => {
             if (e.message?.includes('not attached to the DOM')) return;
             throw new Error('Unable to process to next step');
         });
-        await this.page.waitForTimeout(1000);
-        if (await btn!.isVisible().catch(() => false)) {
-            const after = (await this.modal.locator('h1').first().innerText().catch(() => '')).trim();
-            if (before === after) throw new Error('Unable to process to next step');
-        } else if (await this.modal.isVisible() && await this.nextBtn.isDisabled()) {
-            const after = (await this.modal.locator('h1').first().innerText().catch(() => '')).trim();
-            if (before === after) throw new Error('Unable to process to next step');
-        }
+
+        await this.page.waitForTimeout(2000);
     }
 
     async process(tradeInData?: TradeInData) {
@@ -598,7 +605,7 @@ export default class TradeIn {
                 if (await this.modal.isHidden()) throw new Error('Trade-in modal close unexpected');
                 await this.waitLoading();
                 if (await locator.isVisible()) return;
-                await this._process(tradeInData);
+                await this._process(tradeInData, locator);
                 tries = 0;
             } catch (error) {
                 if (tries == 6) throw error;
@@ -619,7 +626,7 @@ export default class TradeIn {
     }
 
     async continueToHowItWorks(tradeInData?: TradeInData) {
-        return this.continueToStep(this.howItWorks.first(), tradeInData);
+        return this.continueToStep(this.howItWorks, tradeInData);
     }
 
     async continueToConfirmation(tradeInData?: TradeInData) {
