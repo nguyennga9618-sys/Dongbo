@@ -1,0 +1,124 @@
+[
+  {
+    "sku": "SM-S936BZKAATS",
+    "name": "Galaxy S25+ (Samsung.com only)",
+    "isIM": false,
+    "modes": [
+      {
+        "postCode": "3000",
+        "code": "standard-au-gross",
+        "name": "Standard Delivery",
+        "cost": "$12.00"
+      }
+    ],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  },
+  {
+    "sku": "SM-S938BZKAATS",
+    "name": "Galaxy S25 Ultra",
+    "isIM": false,
+    "modes": [],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  },
+  {
+    "sku": "SM-S931BZKFATS",
+    "name": "Galaxy S25 (Samsung.com only)",
+    "err": "add 400"
+  },
+  {
+    "sku": "SM-S928BZKAATS",
+    "err": "add 400"
+  },
+  {
+    "sku": "SM-S926BZKAATS",
+    "name": "Galaxy S24+",
+    "isIM": false,
+    "modes": [],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  },
+  {
+    "sku": "SM-A576BZVOATS",
+    "name": "Galaxy A57 5G",
+    "isIM": false,
+    "modes": [],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  },
+  {
+    "sku": "SM-A276BZKDATS",
+    "name": "Galaxy A27 5G",
+    "err": "add 400"
+  },
+  {
+    "sku": "SM-F956BZKAATS",
+    "err": "add 400"
+  },
+  {
+    "sku": "SM-F741BLBAATS",
+    "name": "Galaxy Z Flip6",
+    "isIM": false,
+    "modes": [],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  },
+  {
+    "sku": "SM-X910NZAAXSA",
+    "name": "Galaxy Tab S9 Ultra (Wi-Fi)",
+    "isIM": false,
+    "modes": [],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  },
+  {
+    "sku": "SM-X710NZAAXSA",
+    "err": "add 400"
+  },
+  {
+    "sku": "SM-L705FZB1XSA",
+    "name": "Galaxy Watch Ultra (2025) (LTE, 47 mm)",
+    "isIM": false,
+    "modes": [],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  },
+  {
+    "sku": "SM-R960NZKAXSA",
+    "err": "add 400"
+  },
+  {
+    "sku": "SM-R420NZKAASA",
+    "name": "Galaxy Buds3 FE",
+    "isIM": false,
+    "modes": [],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  },
+  {
+    "sku": "SM-S948BZKAATS",
+    "isIM": false,
+    "modes": [],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  },
+  {
+    "sku": "SM-S942BLBEATS",
+    "name": "Galaxy S26",
+    "isIM": false,
+    "modes": [],
+    "withServices": [],
+    "modeInfoLinks": [],
+    "serviceInfoLinks": []
+  }
+]

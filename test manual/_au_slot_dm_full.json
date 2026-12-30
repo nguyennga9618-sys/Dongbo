@@ -1,0 +1,1993 @@
+{
+  "deliveryGroups": [
+    {
+      "additionalDeliveryModeInfo": [],
+      "deliveryModes": [
+        {
+          "active": true,
+          "additionalFields": [],
+          "autoApplySelection": false,
+          "availableDeliveryDates": [
+            {
+              "formattedDate": "2027-12-03",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-06",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-07",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-08",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-09",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-10",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-13",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-14",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-15",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-16",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-17",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-20",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-21",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-22",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-23",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-24",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-27",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-28",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-29",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-30",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-31",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-03",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-04",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-05",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-06",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-07",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-10",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-11",
+              "isDateAvailable": false,
+              "selected": false
+            }
+          ],
+          "clickAndCollect": false,
+          "code": "au-wallmount-small-tv-nsw",
+          "componentId": "au-wallmount-small-tv-nsw-fragment",
+          "defaultSelected": false,
+          "deliveryCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$199.00",
+            "formattedValueNoCurrency": "199.00",
+            "priceType": "BUY",
+            "value": 199
+          },
+          "deliveryLeadDatePickerEnabled": false,
+          "deliveryServices": [],
+          "deliveryStandard": "",
+          "description": "Delivery on the day and to the room of your choice, Monday to Friday, including unboxing of your new product, initial setup and wall mounting, wall mount not included unless expressly stated otherwise",
+          "digitalDeliveryMode": false,
+          "disableDispatchNotification": false,
+          "disableForBackOrder": false,
+          "disableForPreorder": false,
+          "discountedCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$199.00",
+            "formattedValueNoCurrency": "199.00",
+            "priceType": "SPECIAL",
+            "value": 199
+          },
+          "displayCalendar": true,
+          "displayTrackingReference": false,
+          "dmNameTaggingEnabled": false,
+          "estimateDeliveryDate": "2027-12-03",
+          "etaTextPriority": 0,
+          "expressDelivery": false,
+          "externalVendorWarehouse": false,
+          "forceSelectedRDDResetOnPostalCodeChange": false,
+          "gerpSProcInd": "IS07",
+          "gerpShippingCondition": "D2",
+          "graceDays": 0,
+          "grayedOut": false,
+          "hideOnWebsite": false,
+          "hideRequestedDeliveryDate": false,
+          "installationDeliveryMode": false,
+          "isAlternativeDeliveryMode": false,
+          "isCutOffTimeExceeded": false,
+          "isDeliveryTimeSlotSelectionEnabled": false,
+          "isExternalDeliveryTimeSlotEnabled": false,
+          "isLargeItemDeliveryMode": false,
+          "isSupportDelivery": false,
+          "leadDaysForDatePicker": 0,
+          "linkText": "Read Important Information on Delivery and Wall Mount Installation",
+          "longDescription": "Delivery on the day and to the room of your choice, Monday to Friday, including unboxing of your new product, initial setup and wall mounting, wall mount not included unless expressly stated otherwise",
+          "maxDeliveryDays": 0,
+          "minDeliveryDays": 0,
+          "name": "Delivery and Wall Mount Installation",
+          "preventGrouping": false,
+          "promotionalDeliveryMode": false,
+          "requireDeliveryServiceSelection": false,
+          "requireDeliveryServiceSelectionIfPresent": false,
+          "sameDay": false,
+          "scheduleEnabled": false,
+          "selectWithoutTimeSlotCalendarEnabled": false,
+          "selected": false,
+          "sfsPickUpInStore": false,
+          "shipFromStore": false,
+          "shipToStore": false,
+          "summary": "<p style=\"font-family:calibri\"><b>Delivery and Wall Mount Installation</b></p> <p style=\"font-family:calibri\">Delivery will be completed by Samsung's delivery partner, <b>ANC</b>. While every effort will be made to meet your requested delivery date, please note that unforeseen delays may occur.</p> <p style=\"font-family:calibri\">You will receive an SMS message at least 3 days before your requested delivery date, confirming whether your request can be fulfilled or offering alternate options for a new delivery date if it cannot be met.</p> <p style=\"font-family:calibri\">Additionally, an SMS will be sent the afternoon before your delivery, confirming a 3-hour delivery window. You will receive tracking information through your \"My Orders\" page once your delivery is on the way.</p> <p style=\"font-family:calibri\"><b>What is included:</b> <ul><li>Unboxing of your new TV</li> <li>Wall mounting to standard walls (excluding concrete, pillars and poles)</li> <li>Connecting the new product to existing outlets & existing devices</li> <li>Initial set up & connecting to a Wi-Fi network where needed</li> <li>Removal of the new product’s packaging</li> <li>Removal of an old appliance on request (like for like only)</li></ul></p> <p style=\"font-family:calibri\"><b>What is not included:</b> <ul><li>Any new electrical work</li> <li>Complex home theatre setups or running cables through a roof or walls</li> <li>Any required brackets, wall mounts, cables or relevant accessories for install. Please ensure you purchase these with or prior to your new TV delivery</li> <li>Concealing of cables. Any cabling related to the installation will be installed externally</li> <li>Creating new spigot holes in cabinetry to connect the new appliance</li> <li>Lifting or carrying your product by hand up staircases or over fixed objects</li></ul></p> <p style=\"font-family:calibri\"><b>Please ensure:</b> <ul><li>Outlets are accessible & within reach of the new appliance</li> <li>You allow enough time to complete the install as this will occur during the allotted delivery time</li></ul></p> <p style=\"font-family:calibri\"><b>Important Note</b> <ul><li>If you opt to have us remove an old appliance you are required to fully uninstall it, this includes; disconnecting the old appliance from all connections, removing it from mountings, and wiping of all data Your old appliance will be recycled, is non-returnable and has zero value.</li> <li>If delivery cannot be completed by the delivery team due to unsafe conditions, your order may be rescheduled or cancelled for a refund.</li> <li>We will not deliver products to your delivery address unless there is someone present to accept and sign for them.</li></ul></p> <p style=\"font-family:calibri\">See the <a href=\"https://www.samsung.com/au/shop-faq/delivery-and-installations/\">Delivery and Installation FAQ</a> for more information.</p>",
+          "supportRequestDeliveryDates": true,
+          "tax": {
+            "absolute": false,
+            "code": "au-delivery-cost-tax",
+            "value": 10
+          },
+          "termsAndConditions": [
+            {
+              "code": "au-wallmount-small-tv-nsw-opt-in",
+              "content": "I confirm that I must have a suitable wall mount bracket available at the time of installation and that this order is not eligible for a change-of-mind return. I also acknowledge that the installation fee is non‑refundable.",
+              "priority": 1,
+              "required": true,
+              "type": "OPT_IN"
+            }
+          ],
+          "tooltip": "Our installation partner will contact you to confirm a date for the installation.",
+          "walkOut": false
+        },
+        {
+          "active": true,
+          "additionalFields": [],
+          "autoApplySelection": false,
+          "availableDeliveryDates": [
+            {
+              "formattedDate": "2027-12-04",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-11",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-18",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-25",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-01",
+              "isDateAvailable": false,
+              "selected": false
+            }
+          ],
+          "clickAndCollect": false,
+          "code": "au-ce-saturday-delivery",
+          "defaultSelected": false,
+          "deliveryCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$59.00",
+            "formattedValueNoCurrency": "59.00",
+            "priceType": "BUY",
+            "value": 59
+          },
+          "deliveryLeadDatePickerEnabled": false,
+          "deliveryServices": [],
+          "deliveryStandard": "",
+          "deliveryTimeSlotDescription": "ALL DAY",
+          "description": "Delivery to the room of your choice on your chosen Saturday",
+          "digitalDeliveryMode": false,
+          "disableDispatchNotification": false,
+          "disableForBackOrder": false,
+          "disableForPreorder": false,
+          "discountedCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$59.00",
+            "formattedValueNoCurrency": "59.00",
+            "priceType": "SPECIAL",
+            "value": 59
+          },
+          "displayCalendar": true,
+          "displayTrackingReference": false,
+          "dmNameTaggingEnabled": false,
+          "etaTextPriority": 0,
+          "expressDelivery": false,
+          "externalVendorWarehouse": false,
+          "forceSelectedRDDResetOnPostalCodeChange": false,
+          "gerpSProcInd": "D1ST",
+          "gerpShippingCondition": "D2",
+          "graceDays": 0,
+          "grayedOut": false,
+          "hideOnWebsite": false,
+          "hideRequestedDeliveryDate": false,
+          "installationDeliveryMode": false,
+          "isAlternativeDeliveryMode": false,
+          "isCutOffTimeExceeded": false,
+          "isDeliveryTimeSlotSelectionEnabled": false,
+          "isExternalDeliveryTimeSlotEnabled": false,
+          "isLargeItemDeliveryMode": false,
+          "isSupportDelivery": false,
+          "leadDaysForDatePicker": 0,
+          "longDescription": "Delivery to the room of your choice on your chosen Saturday",
+          "maxDeliveryDays": 0,
+          "minDeliveryDays": 0,
+          "name": "Saturday Delivery - Drop Off Service Only",
+          "preventGrouping": false,
+          "promotionalDeliveryMode": false,
+          "requireDeliveryServiceSelection": false,
+          "requireDeliveryServiceSelectionIfPresent": false,
+          "sameDay": false,
+          "scheduleEnabled": false,
+          "selectWithoutTimeSlotCalendarEnabled": false,
+          "selected": false,
+          "sfsPickUpInStore": false,
+          "shipFromStore": false,
+          "shipToStore": false,
+          "supportRequestDeliveryDates": true,
+          "termsAndConditions": [
+            {
+              "code": "au-ce-saturday-delivery-opt-in",
+              "content": "<p>I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change-of-mind return.</p>",
+              "priority": 1,
+              "required": true,
+              "type": "OPT_IN"
+            }
+          ],
+          "walkOut": false
+        },
+        {
+          "active": true,
+          "additionalFields": [],
+          "autoApplySelection": false,
+          "availableDeliveryDates": [
+            {
+              "formattedDate": "2027-12-03",
+              "isDateAvailable": false,
+              "selected": true
+            },
+            {
+              "formattedDate": "2027-12-06",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-07",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-08",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-09",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-10",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-13",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-14",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-15",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-16",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-17",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-20",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-21",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-22",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-23",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-24",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-27",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-28",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-29",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-30",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-31",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-03",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-04",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-05",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-06",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-07",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-10",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-11",
+              "isDateAvailable": false,
+              "selected": false
+            }
+          ],
+          "clickAndCollect": false,
+          "code": "standard-au-road-CE",
+          "componentId": "standard-au-road-CE-fragment",
+          "defaultSelected": true,
+          "deliveryCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "deliveryLeadDatePickerEnabled": false,
+          "deliveryServices": [],
+          "deliveryStandard": "",
+          "deliveryTimeSlotDescription": "Test",
+          "description": "Delivery on the day and to the room of your choice, Monday to Friday",
+          "digitalDeliveryMode": false,
+          "disableDispatchNotification": false,
+          "disableForBackOrder": false,
+          "disableForPreorder": false,
+          "discountedCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "SPECIAL",
+            "value": 0
+          },
+          "displayCalendar": true,
+          "displayTrackingReference": false,
+          "dmNameTaggingEnabled": false,
+          "etaTextPriority": 0,
+          "expressDelivery": false,
+          "externalVendorWarehouse": false,
+          "forceSelectedRDDResetOnPostalCodeChange": false,
+          "gerpSProcInd": "NORM",
+          "gerpShippingCondition": "D2",
+          "grayedOut": false,
+          "hideOnWebsite": false,
+          "hideRequestedDeliveryDate": false,
+          "installationDeliveryMode": false,
+          "isAlternativeDeliveryMode": false,
+          "isCutOffTimeExceeded": false,
+          "isDeliveryTimeSlotSelectionEnabled": false,
+          "isExternalDeliveryTimeSlotEnabled": false,
+          "isLargeItemDeliveryMode": false,
+          "isSupportDelivery": false,
+          "leadDaysForDatePicker": 0,
+          "linkText": "Please read important delivery information and requirements",
+          "longDescription": "Delivery on the day and to the room of your choice, Monday to Friday",
+          "maxDeliveryDays": 0,
+          "minDeliveryDays": 0,
+          "name": "Standard Delivery - Drop Off Service Only",
+          "preventGrouping": false,
+          "promotionalDeliveryMode": false,
+          "requireDeliveryServiceSelection": false,
+          "requireDeliveryServiceSelectionIfPresent": false,
+          "sameDay": false,
+          "scheduleEnabled": false,
+          "selectWithoutTimeSlotCalendarEnabled": false,
+          "selected": true,
+          "sfsPickUpInStore": false,
+          "shipFromStore": false,
+          "shipToStore": false,
+          "summary": "<p style=\"font-family:calibri\"><b>Delivery and Access Requirements</b></p><br> <p style=\"font-family:calibri\">Delivery of large items requires special access. To avoid delays or failed deliveries, please review the requirements below and confirm that your property can accommodate the product before placing your order.</p><br> <p style=\"font-family:calibri\"><b>What's included with your delivery</b></p> <ul><li>Delivery to your room of choice</li> <li>The unboxing of your product and placing in an approriate position</li> <li>Removal of all packaing</li></ul> <p style=\"font-family:calibri\"><b>Note</b> Delivery does not include wall mount installation or connection of other devices.</p> <p style=\"font-family:calibri\">Before placing your order, please confirm the following:</p></br> <p style=\"font-family:calibri\"><b>Floor Limitations</b></p> <ul><li>Standard delivery is provided to the ground floor only, unless a suitable lift is available.</li> <li>Delivery staff cannot carry the TV upstairs due to safety and size restrictions.</li> <li>Delivery will not proceed if access is deemed unsafe (e.g., steep stairs, slippery floors, insufficient space).</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li> <li>The TV will not be unboxed during the delivery process in order to prevent damage.</li> <li>Please allow extra time, as handling this item is more complex than standard deliveries.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Houses</b></p> <ul><li>Ensure all doorways, hallways, and access points can accommodate the TV box (2.7 m x 1.7 m).</li> <li>Corridors and hallways must have a minimum width of 1.7 m to allow turning and positioning.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Apartments:</b></p> <ul><li>If apartments are not on the ground floor, they must have a suitable lift that accommodates the TV box size (2.7 m x 1.7 m).</li> <li>Deliveries may not be possible in narrow corridors or hallways without turning space.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li></ul></p>",
+          "supportRequestDeliveryDates": true,
+          "termsAndConditions": [
+            {
+              "code": "standard-au-road-CE-opt-in",
+              "content": "<p>I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change-of-mind return.</p>",
+              "priority": 1,
+              "required": true,
+              "type": "OPT_IN"
+            }
+          ],
+          "tooltip": "You will receive a call to confirm a time and date.",
+          "walkOut": false
+        },
+        {
+          "active": true,
+          "additionalFields": [],
+          "autoApplySelection": false,
+          "availableDeliveryDates": [
+            {
+              "formattedDate": "2027-12-01",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-02",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-03",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-04",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-05",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-06",
+              "isDateAvailable": false,
+              "selected": false
+            }
+          ],
+          "clickAndCollect": false,
+          "code": "au-home-appliance-installation",
+          "componentId": "au-home-appliance-installation-fragment",
+          "defaultSelected": false,
+          "deliveryCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "deliveryLeadDatePickerEnabled": false,
+          "deliveryServices": [
+            {
+              "allowMultipleDeliveryService": false,
+              "checkoutName": "Checkout Name",
+              "code": "au-installation-premium-wall-mount-medium-tv",
+              "currency": {
+                "active": true,
+                "isocode": "AUD",
+                "name": "Australian Dollar",
+                "symbol": "$"
+              },
+              "deliveryServiceCost": {
+                "currencyIso": "AUD",
+                "formattedValue": "$249.00",
+                "formattedValueNoCurrency": "249.00",
+                "priceType": "BUY",
+                "value": 249
+              },
+              "description": "We will best endeavour to deliver on your selected delivery date. Please note, our installation partner will contact you to confirm a date.<br><br> <strong>Premium installation includes:</strong>  <ul>   <li>Wall-mount of TV (if bracket is included in box or purchased separately).</li> <li>Installation onto a timber frame wall only.</li><li>Connection to pre-existing outlets for new product only.</li>   <li>Removal of new product packaging.</li>   <li>Connection to Wi-Fi network where needed.</li> <li>Basic training on how to operate new appliance</li> </ul> <strong>Premium installation does not includes:</strong>  <ul>   <li>Concealing of cables.</li>   <li>Connection to external devices.</li>  </ul> <strong>Please ensure:</strong>  <ul> <li>You have a suitable bracket for wall-mounting.</li> <li>Outlets must be accessible and within reach of the new appliance.</li>   <li>Installation will occur during the delivery so please allow enough time to complete the install.</li>   <li>Please ensure that you or an authorized representative is present to accept delivery, failure to do so may cause delays.</li>   <li>You enter your correct contact details as our delivery partner will contact you to confirm the delivery via phone or SMS.</li> </ul>",
+              "discountedDeliveryServiceCost": {
+                "currencyIso": "AUD",
+                "formattedValue": "$249.00",
+                "formattedValueNoCurrency": "249.00",
+                "priceType": "BUY",
+                "value": 249
+              },
+              "displayCalendar": false,
+              "enableSeparateServiceDate": false,
+              "exclusiveSelection": false,
+              "hideDMCalender": false,
+              "hideDeliveryService": false,
+              "independentSection": false,
+              "isTradeUpRequired": false,
+              "mandatoryDeliveryService": false,
+              "name": "Wall Mount Installation",
+              "net": false,
+              "price": {
+                "currencyIso": "AUD",
+                "formattedValue": "$249.00",
+                "formattedValueNoCurrency": "249.00",
+                "priceType": "BUY",
+                "value": 249
+              },
+              "selectedServices": false,
+              "termsAndConditions": []
+            },
+            {
+              "allowMultipleDeliveryService": false,
+              "code": "nbd_basic_intstallation",
+              "currency": {
+                "active": true,
+                "isocode": "AUD",
+                "name": "Australian Dollar",
+                "symbol": "$"
+              },
+              "deliveryServiceCost": {
+                "currencyIso": "AUD",
+                "formattedValue": "$99.00",
+                "formattedValueNoCurrency": "99.00",
+                "priceType": "BUY",
+                "value": 99
+              },
+              "discountedDeliveryServiceCost": {
+                "currencyIso": "AUD",
+                "formattedValue": "$99.00",
+                "formattedValueNoCurrency": "99.00",
+                "priceType": "BUY",
+                "value": 99
+              },
+              "displayCalendar": false,
+              "enableSeparateServiceDate": false,
+              "exclusiveSelection": false,
+              "hideDMCalender": false,
+              "hideDeliveryService": false,
+              "independentSection": true,
+              "isTradeUpRequired": false,
+              "mandatoryDeliveryService": false,
+              "name": "Standard Installation",
+              "net": false,
+              "price": {
+                "currencyIso": "AUD",
+                "formattedValue": "$99.00",
+                "formattedValueNoCurrency": "99.00",
+                "priceType": "BUY",
+                "value": 99
+              },
+              "selectedServices": false,
+              "tax": {
+                "absolute": false,
+                "code": "au-delivery-cost-tax",
+                "value": 10
+              },
+              "termsAndConditions": []
+            },
+            {
+              "allowMultipleDeliveryService": true,
+              "checkoutName": "Saturday installation",
+              "code": "saturday_installation",
+              "currency": {
+                "active": true,
+                "isocode": "AUD",
+                "name": "Australian Dollar",
+                "symbol": "$"
+              },
+              "deliveryServiceCost": {
+                "currencyIso": "AUD",
+                "formattedValue": "$99.00",
+                "formattedValueNoCurrency": "99.00",
+                "priceType": "BUY",
+                "value": 99
+              },
+              "discountedDeliveryServiceCost": {
+                "currencyIso": "AUD",
+                "formattedValue": "$99.00",
+                "formattedValueNoCurrency": "99.00",
+                "priceType": "BUY",
+                "value": 99
+              },
+              "displayCalendar": false,
+              "enableSeparateServiceDate": false,
+              "exclusiveSelection": false,
+              "hideDMCalender": false,
+              "hideDeliveryService": false,
+              "independentSection": true,
+              "isTradeUpRequired": false,
+              "mandatoryDeliveryService": false,
+              "net": false,
+              "price": {
+                "currencyIso": "AUD",
+                "formattedValue": "$99.00",
+                "formattedValueNoCurrency": "99.00",
+                "priceType": "BUY",
+                "value": 99
+              },
+              "selectedServices": false,
+              "tax": {
+                "absolute": false,
+                "code": "au-delivery-cost-tax",
+                "value": 10
+              },
+              "termsAndConditions": []
+            }
+          ],
+          "deliveryStandard": "",
+          "description": "Delivery on the day and to the room of your choice, Monday to Friday, including unboxing of your new product and removal of all packing material",
+          "digitalDeliveryMode": false,
+          "disableDispatchNotification": false,
+          "disableForBackOrder": false,
+          "disableForPreorder": false,
+          "discountedCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "SPECIAL",
+            "value": 0
+          },
+          "displayCalendar": true,
+          "displayTrackingReference": false,
+          "dmNameTaggingEnabled": false,
+          "etaTextPriority": 0,
+          "expressDelivery": false,
+          "externalVendorWarehouse": false,
+          "forceSelectedRDDResetOnPostalCodeChange": false,
+          "gerpSProcInd": "IS01",
+          "gerpShippingCondition": "D2",
+          "graceDays": 0,
+          "grayedOut": false,
+          "hideOnWebsite": false,
+          "hideRequestedDeliveryDate": false,
+          "installationDeliveryMode": false,
+          "isAlternativeDeliveryMode": false,
+          "isCutOffTimeExceeded": false,
+          "isDeliveryTimeSlotSelectionEnabled": false,
+          "isExternalDeliveryTimeSlotEnabled": false,
+          "isLargeItemDeliveryMode": false,
+          "isSupportDelivery": false,
+          "leadDaysForDatePicker": 0,
+          "linkText": "Read Important Information on Delivery and Wall Mount Installation",
+          "longDescription": "Delivery on the day and to the room of your choice, Monday to Friday, including unboxing of your new product and removal of all packing material",
+          "maxDeliveryDays": 0,
+          "minDeliveryDays": 0,
+          "name": "Delivery and Basic Installation",
+          "preventGrouping": false,
+          "promotionalDeliveryMode": false,
+          "requireDeliveryServiceSelection": false,
+          "requireDeliveryServiceSelectionIfPresent": false,
+          "sameDay": false,
+          "scheduleEnabled": false,
+          "selectWithoutTimeSlotCalendarEnabled": false,
+          "selected": false,
+          "sfsPickUpInStore": false,
+          "shipFromStore": false,
+          "shipToStore": false,
+          "summary": "<p style=\"font-family:calibri\"><b>Delivery with Basic Installation</b></p> <p style=\"font-family:calibri\">Delivery will be completed by Samsung's delivery partner, <b>ANC</b>. While every effort will be made to meet your requested delivery date, please note that unforeseen delays may occur.</p> <p style=\"font-family:calibri\">You will receive an SMS message at least 3 days before your requested delivery date, confirming whether your request can be fulfilled or offering alternate options for a new delivery date if it cannot be met.</p> <p style=\"font-family:calibri\">Additionally, an SMS will be sent the afternoon before your delivery, confirming a 3-hour delivery window. You will receive tracking information through your <a href=\"https://shop.samsung.com/au/mypage/orders\">My Orders page.</a></p> <p style=\"font-family:calibri\"><b>What is included?</b> <ul><Li>Unboxing, assembly & placement of appliance</li> <li>Connecting the new product to existing outlets (power & taps)</li> <li>Initial set up & connection where applicable</li> <li>Removal of the new products packaging</li> <li>Removal of an old appliance on request (like for like)</li></ul></p> <p style=\"font-family:calibri\"><b>What is not included:</b> <ul><Li>Any new electrical or plumbing work</li> <li>Connection to external devices or concealing of cables</li> <li>Any new electrical or plumbing work</li> <li>Connection to external devices or concealing of cables, any cabling related to the installation will be installed externally</li> <li>Any required brackets, stacking kits, cables or relevant accessories for install. Please ensure you purchase these with or prior to your new product delivery</li> <li>Creating new spigot holes in cabinetry for the new product</li> <li>Lifting or carrying your product by hand up staircases or over fixed objects</li></ul></p> <p style=\"font-family:calibri\"><b>Please ensure:</b> <ul><li>Outlets are accessible & within reach of the new appliance</li> <li>You allow enough time to complete the install as this will occur during the allotted delivery time</li></ul></p> <p style=\"font-family:calibri\"><b>Important Note</b> <ul><li>If you opt to have us remove an old appliance you are required to fully uninstall it, this includes; disconnecting the old appliance from all connections, removing it from mountings, and wiping of all data</li> <li>Your old appliance will be recycled, is non-returnable and has zero value</li> <li>We will not deliver products to your delivery address unless there is someone present to accept and sign for them.</li></ul></p> <p style=\"font-family:calibri\">See the <a href=\"https://www.samsung.com/au/shop-faq/delivery-and-installations/\">Delivery and Installation FAQ</a> for more information.</p>",
+          "supportRequestDeliveryDates": false,
+          "tax": {
+            "absolute": false,
+            "code": "au-delivery-cost-tax",
+            "value": 10
+          },
+          "termsAndConditions": [
+            {
+              "code": "au-home-appliance-installation-opt-in",
+              "content": "I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change‑of‑mind return. I also acknowledge that the installation fee is non‑refundable.",
+              "priority": 1,
+              "required": true,
+              "type": "OPT_IN"
+            }
+          ],
+          "tooltip": "Our installation partner will contact you to confirm a date for the installation.",
+          "walkOut": false
+        },
+        {
+          "active": true,
+          "additionalFields": [],
+          "autoApplySelection": false,
+          "availableDeliveryDates": [
+            {
+              "formattedDate": "2027-12-01",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-02",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-03",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-06",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-07",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-08",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-09",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-10",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-13",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-14",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-15",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-16",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-17",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-20",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-21",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-22",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-23",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-24",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-27",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-28",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-29",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-30",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2027-12-31",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-03",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-04",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-05",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-06",
+              "isDateAvailable": false,
+              "selected": false
+            },
+            {
+              "formattedDate": "2028-01-07",
+              "isDateAvailable": false,
+              "selected": false
+            }
+          ],
+          "clickAndCollect": false,
+          "code": "au-CE-fixed-date-delivery",
+          "componentId": "au-CE-fixed-date-delivery-fragment",
+          "defaultSelected": false,
+          "deliveryCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "deliveryLeadDatePickerEnabled": false,
+          "deliveryServices": [],
+          "deliveryStandard": "",
+          "deliveryTimeSlotDescription": "All Day",
+          "description": "Delivery to the room of your choice with limited selection for delivery dates including unboxing of your new product and initial setup excluding wall mounting",
+          "digitalDeliveryMode": false,
+          "disableDispatchNotification": false,
+          "disableForBackOrder": false,
+          "disableForPreorder": false,
+          "discountedCost": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "SPECIAL",
+            "value": 0
+          },
+          "displayCalendar": false,
+          "displayTrackingReference": false,
+          "dmNameTaggingEnabled": false,
+          "etaTextPriority": 0,
+          "expressDelivery": false,
+          "externalVendorWarehouse": false,
+          "forceSelectedRDDResetOnPostalCodeChange": false,
+          "gerpSProcInd": "NORM",
+          "gerpShippingCondition": "D2",
+          "grayedOut": false,
+          "hideOnWebsite": false,
+          "hideRequestedDeliveryDate": false,
+          "installationDeliveryMode": false,
+          "isAlternativeDeliveryMode": false,
+          "isCutOffTimeExceeded": false,
+          "isDeliveryTimeSlotSelectionEnabled": false,
+          "isExternalDeliveryTimeSlotEnabled": false,
+          "isLargeItemDeliveryMode": false,
+          "isSupportDelivery": false,
+          "leadDaysForDatePicker": 0,
+          "linkText": "Read Important Information on Standard Delivery",
+          "longDescription": "Delivery to the room of your choice with limited selection for delivery dates including unboxing of your new product and initial setup excluding wall mounting",
+          "maxDeliveryDays": 0,
+          "minDeliveryDays": 0,
+          "name": "Delivery Only (Drop Off Service)",
+          "preventGrouping": false,
+          "promotionalDeliveryMode": false,
+          "requireDeliveryServiceSelection": false,
+          "requireDeliveryServiceSelectionIfPresent": false,
+          "sameDay": false,
+          "scheduleEnabled": false,
+          "selectWithoutTimeSlotCalendarEnabled": false,
+          "selected": false,
+          "sfsPickUpInStore": false,
+          "shipFromStore": false,
+          "shipToStore": false,
+          "summary": "<p style=\"font-family:calibri\"><b>Standard Appliance Delivery</b></p> <p style=\"font-family:calibri\">Delivery will be completed by Samsung's delivery partner, <b>ANC</b>. While every effort will be made to meet your requested delivery date, please note that unforeseen delays may occur.</p> <p style=\"font-family:calibri\">You will receive an SMS message at least 3 days before your requested delivery date, confirming whether your request can be fulfilled or offering alternate options for a new delivery date if it cannot be met.</p> <p style=\"font-family:calibri\">Additionally, an SMS will be sent the afternoon before your delivery, confirming a 3-hour delivery window. You will receive tracking information through your <a href=\"https://shop.samsung.com/au/mypage/orders\">My Orders page.</a></p> <p style=\"font-family:calibri\"><b>Please Note:</b> <ul><Li>This delivery service does not include installation.</li> <li>If delivery cannot be completed by the delivery team due to unsafe conditions, your order may be rescheduled or cancelled for a refund.</li> <li>We will not deliver products to your delivery address unless there is someone present to accept and sign for them.</li></ul></p> <p style=\"font-family:calibri\">See the <a href=\"https://www.samsung.com/au/shop-faq/delivery-and-installations/\">Delivery and Installation FAQ</a> for more information.</p>",
+          "supportRequestDeliveryDates": true,
+          "termsAndConditions": [
+            {
+              "code": "au-CE-fixed-date-delivery-opt-in",
+              "content": "<p>I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change-of-mind return.</p>",
+              "priority": 1,
+              "required": true,
+              "type": "OPT_IN"
+            }
+          ],
+          "walkOut": false
+        }
+      ],
+      "deliveryModesByDate": [
+        {
+          "availableSlot": "2027-12-01",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "au-home-appliance-installation"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-02",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "au-home-appliance-installation"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-03",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "au-home-appliance-installation",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-04",
+          "deliveryModes": [
+            "au-home-appliance-installation",
+            "au-ce-saturday-delivery"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-05",
+          "deliveryModes": [
+            "au-home-appliance-installation"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-06",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "au-home-appliance-installation",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-07",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-08",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-09",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-10",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-11",
+          "deliveryModes": [
+            "au-ce-saturday-delivery"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-13",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-14",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-15",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-16",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-17",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-18",
+          "deliveryModes": [
+            "au-ce-saturday-delivery"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-20",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-21",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-22",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-23",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-24",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-25",
+          "deliveryModes": [
+            "au-ce-saturday-delivery"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-27",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-28",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-29",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-30",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2027-12-31",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2028-01-01",
+          "deliveryModes": [
+            "au-ce-saturday-delivery"
+          ]
+        },
+        {
+          "availableSlot": "2028-01-03",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2028-01-04",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2028-01-05",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2028-01-06",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2028-01-07",
+          "deliveryModes": [
+            "au-CE-fixed-date-delivery",
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2028-01-10",
+          "deliveryModes": [
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        },
+        {
+          "availableSlot": "2028-01-11",
+          "deliveryModes": [
+            "standard-au-road-CE",
+            "au-wallmount-small-tv-nsw"
+          ]
+        }
+      ],
+      "deliveryModesByGroup": [
+        {
+          "calendarGroupId": "Saturday Delivery Service",
+          "deliveryModesByDate": [
+            {
+              "availableSlot": "2027-12-04",
+              "deliveryModes": [
+                "au-ce-saturday-delivery"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-11",
+              "deliveryModes": [
+                "au-ce-saturday-delivery"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-18",
+              "deliveryModes": [
+                "au-ce-saturday-delivery"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-25",
+              "deliveryModes": [
+                "au-ce-saturday-delivery"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-01",
+              "deliveryModes": [
+                "au-ce-saturday-delivery"
+              ]
+            }
+          ]
+        },
+        {
+          "calendarGroupId": "DeliveryModesWithoutGroup",
+          "deliveryModesByDate": [
+            {
+              "availableSlot": "2027-12-01",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "au-home-appliance-installation"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-02",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "au-home-appliance-installation"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-03",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "au-home-appliance-installation",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-06",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "au-home-appliance-installation",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-07",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-08",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-09",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-10",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-13",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-14",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-15",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-16",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-17",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-20",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-21",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-22",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-23",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-24",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-27",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-28",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-29",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-30",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-31",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-03",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-04",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-05",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-06",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-07",
+              "deliveryModes": [
+                "au-CE-fixed-date-delivery",
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-04",
+              "deliveryModes": [
+                "au-home-appliance-installation"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-05",
+              "deliveryModes": [
+                "au-home-appliance-installation"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-10",
+              "deliveryModes": [
+                "standard-au-road-CE"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-11",
+              "deliveryModes": [
+                "standard-au-road-CE"
+              ]
+            }
+          ]
+        },
+        {
+          "calendarGroupId": "Delivery and Wall Mount Installation",
+          "deliveryModesByDate": [
+            {
+              "availableSlot": "2027-12-03",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-06",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-07",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-08",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-09",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-10",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-13",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-14",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-15",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-16",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-17",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-20",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-21",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-22",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-23",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-24",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-27",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-28",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-29",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-30",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2027-12-31",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-03",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-04",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-05",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-06",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-07",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-10",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            },
+            {
+              "availableSlot": "2028-01-11",
+              "deliveryModes": [
+                "au-wallmount-small-tv-nsw"
+              ]
+            }
+          ]
+        }
+      ],
+      "deliveryServices": [],
+      "disablePreselection": false,
+      "displayMXDeliveryMessage": false,
+      "eligibleForSplit": false,
+      "isFreeDeliveryCost": false,
+      "isSupportDelivery": false,
+      "orderEntries": [
+        {
+          "basePrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "baseProductReturned": false,
+          "cancellableQty": 0,
+          "cancellableQuantity": 0,
+          "containsMoohanSku": false,
+          "containsUpgradeService": false,
+          "containsUpgradeServiceVP": false,
+          "deliveryDate": "2027-12-03T00:00:00.000+0000",
+          "deliveryEntries": [],
+          "deliveryGroup": -1119550825,
+          "disableIncrementForMaxExternalServiceLimit": false,
+          "disableWarrantyService": false,
+          "discountPrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "entryNumber": 0,
+          "exchangeable": false,
+          "giveAway": false,
+          "hasBuyAndTry": false,
+          "hasCancellableKnoxManage": false,
+          "hasCancellableSCBService": false,
+          "hasFOC": false,
+          "hasGalaxyClubService": false,
+          "hideRddDate": false,
+          "isBOPISFOC": false,
+          "isBackOrderEntry": false,
+          "isBopisOrder": false,
+          "isCombinationParent": false,
+          "isCustomProduct": false,
+          "isFreeMonthsSMCSku": false,
+          "isHideForDisplay": false,
+          "isLargeItem": false,
+          "isManualRefund": false,
+          "isMustPurchaseWithAny": false,
+          "isPreOrderEntry": false,
+          "isRecreatedFromPreOrder": false,
+          "isReturnRequested": false,
+          "isSellerhubProduct": false,
+          "isServiceEntry": false,
+          "isSitReturn": false,
+          "isSizingKitSku": false,
+          "isStackableTradeInDisabled": false,
+          "isTradeInDisabled": false,
+          "isTradeInGiftFreeEntry": false,
+          "isTradeInGiftMainEntry": false,
+          "isTradeInGiftOfferAvailable": false,
+          "mainAndFocInDifferentGroup": false,
+          "mainCombinationProduct": "",
+          "modifyPreOrderSelectedAddedServicesDisabled": false,
+          "prescriptionLensIntent": false,
+          "product": {
+            "ableAddToWishlist": true,
+            "approvalStatus": "APPROVED",
+            "backOrderMessage": "Ships from 01.12.2027",
+            "baseProduct": "QN90DAWXXY",
+            "code": "QA75QN90DAWXXY",
+            "color": {
+              "colorName": "Silver",
+              "formattedColor": "#c0c0c0",
+              "htmlColor": "c0c0c0"
+            },
+            "description": "Experience the Wow factor of Neo QLED 4K, with next-level gaming features and Mini LED backlighting technology for precise picture quality. Elevate your entertainment even further with smooth motion, a wide viewing angle, True Dolby Atmos sound and AI upscaling that adapts your content for optimal performance.",
+            "disablePriceRowSavingInfo": false,
+            "doNotOrder": false,
+            "exchangeableQuantity": 0,
+            "externalUrl": "/au/tvs/qled-tv/qn90d-75-inch-neo-qled-4k-smart-tv-qa75qn90dawxxy/",
+            "freeMonths": 0,
+            "giftOrBundleSelectionRequired": false,
+            "hasGiftSelection": false,
+            "hasTwoBackOrderDates": false,
+            "images": [
+              {
+                "altText": "75\" Neo QLED 4K QN90D Smart AI TV",
+                "format": "TokoThumb",
+                "imageType": "PRIMARY",
+                "url": "https://images.samsung.com/is/image/samsung/p6pim/au/qa75qn90dawxxy/gallery/au-qled-qn90d-qa75qn90dawxxy-540641066?$ORIGIN_PNG$"
+              }
+            ],
+            "isBaseProductNew": false,
+            "isCEProduct": false,
+            "isIMProduct": false,
+            "isPreOrder": false,
+            "isSecured": false,
+            "isSmartThingsEnabled": false,
+            "maxOrderQuantity": 0,
+            "memorySize": "",
+            "minQuantityToPurchase": 0,
+            "name": "75\" Neo QLED 4K QN90D Smart AI TV",
+            "nameEn": "75\" Neo QLED 4K QN90D Smart AI TV",
+            "omniBase": "QA75QN90DAW",
+            "omniDisplayName": "75\" Neo QLED 4K QN90D Smart AI TV",
+            "omniVariant": "QA75QN90DAWXXY",
+            "pimInfoSubtype": "QLED TV",
+            "positionOrderFlag": false,
+            "price": {
+              "currencyIso": "AUD",
+              "formattedValue": "$5,835.00",
+              "formattedValueNoCurrency": "5,835.00",
+              "priceType": "BUY",
+              "value": 5835
+            },
+            "productType": "NORMAL",
+            "pviSubType": "QLED",
+            "pviType": "TV",
+            "pviTypeSubtype": "TV/QLED",
+            "ramSize": "",
+            "rank": 0,
+            "returnableQuantity": 0,
+            "rrpPrice": {
+              "currencyIso": "AUD",
+              "formattedValue": "$5,835.00",
+              "formattedValueNoCurrency": "5,835.00",
+              "priceType": "BUY",
+              "value": 5835
+            },
+            "salesStatus": "PURCHASABLE",
+            "showFinanceCalculator": false,
+            "showSizingPrice": false,
+            "size": "75\"",
+            "stock": {
+              "stockLevel": 999,
+              "stockLevelStatus": "inStock"
+            },
+            "timeSalePromotion": false,
+            "url": "/Products/TV-AV/Televisions/QLED-TV/Neo-QLED/65%22-Neo-QLED-4K-QN90D-Smart-AI-TV/p/QA75QN90DAWXXY",
+            "vatEligible": false
+          },
+          "quantity": 1,
+          "returnableQty": 0,
+          "returnableQuantity": 0,
+          "reviewed": false,
+          "rewardProportionateAmount": 0,
+          "rrp": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "rrpValue": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "selectedAddedServices": [],
+          "selectedDeliveryServices": [],
+          "serviceEntry": false,
+          "showPriceDrop": false,
+          "specialPriceEntry": false,
+          "standaloneServiceEntry": false,
+          "supportsTradeInSubsidy": false,
+          "taxValues": [
+            {
+              "absolute": false,
+              "additionalFee": false,
+              "code": "au-gst-tax",
+              "hasInsurance": false,
+              "hasSim": false,
+              "isocode": "AUD",
+              "replacement": false,
+              "value": 10
+            }
+          ],
+          "timeSalePromotion": false,
+          "totalBasePrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "totalPrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "value": 5835
+          },
+          "totalPricePerQty": 5835,
+          "totalPriceWithoutVat": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,304.55",
+            "formattedValueNoCurrency": "5,304.55",
+            "priceType": "BUY",
+            "value": 5304.54545
+          },
+          "totalRrpPrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "totalVatReversedSavings": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0.000004545454430626705
+          },
+          "tradeInPromotionDiscountAllowedWithPromotion": false,
+          "tradeinDiscountValue": 0,
+          "uid": "58390572",
+          "updateable": false,
+          "vatReversed": false,
+          "warrantyEntry": false,
+          "zeroActionEntry": false
+        }
+      ],
+      "productServiceFilterEnable": false,
+      "reloadCartOnDeliveryModesLoad": false,
+      "shouldDisplayBopisGift": true,
+      "stateUpdated": true
+    }
+  ]
+}

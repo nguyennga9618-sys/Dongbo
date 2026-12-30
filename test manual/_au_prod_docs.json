@@ -1,0 +1,31 @@
+{
+  "sku": "QA98QN90FAWXXY",
+  "modes": [
+    {
+      "code": "au-desktop-installation",
+      "name": "Installation on TV Stand",
+      "linkText": "Read Important Information on Delivery and Initial Set-up",
+      "hasSummary": true,
+      "summaryLen": 2631,
+      "allDocuments": [],
+      "summaryPreview": "<p style=\"font-family:calibri\"><b>Delivery and Initial Set-up</b></p> <p style=\"font-family:calibri\">Delivery will be completed by Samsung's delivery partner, <b>ANC</b>. While every effort will be ma",
+      "keys": [
+        "linkText",
+        "summary"
+      ]
+    },
+    {
+      "code": "standard-au-road-CE",
+      "name": "Standard Delivery - Drop Off Service Only",
+      "linkText": "Read Important Information on Standard Delivery",
+      "hasSummary": true,
+      "summaryLen": 1360,
+      "allDocuments": [],
+      "summaryPreview": "<p style=\"font-family:calibri\"><b>Standard Appliance Delivery</b></p> <p style=\"font-family:calibri\">Delivery will be completed by Samsung's delivery partner, ANC. While every effort will be made to m",
+      "keys": [
+        "linkText",
+        "summary"
+      ]
+    }
+  ]
+}

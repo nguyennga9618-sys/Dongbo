@@ -1,0 +1,3583 @@
+{
+  "type": "cartWsDTO",
+  "aftershipOrderTracking": false,
+  "allowSpecialDiscount": true,
+  "appliedCouponCodes": [],
+  "appliedVouchers": [],
+  "calculated": true,
+  "cartLevelSplitEnabled": true,
+  "code": "AU261217-23652655",
+  "customerCurrentTier": "",
+  "deliveryCost": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "formattedValueNoCurrency": "0.00",
+    "priceType": "BUY",
+    "value": 0
+  },
+  "deliveryItemsQuantity": 1,
+  "deliveryOrderGroups": [
+    {
+      "entries": [
+        {
+          "addToCartTime": "2026-12-17T11:20:35.094+0000",
+          "additionalTaxes": [],
+          "availableCheckoutServices": [],
+          "availableServices": [],
+          "backorderMessage": "Ships from 01.12.2027",
+          "basePrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "baseProductReturned": false,
+          "cancellableQty": 0,
+          "cancellableQuantity": 0,
+          "cartEntryUISummaryAttributes": [],
+          "cartSourceType": "STOREFRONT",
+          "cashAmount": 5835,
+          "comments": [],
+          "configurationInfos": [],
+          "containsMoohanSku": false,
+          "containsUpgradeService": false,
+          "containsUpgradeServiceVP": false,
+          "deliveryDate": "2027-12-03T00:00:00.000+0000",
+          "deliveryEntries": [
+            {
+              "deliveryMode": {
+                "active": true,
+                "additionalFields": [],
+                "autoApplySelection": false,
+                "clickAndCollect": false,
+                "code": "standard-au-road-CE",
+                "componentId": "standard-au-road-CE-fragment",
+                "defaultSelected": true,
+                "deliveryCost": {
+                  "currencyIso": "AUD",
+                  "formattedValue": "$0.00",
+                  "formattedValueNoCurrency": "0.00",
+                  "priceType": "BUY",
+                  "value": 0
+                },
+                "deliveryLeadDatePickerEnabled": false,
+                "deliveryServices": [
+                  {
+                    "allowMultipleDeliveryService": true,
+                    "code": "au-removal",
+                    "currency": {
+                      "active": true,
+                      "isocode": "AUD",
+                      "name": "Australian Dollar",
+                      "symbol": "$"
+                    },
+                    "deliveryServiceCost": {
+                      "currencyIso": "AUD",
+                      "formattedValue": "$49.00",
+                      "formattedValueNoCurrency": "49.00",
+                      "priceType": "BUY",
+                      "value": 49
+                    },
+                    "description": "This is the service description and may take up a lot of space to I need to test the length",
+                    "displayCalendar": false,
+                    "enableSeparateServiceDate": false,
+                    "exclusiveSelection": false,
+                    "hideDMCalender": false,
+                    "hideDeliveryService": false,
+                    "independentSection": true,
+                    "isTradeUpRequired": false,
+                    "mandatoryDeliveryService": false,
+                    "name": "Removal appliance",
+                    "net": false,
+                    "price": {
+                      "currencyIso": "AUD",
+                      "formattedValue": "$49.00",
+                      "formattedValueNoCurrency": "49.00",
+                      "priceType": "BUY",
+                      "value": 49
+                    },
+                    "selectedServices": false,
+                    "tax": {
+                      "absolute": false,
+                      "code": "au-delivery-cost-tax",
+                      "value": 10
+                    },
+                    "termsAndConditions": []
+                  }
+                ],
+                "deliveryStandard": "",
+                "deliveryTimeSlotDescription": "Test",
+                "description": "Delivery on the day and to the room of your choice, Monday to Friday",
+                "digitalDeliveryMode": false,
+                "disableDispatchNotification": false,
+                "disableForBackOrder": false,
+                "disableForPreorder": false,
+                "discountedCost": {
+                  "currencyIso": "AUD",
+                  "formattedValue": "$0.00",
+                  "formattedValueNoCurrency": "0.00",
+                  "priceType": "SPECIAL",
+                  "value": 0
+                },
+                "displayCalendar": true,
+                "displayTrackingReference": false,
+                "dmNameTaggingEnabled": false,
+                "etaTextPriority": 0,
+                "expressDelivery": false,
+                "externalVendorWarehouse": false,
+                "forceSelectedRDDResetOnPostalCodeChange": false,
+                "gerpSProcInd": "NORM",
+                "gerpShippingCondition": "D2",
+                "grayedOut": false,
+                "hideOnWebsite": false,
+                "hideRequestedDeliveryDate": false,
+                "installationDeliveryMode": false,
+                "isAlternativeDeliveryMode": false,
+                "isCutOffTimeExceeded": false,
+                "isDeliveryTimeSlotSelectionEnabled": false,
+                "isExternalDeliveryTimeSlotEnabled": false,
+                "isLargeItemDeliveryMode": false,
+                "isSupportDelivery": false,
+                "leadDaysForDatePicker": 0,
+                "linkText": "Please read important delivery information and requirements",
+                "longDescription": "Delivery on the day and to the room of your choice, Monday to Friday",
+                "maxDeliveryDays": 0,
+                "minDeliveryDays": 0,
+                "name": "Standard Delivery - Drop Off Service Only",
+                "preventGrouping": false,
+                "promotionalDeliveryMode": false,
+                "requestedDeliveryDate": "03 Dec, 2027",
+                "requireDeliveryServiceSelection": false,
+                "requireDeliveryServiceSelectionIfPresent": false,
+                "sameDay": false,
+                "scheduleEnabled": false,
+                "selectWithoutTimeSlotCalendarEnabled": false,
+                "selected": false,
+                "sfsPickUpInStore": false,
+                "shipFromStore": false,
+                "shipToStore": false,
+                "summary": "<p style=\"font-family:calibri\"><b>Delivery and Access Requirements</b></p><br> <p style=\"font-family:calibri\">Delivery of large items requires special access. To avoid delays or failed deliveries, please review the requirements below and confirm that your property can accommodate the product before placing your order.</p><br> <p style=\"font-family:calibri\"><b>What's included with your delivery</b></p> <ul><li>Delivery to your room of choice</li> <li>The unboxing of your product and placing in an approriate position</li> <li>Removal of all packaing</li></ul> <p style=\"font-family:calibri\"><b>Note</b> Delivery does not include wall mount installation or connection of other devices.</p> <p style=\"font-family:calibri\">Before placing your order, please confirm the following:</p></br> <p style=\"font-family:calibri\"><b>Floor Limitations</b></p> <ul><li>Standard delivery is provided to the ground floor only, unless a suitable lift is available.</li> <li>Delivery staff cannot carry the TV upstairs due to safety and size restrictions.</li> <li>Delivery will not proceed if access is deemed unsafe (e.g., steep stairs, slippery floors, insufficient space).</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li> <li>The TV will not be unboxed during the delivery process in order to prevent damage.</li> <li>Please allow extra time, as handling this item is more complex than standard deliveries.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Houses</b></p> <ul><li>Ensure all doorways, hallways, and access points can accommodate the TV box (2.7 m x 1.7 m).</li> <li>Corridors and hallways must have a minimum width of 1.7 m to allow turning and positioning.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Apartments:</b></p> <ul><li>If apartments are not on the ground floor, they must have a suitable lift that accommodates the TV box size (2.7 m x 1.7 m).</li> <li>Deliveries may not be possible in narrow corridors or hallways without turning space.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li></ul></p>",
+                "supportRequestDeliveryDates": true,
+                "termsAndConditions": [
+                  {
+                    "code": "standard-au-road-CE-opt-in",
+                    "content": "<p>I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change-of-mind return.</p>",
+                    "priority": 1,
+                    "required": true,
+                    "type": "OPT_IN"
+                  }
+                ],
+                "tooltip": "You will receive a call to confirm a time and date.",
+                "walkOut": false
+              },
+              "entryStatus": "LIVING",
+              "formattedPrice": {
+                "currencyIso": "AUD",
+                "formattedValue": "$0.00",
+                "formattedValueNoCurrency": "0.00",
+                "priceType": "BUY",
+                "value": 0
+              },
+              "isDontRefund": false,
+              "quantity": 1,
+              "serviceabilityEstimatedDeliveryDate": "",
+              "taxValues": [],
+              "totalPrice": 0,
+              "totalPriceWithoutDiscount": 0
+            }
+          ],
+          "deliveryGroup": -715262351,
+          "deliveryMode": {
+            "active": true,
+            "additionalFields": [],
+            "autoApplySelection": false,
+            "clickAndCollect": false,
+            "code": "standard-au-road-CE",
+            "componentId": "standard-au-road-CE-fragment",
+            "defaultSelected": true,
+            "deliveryLeadDatePickerEnabled": false,
+            "deliveryServices": [
+              {
+                "allowMultipleDeliveryService": true,
+                "code": "au-removal",
+                "currency": {
+                  "active": true,
+                  "isocode": "AUD",
+                  "name": "Australian Dollar",
+                  "symbol": "$"
+                },
+                "deliveryServiceCost": {
+                  "currencyIso": "AUD",
+                  "formattedValue": "$49.00",
+                  "formattedValueNoCurrency": "49.00",
+                  "priceType": "BUY",
+                  "value": 49
+                },
+                "description": "This is the service description and may take up a lot of space to I need to test the length",
+                "displayCalendar": false,
+                "enableSeparateServiceDate": false,
+                "exclusiveSelection": false,
+                "hideDMCalender": false,
+                "hideDeliveryService": false,
+                "independentSection": true,
+                "isTradeUpRequired": false,
+                "mandatoryDeliveryService": false,
+                "name": "Removal appliance",
+                "net": false,
+                "price": {
+                  "currencyIso": "AUD",
+                  "formattedValue": "$49.00",
+                  "formattedValueNoCurrency": "49.00",
+                  "priceType": "BUY",
+                  "value": 49
+                },
+                "selectedServices": false,
+                "tax": {
+                  "absolute": false,
+                  "code": "au-delivery-cost-tax",
+                  "value": 10
+                },
+                "termsAndConditions": []
+              }
+            ],
+            "deliveryStandard": "",
+            "deliveryTimeSlotDescription": "Test",
+            "description": "Delivery on the day and to the room of your choice, Monday to Friday",
+            "digitalDeliveryMode": false,
+            "disableDispatchNotification": false,
+            "disableForBackOrder": false,
+            "disableForPreorder": false,
+            "displayCalendar": true,
+            "displayTrackingReference": false,
+            "dmNameTaggingEnabled": false,
+            "etaTextPriority": 0,
+            "expressDelivery": false,
+            "externalVendorWarehouse": false,
+            "forceSelectedRDDResetOnPostalCodeChange": false,
+            "gerpSProcInd": "NORM",
+            "gerpShippingCondition": "D2",
+            "grayedOut": false,
+            "hideOnWebsite": false,
+            "hideRequestedDeliveryDate": false,
+            "installationDeliveryMode": false,
+            "isAlternativeDeliveryMode": false,
+            "isCutOffTimeExceeded": false,
+            "isDeliveryTimeSlotSelectionEnabled": false,
+            "isExternalDeliveryTimeSlotEnabled": false,
+            "isLargeItemDeliveryMode": false,
+            "isSupportDelivery": false,
+            "leadDaysForDatePicker": 0,
+            "linkText": "Please read important delivery information and requirements",
+            "longDescription": "Delivery on the day and to the room of your choice, Monday to Friday",
+            "maxDeliveryDays": 0,
+            "minDeliveryDays": 0,
+            "name": "Standard Delivery - Drop Off Service Only",
+            "preventGrouping": false,
+            "promotionalDeliveryMode": false,
+            "requireDeliveryServiceSelection": false,
+            "requireDeliveryServiceSelectionIfPresent": false,
+            "sameDay": false,
+            "scheduleEnabled": false,
+            "selectWithoutTimeSlotCalendarEnabled": false,
+            "selected": false,
+            "sfsPickUpInStore": false,
+            "shipFromStore": false,
+            "shipToStore": false,
+            "summary": "<p style=\"font-family:calibri\"><b>Delivery and Access Requirements</b></p><br> <p style=\"font-family:calibri\">Delivery of large items requires special access. To avoid delays or failed deliveries, please review the requirements below and confirm that your property can accommodate the product before placing your order.</p><br> <p style=\"font-family:calibri\"><b>What's included with your delivery</b></p> <ul><li>Delivery to your room of choice</li> <li>The unboxing of your product and placing in an approriate position</li> <li>Removal of all packaing</li></ul> <p style=\"font-family:calibri\"><b>Note</b> Delivery does not include wall mount installation or connection of other devices.</p> <p style=\"font-family:calibri\">Before placing your order, please confirm the following:</p></br> <p style=\"font-family:calibri\"><b>Floor Limitations</b></p> <ul><li>Standard delivery is provided to the ground floor only, unless a suitable lift is available.</li> <li>Delivery staff cannot carry the TV upstairs due to safety and size restrictions.</li> <li>Delivery will not proceed if access is deemed unsafe (e.g., steep stairs, slippery floors, insufficient space).</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li> <li>The TV will not be unboxed during the delivery process in order to prevent damage.</li> <li>Please allow extra time, as handling this item is more complex than standard deliveries.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Houses</b></p> <ul><li>Ensure all doorways, hallways, and access points can accommodate the TV box (2.7 m x 1.7 m).</li> <li>Corridors and hallways must have a minimum width of 1.7 m to allow turning and positioning.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Apartments:</b></p> <ul><li>If apartments are not on the ground floor, they must have a suitable lift that accommodates the TV box size (2.7 m x 1.7 m).</li> <li>Deliveries may not be possible in narrow corridors or hallways without turning space.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li></ul></p>",
+            "supportRequestDeliveryDates": true,
+            "termsAndConditions": [
+              {
+                "code": "standard-au-road-CE-opt-in",
+                "content": "<p>I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change-of-mind return.</p>",
+                "priority": 1,
+                "required": true,
+                "type": "OPT_IN"
+              }
+            ],
+            "tooltip": "You will receive a call to confirm a time and date.",
+            "walkOut": false
+          },
+          "disableIncrementForMaxExternalServiceLimit": false,
+          "disableWarrantyService": false,
+          "discountPrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "discountValue": 0,
+          "discountValues": [],
+          "discountsWithoutTradeInDiscounts": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "emailRddDate": "2027-12-03T00:00:00.000+0000",
+          "entryGroupNumbers": [],
+          "entryNumber": 0,
+          "exchangeable": false,
+          "farthestRDDProductType": "BACKORDER",
+          "freightAmount": 0,
+          "fulfillmentSteps": [
+            {
+              "active": true,
+              "id": "ORDER_CREATED",
+              "showTime": false,
+              "value": "ORDER_CREATED-delivery"
+            },
+            {
+              "active": false,
+              "id": "ORDER_PLACED",
+              "showTime": false,
+              "value": "ORDER_PLACED-delivery"
+            },
+            {
+              "active": false,
+              "id": "SHIPPING_REQUESTED",
+              "showTime": false,
+              "value": "SHIPPING_REQUESTED-delivery"
+            },
+            {
+              "active": false,
+              "id": "PREPARING_FOR_DISPATCH",
+              "showTime": false,
+              "value": "PREPARING_FOR_DISPATCH-delivery"
+            },
+            {
+              "active": false,
+              "id": "DISPATCHED",
+              "showTime": false,
+              "value": "DISPATCHED-delivery"
+            },
+            {
+              "active": false,
+              "id": "DELIVERED",
+              "showTime": false,
+              "value": "DELIVERED-delivery"
+            }
+          ],
+          "giveAway": false,
+          "hasBuyAndTry": false,
+          "hasCancellableKnoxManage": false,
+          "hasCancellableSCBService": false,
+          "hasFOC": false,
+          "hasGalaxyClubService": false,
+          "hideRddDate": false,
+          "isBOPISFOC": false,
+          "isBackOrderEntry": false,
+          "isBopisOrder": false,
+          "isCombinationParent": false,
+          "isCustomProduct": false,
+          "isFreeMonthsSMCSku": false,
+          "isHideForDisplay": false,
+          "isLargeItem": false,
+          "isManualRefund": false,
+          "isMustPurchaseWithAny": false,
+          "isPreOrderEntry": false,
+          "isRecreatedFromPreOrder": false,
+          "isReturnRequested": false,
+          "isSFExpressDelivery": false,
+          "isSellerhubProduct": false,
+          "isServiceEntry": false,
+          "isSitReturn": false,
+          "isSizingKitSku": false,
+          "isStackableTradeInDisabled": false,
+          "isTradeInDisabled": false,
+          "isTradeInGiftFreeEntry": false,
+          "isTradeInGiftMainEntry": false,
+          "isTradeInGiftOfferAvailable": false,
+          "isUpgradeEligible": false,
+          "mainAndFocInDifferentGroup": false,
+          "mainCombinationProduct": "",
+          "marketPrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "value": 0
+          },
+          "minOrderEntryThreshold": 1,
+          "modifyPreOrderSelectedAddedServicesDisabled": false,
+          "netTotalPrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,304.55",
+            "value": 5304.55
+          },
+          "prescriptionLensIntent": false,
+          "product": {
+            "ableAddToWishlist": true,
+            "approvalStatus": "APPROVED",
+            "availableForPickup": true,
+            "backOrderMessage": "Ships from 01.12.2027",
+            "baseOptions": [
+              {
+                "selected": {
+                  "ableAddToWishlist": true,
+                  "approvalStatus": "APPROVED",
+                  "averageRating": 4.686,
+                  "bulletList": [],
+                  "code": "QA75QN90DAWXXY",
+                  "color": {
+                    "colorName": "Silver",
+                    "formattedColor": "#c0c0c0",
+                    "htmlColor": "c0c0c0"
+                  },
+                  "description": "Experience the Wow factor of Neo QLED 4K, with next-level gaming features and Mini LED backlighting technology for precise picture quality. Elevate your entertainment even further with smooth motion, a wide viewing angle, True Dolby Atmos sound and AI upscaling that adapts your content for optimal performance.",
+                  "energyLabel": {},
+                  "galleryImages": [
+                    "{}"
+                  ],
+                  "galleryImagesV2": [
+                    {
+                      "images": [
+                        {
+                          "key": "superZoom",
+                          "value": {
+                            "altText": "75\" Neo QLED 4K QN90D Smart AI TV",
+                            "format": "superZoom",
+                            "galleryIndex": 0,
+                            "imageType": "GALLERY",
+                            "url": "https://images.samsung.com/is/image/samsung/p6pim/au/qa75qn90dawxxy/gallery/au-qled-qn90d-qa75qn90dawxxy-540641066?$ORIGIN_PNG$"
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "hasAddonProductAssigned": false,
+                  "hasOffers": true,
+                  "isBuyNow": false,
+                  "isMainVariant": false,
+                  "isPreOrder": false,
+                  "merchFlags": [
+                    {
+                      "code": "INTEREST FREE"
+                    }
+                  ],
+                  "name": "75\" Neo QLED 4K QN90D Smart AI TV",
+                  "nameEn": "75\" Neo QLED 4K QN90D Smart AI TV",
+                  "priceData": {
+                    "currencyIso": "AUD",
+                    "formattedValue": "$5,835.00",
+                    "formattedValueNoCurrency": "5,835.00",
+                    "priceType": "BUY",
+                    "value": 5835
+                  },
+                  "purchasable": true,
+                  "salesStatus": "PURCHASABLE",
+                  "serviceExclusionsJson": [],
+                  "serviceInclusionsJson": [],
+                  "serviceLegalInfo": "",
+                  "serviceLegalInfos": [],
+                  "size": "75\"",
+                  "stock": {
+                    "stockLevel": 999,
+                    "stockLevelStatus": "inStock"
+                  },
+                  "tieredDiscount": [],
+                  "tieredPrices": [],
+                  "url": "/Products/TV-AV/Televisions/QLED-TV/Neo-QLED/65%22-Neo-QLED-4K-QN90D-Smart-AI-TV/p/QA75QN90DAWXXY",
+                  "variantOptionQualifiers": [],
+                  "vatEligible": false
+                },
+                "variantType": "TokoVariantProduct"
+              }
+            ],
+            "baseProduct": "QN90DAWXXY",
+            "benefits": [],
+            "buyBackPrice": 0,
+            "buyBackPriceFormatted": "$0.00",
+            "categories": [
+              {
+                "categoryType": "NAV",
+                "code": "AV0115",
+                "features": [],
+                "name": "Neo QLED",
+                "order": "null",
+                "priority": 0,
+                "sequence": 0,
+                "serviceSku": false,
+                "unavailable": false,
+                "url": "/Products/TV-AV/Televisions/QLED-TV/Neo-QLED/c/AV0115"
+              },
+              {
+                "categoryType": "NAV",
+                "code": "04010100",
+                "features": [],
+                "name": "QLED TV",
+                "order": "null",
+                "priority": 0,
+                "sequence": 0,
+                "serviceSku": false,
+                "unavailable": false,
+                "url": "/Television/TVs/QLED-TV/c/04010100"
+              }
+            ],
+            "classifications": [
+              {
+                "code": "F15618A0-3A1D-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A1D-D0AA-E043-CBFEDFDD9136.f15618a0-3a39-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Power Cable",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A1D-D0AA-E043-CBFEDFDD9136.f15618a0-3a3a-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "TM2360E"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Remote Controller Model",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A1D-D0AA-E043-CBFEDFDD9136.f15618a0-3a3f-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "User Manual",
+                    "range": false
+                  }
+                ],
+                "name": "Accessory"
+              },
+              {
+                "code": "F15618A0-3A1F-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A1F-D0AA-E043-CBFEDFDD9136.f15618a0-3a82-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "60W"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Sound Output (RMS)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A1F-D0AA-E043-CBFEDFDD9136.f15618a0-3a83-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "4.2.2CH"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Speaker Type",
+                    "range": false
+                  }
+                ],
+                "name": "Audio"
+              },
+              {
+                "code": "F15618A0-3A20-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a86-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Anynet+ (HDMI-CEC)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a8b-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "1"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Digital Audio Out (Optical)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a8e-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "1"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Ethernet (LAN)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a90-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "4"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "HDMI",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a9e-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "1/1(Common Use for Terrestrial)/0"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "RF In (Terrestrial / Cable input / Satellite input)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3aa1-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "2 x USB-A"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "USB",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3aa4-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes (Wi-Fi 5)"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Wi-Fi",
+                    "range": false
+                  }
+                ],
+                "name": "Connectivity"
+              },
+              {
+                "code": "F15618A0-3A21-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aa5-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "4 Bezel-less"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Bezel Type",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aa7-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Neo Slim"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Design",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aa9-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "CARBON SILVER"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Front Colour",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aab-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Flat look"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Slim Type",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.psp-ec0b7f02-8517-41f1-bda8-2ae8ba472512",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "ECLIPSE SILVER"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Stand Colour",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aac-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "SHARP NECK HEXAGON"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Stand Type",
+                    "range": false
+                  }
+                ],
+                "name": "Design"
+              },
+              {
+                "code": "F15618A0-3A22-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A22-D0AA-E043-CBFEDFDD9136.f15618a0-3aae-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "1884 x 1118 x 191 mm"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Package Size (WxHxD)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A22-D0AA-E043-CBFEDFDD9136.f15618a0-3aaf-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "1670.0 x 1017.2 x 301.2 mm"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Set Size with Stand (WxHxD)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A22-D0AA-E043-CBFEDFDD9136.f15618a0-3ab0-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "1670.0 x 957.4 x 27.7 mm"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Set Size without Stand (WxHxD)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A22-D0AA-E043-CBFEDFDD9136.psp-fad8cabc-0d42-41e6-892c-68a1a8b308ee",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "416.9 x 301.2 mm"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Stand (Basic) (WxD)",
+                    "range": false
+                  }
+                ],
+                "name": "Dimension"
+              },
+              {
+                "code": "F15618A0-3A23-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A23-D0AA-E043-CBFEDFDD9136.f15618a0-3ab3-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "4K (3,840 x 2,160)"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Resolution",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A23-D0AA-E043-CBFEDFDD9136.f15618a0-3ab4-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "75\""
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Screen Size",
+                    "range": false
+                  }
+                ],
+                "name": "Display"
+              },
+              {
+                "code": "F15618A0-3A25-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3a4c-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Auto Power Off",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3aba-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Eco Sensor",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3abb-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "5"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Energy Efficiency Class",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac1-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "300 W"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Power Consumption (Max)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac2-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "0.5 W"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Power Consumption (Stand-by)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac0-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "157.0 W"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Power Consumption (Typical)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac3-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "AC220-240V~ 50/60Hz"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Power Supply",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac4-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "576 kWh"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Yearly Power Consumption (EU standard)",
+                    "range": false
+                  }
+                ],
+                "name": "Power & Eco Solution"
+              },
+              {
+                "code": "F15618A0-3A28-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A28-D0AA-E043-CBFEDFDD9136.psp-c7b10ebf-5d9f-481e-9416-cc732bf321c4",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Ambient Mode+"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Ambient Mode",
+                    "range": false
+                  }
+                ],
+                "name": "Smart Feature"
+              },
+              {
+                "code": "F15618A0-3A2A-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.psp-028a6988-e1ee-471f-809d-2878a05fbdcd",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Bixby",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.psp-15e3da28-7b2b-4d73-b010-8be34fb45e17",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Far-Field Voice Interaction",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.psp-8e2990ef-1df0-4db1-a1fa-e1738cbbd25a",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Samsung TV Plus",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.psp-0707ca9a-3bb0-4bc2-9a41-57c3b4a299c9",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      },
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "SmartThings Hub / Matter Hub / IoT-Sensor Functionality / Quick Remote",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.f15618a0-3aea-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Web Browser",
+                    "range": false
+                  }
+                ],
+                "name": "Smart Service"
+              },
+              {
+                "code": "F15618A0-3A2B-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2B-D0AA-E043-CBFEDFDD9136.f15618a0-3aec-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Analog Tuner",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2B-D0AA-E043-CBFEDFDD9136.psp-25ed89e5-0ad2-44a0-a993-7385ee503377",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "HbbTV 2.0.3"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Data Broadcasting",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2B-D0AA-E043-CBFEDFDD9136.psp-d5f9a443-fa93-4874-bf5d-3f945c469055",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "DVB-T(T2 Ready)"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Digital Broadcasting",
+                    "range": false
+                  }
+                ],
+                "name": "Tuner/Broadcasting"
+              },
+              {
+                "code": "F15618A0-3A2C-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-2abb81b4-688b-420b-a4af-b1bc880569b5",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Quantum Matrix Technology"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Contrast",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-64490cdd-5403-4d7b-9282-8bf31b8d0b53",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Real Depth Enhancer Pro"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Contrast Enhancer",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-6549385c-2582-47fc-b488-9ecba37a0317",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Neo Quantum HDR+"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "HDR (High Dynamic Range)",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-3def57d5-7549-4248-86d4-57edf4180c70",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Yes (ADAPTIVE/ GAMING)"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "HDR 10+",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.f15618a0-3afd-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Ultimate UHD Dimming"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Micro Dimming",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.f15618a0-3b03-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "NQ4 AI Gen2 Processor"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Picture Engine",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-419130cd-c646-4aa2-a72b-d9b6f5b623c4",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "4K AI Upscaling"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Picture Upscale",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-1afed626-62b8-4295-a854-c141512c9094",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "Ultra Viewing Angle"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Viewing Angle",
+                    "range": false
+                  }
+                ],
+                "name": "Video"
+              },
+              {
+                "code": "F15618A0-3A2D-D0AA-E043-CBFEDFDD9136",
+                "features": [
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2D-D0AA-E043-CBFEDFDD9136.f15618a0-3b08-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "50.2 kg"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Package Weight",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2D-D0AA-E043-CBFEDFDD9136.f15618a0-3b09-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "39.7 kg"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Set Weight with Stand",
+                    "range": false
+                  },
+                  {
+                    "code": "auClassificationCatalog/1.0/F15618A0-3A2D-D0AA-E043-CBFEDFDD9136.f15618a0-3b0a-d0aa-e043-cbfedfdd9136",
+                    "comparable": true,
+                    "featureValues": [
+                      {
+                        "value": "34.1 kg"
+                      }
+                    ],
+                    "isHero": false,
+                    "name": "Set Weight without Stand",
+                    "range": false
+                  }
+                ],
+                "name": "Weight"
+              }
+            ],
+            "code": "QA75QN90DAWXXY",
+            "color": {
+              "colorName": "Silver",
+              "formattedColor": "#c0c0c0",
+              "htmlColor": "c0c0c0"
+            },
+            "creationTime": "2024-12-17T02:58:40.372+0000",
+            "description": "Experience the Wow factor of Neo QLED 4K, with next-level gaming features and Mini LED backlighting technology for precise picture quality. Elevate your entertainment even further with smooth motion, a wide viewing angle, True Dolby Atmos sound and AI upscaling that adapts your content for optimal performance.",
+            "disablePriceRowSavingInfo": false,
+            "doNotOrder": false,
+            "ean": "8806095386362",
+            "exchangeableQuantity": 0,
+            "externalUrl": "/au/tvs/qled-tv/qn90d-75-inch-neo-qled-4k-smart-tv-qa75qn90dawxxy/",
+            "freeMonths": 0,
+            "giftOrBundleSelectionRequired": false,
+            "hasAddonProductAssigned": false,
+            "hasGiftSelection": false,
+            "hasTwoBackOrderDates": false,
+            "images": [
+              {
+                "altText": "75\" Neo QLED 4K QN90D Smart AI TV",
+                "format": "zoom",
+                "imageType": "PRIMARY",
+                "url": "https://images.samsung.com/is/image/samsung/p6pim/au/qa75qn90dawxxy/gallery/au-qled-qn90d-qa75qn90dawxxy-540641066?$ORIGIN_PNG$"
+              }
+            ],
+            "isBaseProductNew": false,
+            "isCEProduct": false,
+            "isCombinedSKUProduct": false,
+            "isIMProduct": false,
+            "isPreOrder": false,
+            "isReservationInEligible": false,
+            "isSecured": false,
+            "isSmartThingsEnabled": false,
+            "lastModifiedTime": "2026-12-09T04:16:55.920+0000",
+            "maxOrderQuantity": 0,
+            "memorySize": "",
+            "merchFlags": [
+              {
+                "code": "INTEREST FREE"
+              }
+            ],
+            "merchandisingFlags": [
+              "INTEREST FREE"
+            ],
+            "merchandisingText": "",
+            "minQuantityToPurchase": 0,
+            "name": "75\" Neo QLED 4K QN90D Smart AI TV",
+            "nameEn": "75\" Neo QLED 4K QN90D Smart AI TV",
+            "omniBase": "QA75QN90DAW",
+            "omniChannelFlag": false,
+            "omniDisplayName": "75\" Neo QLED 4K QN90D Smart AI TV",
+            "omniVariant": "QA75QN90DAWXXY",
+            "pimInfoSubtype": "QLED TV",
+            "positionOrderFlag": false,
+            "price": {
+              "currencyIso": "AUD",
+              "formattedValue": "$5,835.00",
+              "formattedValueNoCurrency": "5,835.00",
+              "priceType": "BUY",
+              "value": 5835
+            },
+            "productRating": "4.686",
+            "productReferences": [
+              {
+                "referenceType": "AVAILABLE_SERVICE",
+                "target": {
+                  "code": "P-KT-NM5X72OC",
+                  "disablePriceRowSavingInfo": false,
+                  "doNotOrder": false,
+                  "freeMonths": 0,
+                  "isCEProduct": false,
+                  "isIMProduct": false,
+                  "isSecured": false,
+                  "isSmartThingsEnabled": false,
+                  "name": "CE SC+ for Qled Smart Tv",
+                  "positionOrderFlag": false,
+                  "price": {
+                    "currencyIso": "AUD",
+                    "formattedValue": "$100.00",
+                    "formattedValueNoCurrency": "100.00",
+                    "priceType": "BUY",
+                    "value": 100
+                  },
+                  "showFinanceCalculator": false,
+                  "timeSalePromotion": false,
+                  "vatEligible": false
+                },
+                "groupId": 0,
+                "preselected": false
+              },
+              {
+                "referenceType": "AVAILABLE_SERVICE",
+                "target": {
+                  "code": "T-TRADEUP",
+                  "disablePriceRowSavingInfo": false,
+                  "doNotOrder": false,
+                  "freeMonths": 0,
+                  "isCEProduct": false,
+                  "isIMProduct": false,
+                  "isSecured": false,
+                  "isSmartThingsEnabled": false,
+                  "name": "Trade Up",
+                  "positionOrderFlag": false,
+                  "price": {
+                    "currencyIso": "AUD",
+                    "formattedValue": "$0.00",
+                    "formattedValueNoCurrency": "0.00",
+                    "priceType": "FROM",
+                    "value": 0
+                  },
+                  "showFinanceCalculator": false,
+                  "timeSalePromotion": false,
+                  "vatEligible": false
+                },
+                "groupId": 0,
+                "preselected": false
+              },
+              {
+                "referenceType": "STANDALONE_AVAILABLE_SERVICE",
+                "target": {
+                  "code": "P-KT-NM5X72OC-STANDALONE",
+                  "disablePriceRowSavingInfo": false,
+                  "doNotOrder": false,
+                  "freeMonths": 0,
+                  "isCEProduct": false,
+                  "isIMProduct": false,
+                  "isSecured": false,
+                  "isSmartThingsEnabled": false,
+                  "name": "Samsung Care+",
+                  "positionOrderFlag": false,
+                  "price": {
+                    "currencyIso": "AUD",
+                    "formattedValue": "$250.00",
+                    "formattedValueNoCurrency": "250.00",
+                    "priceType": "BUY",
+                    "value": 250
+                  },
+                  "showFinanceCalculator": false,
+                  "timeSalePromotion": false,
+                  "vatEligible": false
+                },
+                "groupId": 0,
+                "preselected": false
+              }
+            ],
+            "productType": "NORMAL",
+            "purchasable": true,
+            "pviSubType": "QLED",
+            "pviType": "TV",
+            "pviTypeSubtype": "TV/QLED",
+            "ramSize": "",
+            "rank": 0,
+            "returnableQuantity": 0,
+            "rrpPrice": {
+              "currencyIso": "AUD",
+              "formattedValue": "$5,835.00",
+              "formattedValueNoCurrency": "5,835.00",
+              "priceType": "BUY",
+              "value": 5835
+            },
+            "salesStatus": "PURCHASABLE",
+            "showFinanceCalculator": false,
+            "showSizingPrice": false,
+            "size": "75\"",
+            "stock": {
+              "stockLevel": 999,
+              "stockLevelStatus": "inStock"
+            },
+            "timeSalePromotion": false,
+            "url": "",
+            "vatEligible": false
+          },
+          "quantity": 1,
+          "rddDate": "03 Dec 2027",
+          "requestedDeliveryDate": "2027-12-03T00:00:00.000+0000",
+          "returnAsnTrackingInfo": [],
+          "returnableQty": 0,
+          "returnableQuantity": 0,
+          "reversedVatAmount": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "reviewed": false,
+          "rewardProportionateAmount": 0,
+          "rrp": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "rrpValue": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "selectedAddedServices": [],
+          "selectedDeliveryMode": {
+            "active": true,
+            "additionalFields": [],
+            "autoApplySelection": false,
+            "clickAndCollect": false,
+            "code": "standard-au-road-CE",
+            "componentId": "standard-au-road-CE-fragment",
+            "defaultSelected": true,
+            "deliveryCost": {
+              "currencyIso": "AUD",
+              "formattedValue": "$0.00",
+              "formattedValueNoCurrency": "0.00",
+              "priceType": "BUY",
+              "value": 0
+            },
+            "deliveryLeadDatePickerEnabled": false,
+            "deliveryServices": [
+              {
+                "allowMultipleDeliveryService": true,
+                "code": "au-removal",
+                "currency": {
+                  "active": true,
+                  "isocode": "AUD",
+                  "name": "Australian Dollar",
+                  "symbol": "$"
+                },
+                "deliveryServiceCost": {
+                  "currencyIso": "AUD",
+                  "formattedValue": "$49.00",
+                  "formattedValueNoCurrency": "49.00",
+                  "priceType": "BUY",
+                  "value": 49
+                },
+                "description": "This is the service description and may take up a lot of space to I need to test the length",
+                "displayCalendar": false,
+                "enableSeparateServiceDate": false,
+                "exclusiveSelection": false,
+                "hideDMCalender": false,
+                "hideDeliveryService": false,
+                "independentSection": true,
+                "isTradeUpRequired": false,
+                "mandatoryDeliveryService": false,
+                "name": "Removal appliance",
+                "net": false,
+                "price": {
+                  "currencyIso": "AUD",
+                  "formattedValue": "$49.00",
+                  "formattedValueNoCurrency": "49.00",
+                  "priceType": "BUY",
+                  "value": 49
+                },
+                "selectedServices": false,
+                "tax": {
+                  "absolute": false,
+                  "code": "au-delivery-cost-tax",
+                  "value": 10
+                },
+                "termsAndConditions": []
+              }
+            ],
+            "deliveryStandard": "",
+            "deliveryTimeSlotDescription": "Test",
+            "description": "Delivery on the day and to the room of your choice, Monday to Friday",
+            "digitalDeliveryMode": false,
+            "disableDispatchNotification": false,
+            "disableForBackOrder": false,
+            "disableForPreorder": false,
+            "discountedCost": {
+              "currencyIso": "AUD",
+              "formattedValue": "$0.00",
+              "formattedValueNoCurrency": "0.00",
+              "priceType": "SPECIAL",
+              "value": 0
+            },
+            "displayCalendar": true,
+            "displayTrackingReference": false,
+            "dmNameTaggingEnabled": false,
+            "etaTextPriority": 0,
+            "expressDelivery": false,
+            "externalVendorWarehouse": false,
+            "forceSelectedRDDResetOnPostalCodeChange": false,
+            "gerpSProcInd": "NORM",
+            "gerpShippingCondition": "D2",
+            "grayedOut": false,
+            "hideOnWebsite": false,
+            "hideRequestedDeliveryDate": false,
+            "installationDeliveryMode": false,
+            "isAlternativeDeliveryMode": false,
+            "isCutOffTimeExceeded": false,
+            "isDeliveryTimeSlotSelectionEnabled": false,
+            "isExternalDeliveryTimeSlotEnabled": false,
+            "isLargeItemDeliveryMode": false,
+            "isSupportDelivery": false,
+            "leadDaysForDatePicker": 0,
+            "linkText": "Please read important delivery information and requirements",
+            "longDescription": "Delivery on the day and to the room of your choice, Monday to Friday",
+            "maxDeliveryDays": 0,
+            "minDeliveryDays": 0,
+            "name": "Standard Delivery - Drop Off Service Only",
+            "preventGrouping": false,
+            "promotionalDeliveryMode": false,
+            "requestedDeliveryDate": "03 Dec, 2027",
+            "requireDeliveryServiceSelection": false,
+            "requireDeliveryServiceSelectionIfPresent": false,
+            "sameDay": false,
+            "scheduleEnabled": false,
+            "selectWithoutTimeSlotCalendarEnabled": false,
+            "selected": false,
+            "sfsPickUpInStore": false,
+            "shipFromStore": false,
+            "shipToStore": false,
+            "summary": "<p style=\"font-family:calibri\"><b>Delivery and Access Requirements</b></p><br> <p style=\"font-family:calibri\">Delivery of large items requires special access. To avoid delays or failed deliveries, please review the requirements below and confirm that your property can accommodate the product before placing your order.</p><br> <p style=\"font-family:calibri\"><b>What's included with your delivery</b></p> <ul><li>Delivery to your room of choice</li> <li>The unboxing of your product and placing in an approriate position</li> <li>Removal of all packaing</li></ul> <p style=\"font-family:calibri\"><b>Note</b> Delivery does not include wall mount installation or connection of other devices.</p> <p style=\"font-family:calibri\">Before placing your order, please confirm the following:</p></br> <p style=\"font-family:calibri\"><b>Floor Limitations</b></p> <ul><li>Standard delivery is provided to the ground floor only, unless a suitable lift is available.</li> <li>Delivery staff cannot carry the TV upstairs due to safety and size restrictions.</li> <li>Delivery will not proceed if access is deemed unsafe (e.g., steep stairs, slippery floors, insufficient space).</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li> <li>The TV will not be unboxed during the delivery process in order to prevent damage.</li> <li>Please allow extra time, as handling this item is more complex than standard deliveries.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Houses</b></p> <ul><li>Ensure all doorways, hallways, and access points can accommodate the TV box (2.7 m x 1.7 m).</li> <li>Corridors and hallways must have a minimum width of 1.7 m to allow turning and positioning.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Apartments:</b></p> <ul><li>If apartments are not on the ground floor, they must have a suitable lift that accommodates the TV box size (2.7 m x 1.7 m).</li> <li>Deliveries may not be possible in narrow corridors or hallways without turning space.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li></ul></p>",
+            "supportRequestDeliveryDates": true,
+            "termsAndConditions": [
+              {
+                "code": "standard-au-road-CE-opt-in",
+                "content": "<p>I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change-of-mind return.</p>",
+                "priority": 1,
+                "required": true,
+                "type": "OPT_IN"
+              }
+            ],
+            "tooltip": "You will receive a call to confirm a time and date.",
+            "walkOut": false
+          },
+          "selectedDeliveryServices": [],
+          "selectedProductBenefits": [],
+          "serviceEntry": false,
+          "showPriceDrop": false,
+          "specialDiscountLabel": "",
+          "specialPriceEntry": false,
+          "standaloneServiceEntry": false,
+          "statusSummaryMap": [],
+          "supportsTradeInSubsidy": false,
+          "taxValues": [
+            {
+              "absolute": false,
+              "additionalFee": false,
+              "appliedValue": {
+                "currencyIso": "AUD",
+                "formattedValue": "$530.45",
+                "formattedValueNoCurrency": "530.45",
+                "priceType": "TAX",
+                "value": 530.45455
+              },
+              "code": "au-gst-tax",
+              "hasInsurance": false,
+              "hasSim": false,
+              "isocode": "AUD",
+              "replacement": false,
+              "value": 10
+            }
+          ],
+          "timeSalePromotion": false,
+          "totalBasePrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "totalPrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "totalPricePerQty": 5835,
+          "totalPriceWithoutTradeInDiscounts": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "totalPriceWithoutVat": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,304.55",
+            "formattedValueNoCurrency": "5,304.55",
+            "priceType": "BUY",
+            "value": 5304.5454
+          },
+          "totalRrpPrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$5,835.00",
+            "formattedValueNoCurrency": "5,835.00",
+            "priceType": "BUY",
+            "value": 5835
+          },
+          "totalSaveDiscountValue": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "totalTradeInAmount": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "totalVatReversedSavings": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "tradeInCashBackValue": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "tradeInPromotionDiscountAllowedWithPromotion": true,
+          "tradeinDiscountValue": 0,
+          "uid": "58357804",
+          "updateable": true,
+          "vatReversed": false,
+          "vendorInfoList": [],
+          "warrantyCertificateFile": "",
+          "warrantyEntry": false,
+          "withheldAmount": 0,
+          "zeroActionEntry": false
+        }
+      ]
+    }
+  ],
+  "disableCreditNoteButton": false,
+  "disableTaxInvoiceButton": false,
+  "displayLeasingPriceAsTotal": false,
+  "enabledReplacementReasonsByEntry": false,
+  "enabledReturnReasonsByEntry": false,
+  "entries": [
+    {
+      "addToCartTime": "2026-12-17T11:20:35.094+0000",
+      "additionalTaxes": [],
+      "availableCheckoutServices": [],
+      "availableServices": [],
+      "backorderMessage": "Ships from 01.12.2027",
+      "basePrice": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,835.00",
+        "formattedValueNoCurrency": "5,835.00",
+        "priceType": "BUY",
+        "value": 5835
+      },
+      "baseProductReturned": false,
+      "cancellableQty": 0,
+      "cancellableQuantity": 0,
+      "cartEntryUISummaryAttributes": [],
+      "cartSourceType": "STOREFRONT",
+      "cashAmount": 5835,
+      "comments": [],
+      "configurationInfos": [],
+      "containsMoohanSku": false,
+      "containsUpgradeService": false,
+      "containsUpgradeServiceVP": false,
+      "deliveryDate": "2027-12-03T00:00:00.000+0000",
+      "deliveryEntries": [
+        {
+          "deliveryMode": {
+            "active": true,
+            "additionalFields": [],
+            "autoApplySelection": false,
+            "clickAndCollect": false,
+            "code": "standard-au-road-CE",
+            "componentId": "standard-au-road-CE-fragment",
+            "defaultSelected": true,
+            "deliveryCost": {
+              "currencyIso": "AUD",
+              "formattedValue": "$0.00",
+              "formattedValueNoCurrency": "0.00",
+              "priceType": "BUY",
+              "value": 0
+            },
+            "deliveryLeadDatePickerEnabled": false,
+            "deliveryServices": [
+              {
+                "allowMultipleDeliveryService": true,
+                "code": "au-removal",
+                "currency": {
+                  "active": true,
+                  "isocode": "AUD",
+                  "name": "Australian Dollar",
+                  "symbol": "$"
+                },
+                "deliveryServiceCost": {
+                  "currencyIso": "AUD",
+                  "formattedValue": "$49.00",
+                  "formattedValueNoCurrency": "49.00",
+                  "priceType": "BUY",
+                  "value": 49
+                },
+                "description": "This is the service description and may take up a lot of space to I need to test the length",
+                "displayCalendar": false,
+                "enableSeparateServiceDate": false,
+                "exclusiveSelection": false,
+                "hideDMCalender": false,
+                "hideDeliveryService": false,
+                "independentSection": true,
+                "isTradeUpRequired": false,
+                "mandatoryDeliveryService": false,
+                "name": "Removal appliance",
+                "net": false,
+                "price": {
+                  "currencyIso": "AUD",
+                  "formattedValue": "$49.00",
+                  "formattedValueNoCurrency": "49.00",
+                  "priceType": "BUY",
+                  "value": 49
+                },
+                "selectedServices": false,
+                "tax": {
+                  "absolute": false,
+                  "code": "au-delivery-cost-tax",
+                  "value": 10
+                },
+                "termsAndConditions": []
+              }
+            ],
+            "deliveryStandard": "",
+            "deliveryTimeSlotDescription": "Test",
+            "description": "Delivery on the day and to the room of your choice, Monday to Friday",
+            "digitalDeliveryMode": false,
+            "disableDispatchNotification": false,
+            "disableForBackOrder": false,
+            "disableForPreorder": false,
+            "discountedCost": {
+              "currencyIso": "AUD",
+              "formattedValue": "$0.00",
+              "formattedValueNoCurrency": "0.00",
+              "priceType": "SPECIAL",
+              "value": 0
+            },
+            "displayCalendar": true,
+            "displayTrackingReference": false,
+            "dmNameTaggingEnabled": false,
+            "etaTextPriority": 0,
+            "expressDelivery": false,
+            "externalVendorWarehouse": false,
+            "forceSelectedRDDResetOnPostalCodeChange": false,
+            "gerpSProcInd": "NORM",
+            "gerpShippingCondition": "D2",
+            "grayedOut": false,
+            "hideOnWebsite": false,
+            "hideRequestedDeliveryDate": false,
+            "installationDeliveryMode": false,
+            "isAlternativeDeliveryMode": false,
+            "isCutOffTimeExceeded": false,
+            "isDeliveryTimeSlotSelectionEnabled": false,
+            "isExternalDeliveryTimeSlotEnabled": false,
+            "isLargeItemDeliveryMode": false,
+            "isSupportDelivery": false,
+            "leadDaysForDatePicker": 0,
+            "linkText": "Please read important delivery information and requirements",
+            "longDescription": "Delivery on the day and to the room of your choice, Monday to Friday",
+            "maxDeliveryDays": 0,
+            "minDeliveryDays": 0,
+            "name": "Standard Delivery - Drop Off Service Only",
+            "preventGrouping": false,
+            "promotionalDeliveryMode": false,
+            "requestedDeliveryDate": "03 Dec, 2027",
+            "requireDeliveryServiceSelection": false,
+            "requireDeliveryServiceSelectionIfPresent": false,
+            "sameDay": false,
+            "scheduleEnabled": false,
+            "selectWithoutTimeSlotCalendarEnabled": false,
+            "selected": false,
+            "sfsPickUpInStore": false,
+            "shipFromStore": false,
+            "shipToStore": false,
+            "summary": "<p style=\"font-family:calibri\"><b>Delivery and Access Requirements</b></p><br> <p style=\"font-family:calibri\">Delivery of large items requires special access. To avoid delays or failed deliveries, please review the requirements below and confirm that your property can accommodate the product before placing your order.</p><br> <p style=\"font-family:calibri\"><b>What's included with your delivery</b></p> <ul><li>Delivery to your room of choice</li> <li>The unboxing of your product and placing in an approriate position</li> <li>Removal of all packaing</li></ul> <p style=\"font-family:calibri\"><b>Note</b> Delivery does not include wall mount installation or connection of other devices.</p> <p style=\"font-family:calibri\">Before placing your order, please confirm the following:</p></br> <p style=\"font-family:calibri\"><b>Floor Limitations</b></p> <ul><li>Standard delivery is provided to the ground floor only, unless a suitable lift is available.</li> <li>Delivery staff cannot carry the TV upstairs due to safety and size restrictions.</li> <li>Delivery will not proceed if access is deemed unsafe (e.g., steep stairs, slippery floors, insufficient space).</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li> <li>The TV will not be unboxed during the delivery process in order to prevent damage.</li> <li>Please allow extra time, as handling this item is more complex than standard deliveries.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Houses</b></p> <ul><li>Ensure all doorways, hallways, and access points can accommodate the TV box (2.7 m x 1.7 m).</li> <li>Corridors and hallways must have a minimum width of 1.7 m to allow turning and positioning.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Apartments:</b></p> <ul><li>If apartments are not on the ground floor, they must have a suitable lift that accommodates the TV box size (2.7 m x 1.7 m).</li> <li>Deliveries may not be possible in narrow corridors or hallways without turning space.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li></ul></p>",
+            "supportRequestDeliveryDates": true,
+            "termsAndConditions": [
+              {
+                "code": "standard-au-road-CE-opt-in",
+                "content": "<p>I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change-of-mind return.</p>",
+                "priority": 1,
+                "required": true,
+                "type": "OPT_IN"
+              }
+            ],
+            "tooltip": "You will receive a call to confirm a time and date.",
+            "walkOut": false
+          },
+          "entryStatus": "LIVING",
+          "formattedPrice": {
+            "currencyIso": "AUD",
+            "formattedValue": "$0.00",
+            "formattedValueNoCurrency": "0.00",
+            "priceType": "BUY",
+            "value": 0
+          },
+          "isDontRefund": false,
+          "quantity": 1,
+          "serviceabilityEstimatedDeliveryDate": "",
+          "taxValues": [],
+          "totalPrice": 0,
+          "totalPriceWithoutDiscount": 0
+        }
+      ],
+      "deliveryGroup": -715262351,
+      "deliveryMode": {
+        "active": true,
+        "additionalFields": [],
+        "autoApplySelection": false,
+        "clickAndCollect": false,
+        "code": "standard-au-road-CE",
+        "componentId": "standard-au-road-CE-fragment",
+        "defaultSelected": true,
+        "deliveryLeadDatePickerEnabled": false,
+        "deliveryServices": [
+          {
+            "allowMultipleDeliveryService": true,
+            "code": "au-removal",
+            "currency": {
+              "active": true,
+              "isocode": "AUD",
+              "name": "Australian Dollar",
+              "symbol": "$"
+            },
+            "deliveryServiceCost": {
+              "currencyIso": "AUD",
+              "formattedValue": "$49.00",
+              "formattedValueNoCurrency": "49.00",
+              "priceType": "BUY",
+              "value": 49
+            },
+            "description": "This is the service description and may take up a lot of space to I need to test the length",
+            "displayCalendar": false,
+            "enableSeparateServiceDate": false,
+            "exclusiveSelection": false,
+            "hideDMCalender": false,
+            "hideDeliveryService": false,
+            "independentSection": true,
+            "isTradeUpRequired": false,
+            "mandatoryDeliveryService": false,
+            "name": "Removal appliance",
+            "net": false,
+            "price": {
+              "currencyIso": "AUD",
+              "formattedValue": "$49.00",
+              "formattedValueNoCurrency": "49.00",
+              "priceType": "BUY",
+              "value": 49
+            },
+            "selectedServices": false,
+            "tax": {
+              "absolute": false,
+              "code": "au-delivery-cost-tax",
+              "value": 10
+            },
+            "termsAndConditions": []
+          }
+        ],
+        "deliveryStandard": "",
+        "deliveryTimeSlotDescription": "Test",
+        "description": "Delivery on the day and to the room of your choice, Monday to Friday",
+        "digitalDeliveryMode": false,
+        "disableDispatchNotification": false,
+        "disableForBackOrder": false,
+        "disableForPreorder": false,
+        "displayCalendar": true,
+        "displayTrackingReference": false,
+        "dmNameTaggingEnabled": false,
+        "etaTextPriority": 0,
+        "expressDelivery": false,
+        "externalVendorWarehouse": false,
+        "forceSelectedRDDResetOnPostalCodeChange": false,
+        "gerpSProcInd": "NORM",
+        "gerpShippingCondition": "D2",
+        "grayedOut": false,
+        "hideOnWebsite": false,
+        "hideRequestedDeliveryDate": false,
+        "installationDeliveryMode": false,
+        "isAlternativeDeliveryMode": false,
+        "isCutOffTimeExceeded": false,
+        "isDeliveryTimeSlotSelectionEnabled": false,
+        "isExternalDeliveryTimeSlotEnabled": false,
+        "isLargeItemDeliveryMode": false,
+        "isSupportDelivery": false,
+        "leadDaysForDatePicker": 0,
+        "linkText": "Please read important delivery information and requirements",
+        "longDescription": "Delivery on the day and to the room of your choice, Monday to Friday",
+        "maxDeliveryDays": 0,
+        "minDeliveryDays": 0,
+        "name": "Standard Delivery - Drop Off Service Only",
+        "preventGrouping": false,
+        "promotionalDeliveryMode": false,
+        "requireDeliveryServiceSelection": false,
+        "requireDeliveryServiceSelectionIfPresent": false,
+        "sameDay": false,
+        "scheduleEnabled": false,
+        "selectWithoutTimeSlotCalendarEnabled": false,
+        "selected": false,
+        "sfsPickUpInStore": false,
+        "shipFromStore": false,
+        "shipToStore": false,
+        "summary": "<p style=\"font-family:calibri\"><b>Delivery and Access Requirements</b></p><br> <p style=\"font-family:calibri\">Delivery of large items requires special access. To avoid delays or failed deliveries, please review the requirements below and confirm that your property can accommodate the product before placing your order.</p><br> <p style=\"font-family:calibri\"><b>What's included with your delivery</b></p> <ul><li>Delivery to your room of choice</li> <li>The unboxing of your product and placing in an approriate position</li> <li>Removal of all packaing</li></ul> <p style=\"font-family:calibri\"><b>Note</b> Delivery does not include wall mount installation or connection of other devices.</p> <p style=\"font-family:calibri\">Before placing your order, please confirm the following:</p></br> <p style=\"font-family:calibri\"><b>Floor Limitations</b></p> <ul><li>Standard delivery is provided to the ground floor only, unless a suitable lift is available.</li> <li>Delivery staff cannot carry the TV upstairs due to safety and size restrictions.</li> <li>Delivery will not proceed if access is deemed unsafe (e.g., steep stairs, slippery floors, insufficient space).</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li> <li>The TV will not be unboxed during the delivery process in order to prevent damage.</li> <li>Please allow extra time, as handling this item is more complex than standard deliveries.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Houses</b></p> <ul><li>Ensure all doorways, hallways, and access points can accommodate the TV box (2.7 m x 1.7 m).</li> <li>Corridors and hallways must have a minimum width of 1.7 m to allow turning and positioning.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Apartments:</b></p> <ul><li>If apartments are not on the ground floor, they must have a suitable lift that accommodates the TV box size (2.7 m x 1.7 m).</li> <li>Deliveries may not be possible in narrow corridors or hallways without turning space.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li></ul></p>",
+        "supportRequestDeliveryDates": true,
+        "termsAndConditions": [
+          {
+            "code": "standard-au-road-CE-opt-in",
+            "content": "<p>I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change-of-mind return.</p>",
+            "priority": 1,
+            "required": true,
+            "type": "OPT_IN"
+          }
+        ],
+        "tooltip": "You will receive a call to confirm a time and date.",
+        "walkOut": false
+      },
+      "disableIncrementForMaxExternalServiceLimit": false,
+      "disableWarrantyService": false,
+      "discountPrice": {
+        "currencyIso": "AUD",
+        "formattedValue": "$0.00",
+        "formattedValueNoCurrency": "0.00",
+        "priceType": "BUY",
+        "value": 0
+      },
+      "discountValue": 0,
+      "discountValues": [],
+      "discountsWithoutTradeInDiscounts": {
+        "currencyIso": "AUD",
+        "formattedValue": "$0.00",
+        "formattedValueNoCurrency": "0.00",
+        "priceType": "BUY",
+        "value": 0
+      },
+      "emailRddDate": "2027-12-03T00:00:00.000+0000",
+      "entryGroupNumbers": [],
+      "entryNumber": 0,
+      "exchangeable": false,
+      "farthestRDDProductType": "BACKORDER",
+      "freightAmount": 0,
+      "fulfillmentSteps": [
+        {
+          "active": true,
+          "id": "ORDER_CREATED",
+          "showTime": false,
+          "value": "ORDER_CREATED-delivery"
+        },
+        {
+          "active": false,
+          "id": "ORDER_PLACED",
+          "showTime": false,
+          "value": "ORDER_PLACED-delivery"
+        },
+        {
+          "active": false,
+          "id": "SHIPPING_REQUESTED",
+          "showTime": false,
+          "value": "SHIPPING_REQUESTED-delivery"
+        },
+        {
+          "active": false,
+          "id": "PREPARING_FOR_DISPATCH",
+          "showTime": false,
+          "value": "PREPARING_FOR_DISPATCH-delivery"
+        },
+        {
+          "active": false,
+          "id": "DISPATCHED",
+          "showTime": false,
+          "value": "DISPATCHED-delivery"
+        },
+        {
+          "active": false,
+          "id": "DELIVERED",
+          "showTime": false,
+          "value": "DELIVERED-delivery"
+        }
+      ],
+      "giveAway": false,
+      "hasBuyAndTry": false,
+      "hasCancellableKnoxManage": false,
+      "hasCancellableSCBService": false,
+      "hasFOC": false,
+      "hasGalaxyClubService": false,
+      "hideRddDate": false,
+      "isBOPISFOC": false,
+      "isBackOrderEntry": false,
+      "isBopisOrder": false,
+      "isCombinationParent": false,
+      "isCustomProduct": false,
+      "isFreeMonthsSMCSku": false,
+      "isHideForDisplay": false,
+      "isLargeItem": false,
+      "isManualRefund": false,
+      "isMustPurchaseWithAny": false,
+      "isPreOrderEntry": false,
+      "isRecreatedFromPreOrder": false,
+      "isReturnRequested": false,
+      "isSFExpressDelivery": false,
+      "isSellerhubProduct": false,
+      "isServiceEntry": false,
+      "isSitReturn": false,
+      "isSizingKitSku": false,
+      "isStackableTradeInDisabled": false,
+      "isTradeInDisabled": false,
+      "isTradeInGiftFreeEntry": false,
+      "isTradeInGiftMainEntry": false,
+      "isTradeInGiftOfferAvailable": false,
+      "isUpgradeEligible": false,
+      "mainAndFocInDifferentGroup": false,
+      "mainCombinationProduct": "",
+      "marketPrice": {
+        "currencyIso": "AUD",
+        "formattedValue": "$0.00",
+        "value": 0
+      },
+      "minOrderEntryThreshold": 1,
+      "modifyPreOrderSelectedAddedServicesDisabled": false,
+      "netTotalPrice": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,304.55",
+        "value": 5304.55
+      },
+      "prescriptionLensIntent": false,
+      "product": {
+        "ableAddToWishlist": true,
+        "approvalStatus": "APPROVED",
+        "availableForPickup": true,
+        "backOrderMessage": "Ships from 01.12.2027",
+        "baseOptions": [
+          {
+            "selected": {
+              "ableAddToWishlist": true,
+              "approvalStatus": "APPROVED",
+              "averageRating": 4.686,
+              "bulletList": [],
+              "code": "QA75QN90DAWXXY",
+              "color": {
+                "colorName": "Silver",
+                "formattedColor": "#c0c0c0",
+                "htmlColor": "c0c0c0"
+              },
+              "description": "Experience the Wow factor of Neo QLED 4K, with next-level gaming features and Mini LED backlighting technology for precise picture quality. Elevate your entertainment even further with smooth motion, a wide viewing angle, True Dolby Atmos sound and AI upscaling that adapts your content for optimal performance.",
+              "energyLabel": {},
+              "galleryImages": [
+                "{}"
+              ],
+              "galleryImagesV2": [
+                {
+                  "images": [
+                    {
+                      "key": "superZoom",
+                      "value": {
+                        "altText": "75\" Neo QLED 4K QN90D Smart AI TV",
+                        "format": "superZoom",
+                        "galleryIndex": 0,
+                        "imageType": "GALLERY",
+                        "url": "https://images.samsung.com/is/image/samsung/p6pim/au/qa75qn90dawxxy/gallery/au-qled-qn90d-qa75qn90dawxxy-540641066?$ORIGIN_PNG$"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "hasAddonProductAssigned": false,
+              "hasOffers": true,
+              "isBuyNow": false,
+              "isMainVariant": false,
+              "isPreOrder": false,
+              "merchFlags": [
+                {
+                  "code": "INTEREST FREE"
+                }
+              ],
+              "name": "75\" Neo QLED 4K QN90D Smart AI TV",
+              "nameEn": "75\" Neo QLED 4K QN90D Smart AI TV",
+              "priceData": {
+                "currencyIso": "AUD",
+                "formattedValue": "$5,835.00",
+                "formattedValueNoCurrency": "5,835.00",
+                "priceType": "BUY",
+                "value": 5835
+              },
+              "purchasable": true,
+              "salesStatus": "PURCHASABLE",
+              "serviceExclusionsJson": [],
+              "serviceInclusionsJson": [],
+              "serviceLegalInfo": "",
+              "serviceLegalInfos": [],
+              "size": "75\"",
+              "stock": {
+                "stockLevel": 999,
+                "stockLevelStatus": "inStock"
+              },
+              "tieredDiscount": [],
+              "tieredPrices": [],
+              "url": "/Products/TV-AV/Televisions/QLED-TV/Neo-QLED/65%22-Neo-QLED-4K-QN90D-Smart-AI-TV/p/QA75QN90DAWXXY",
+              "variantOptionQualifiers": [],
+              "vatEligible": false
+            },
+            "variantType": "TokoVariantProduct"
+          }
+        ],
+        "baseProduct": "QN90DAWXXY",
+        "benefits": [],
+        "buyBackPrice": 0,
+        "buyBackPriceFormatted": "$0.00",
+        "categories": [
+          {
+            "categoryType": "NAV",
+            "code": "AV0115",
+            "features": [],
+            "name": "Neo QLED",
+            "order": "null",
+            "priority": 0,
+            "sequence": 0,
+            "serviceSku": false,
+            "unavailable": false,
+            "url": "/Products/TV-AV/Televisions/QLED-TV/Neo-QLED/c/AV0115"
+          },
+          {
+            "categoryType": "NAV",
+            "code": "04010100",
+            "features": [],
+            "name": "QLED TV",
+            "order": "null",
+            "priority": 0,
+            "sequence": 0,
+            "serviceSku": false,
+            "unavailable": false,
+            "url": "/Television/TVs/QLED-TV/c/04010100"
+          }
+        ],
+        "classifications": [
+          {
+            "code": "F15618A0-3A1D-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A1D-D0AA-E043-CBFEDFDD9136.f15618a0-3a39-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "Power Cable",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A1D-D0AA-E043-CBFEDFDD9136.f15618a0-3a3a-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "TM2360E"
+                  }
+                ],
+                "isHero": false,
+                "name": "Remote Controller Model",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A1D-D0AA-E043-CBFEDFDD9136.f15618a0-3a3f-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "User Manual",
+                "range": false
+              }
+            ],
+            "name": "Accessory"
+          },
+          {
+            "code": "F15618A0-3A1F-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A1F-D0AA-E043-CBFEDFDD9136.f15618a0-3a82-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "60W"
+                  }
+                ],
+                "isHero": false,
+                "name": "Sound Output (RMS)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A1F-D0AA-E043-CBFEDFDD9136.f15618a0-3a83-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "4.2.2CH"
+                  }
+                ],
+                "isHero": false,
+                "name": "Speaker Type",
+                "range": false
+              }
+            ],
+            "name": "Audio"
+          },
+          {
+            "code": "F15618A0-3A20-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a86-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "Anynet+ (HDMI-CEC)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a8b-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "1"
+                  }
+                ],
+                "isHero": false,
+                "name": "Digital Audio Out (Optical)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a8e-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "1"
+                  }
+                ],
+                "isHero": false,
+                "name": "Ethernet (LAN)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a90-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "4"
+                  }
+                ],
+                "isHero": false,
+                "name": "HDMI",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3a9e-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "1/1(Common Use for Terrestrial)/0"
+                  }
+                ],
+                "isHero": false,
+                "name": "RF In (Terrestrial / Cable input / Satellite input)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3aa1-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "2 x USB-A"
+                  }
+                ],
+                "isHero": false,
+                "name": "USB",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A20-D0AA-E043-CBFEDFDD9136.f15618a0-3aa4-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes (Wi-Fi 5)"
+                  }
+                ],
+                "isHero": false,
+                "name": "Wi-Fi",
+                "range": false
+              }
+            ],
+            "name": "Connectivity"
+          },
+          {
+            "code": "F15618A0-3A21-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aa5-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "4 Bezel-less"
+                  }
+                ],
+                "isHero": false,
+                "name": "Bezel Type",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aa7-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Neo Slim"
+                  }
+                ],
+                "isHero": false,
+                "name": "Design",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aa9-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "CARBON SILVER"
+                  }
+                ],
+                "isHero": false,
+                "name": "Front Colour",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aab-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Flat look"
+                  }
+                ],
+                "isHero": false,
+                "name": "Slim Type",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.psp-ec0b7f02-8517-41f1-bda8-2ae8ba472512",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "ECLIPSE SILVER"
+                  }
+                ],
+                "isHero": false,
+                "name": "Stand Colour",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A21-D0AA-E043-CBFEDFDD9136.f15618a0-3aac-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "SHARP NECK HEXAGON"
+                  }
+                ],
+                "isHero": false,
+                "name": "Stand Type",
+                "range": false
+              }
+            ],
+            "name": "Design"
+          },
+          {
+            "code": "F15618A0-3A22-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A22-D0AA-E043-CBFEDFDD9136.f15618a0-3aae-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "1884 x 1118 x 191 mm"
+                  }
+                ],
+                "isHero": false,
+                "name": "Package Size (WxHxD)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A22-D0AA-E043-CBFEDFDD9136.f15618a0-3aaf-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "1670.0 x 1017.2 x 301.2 mm"
+                  }
+                ],
+                "isHero": false,
+                "name": "Set Size with Stand (WxHxD)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A22-D0AA-E043-CBFEDFDD9136.f15618a0-3ab0-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "1670.0 x 957.4 x 27.7 mm"
+                  }
+                ],
+                "isHero": false,
+                "name": "Set Size without Stand (WxHxD)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A22-D0AA-E043-CBFEDFDD9136.psp-fad8cabc-0d42-41e6-892c-68a1a8b308ee",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "416.9 x 301.2 mm"
+                  }
+                ],
+                "isHero": false,
+                "name": "Stand (Basic) (WxD)",
+                "range": false
+              }
+            ],
+            "name": "Dimension"
+          },
+          {
+            "code": "F15618A0-3A23-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A23-D0AA-E043-CBFEDFDD9136.f15618a0-3ab3-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "4K (3,840 x 2,160)"
+                  }
+                ],
+                "isHero": false,
+                "name": "Resolution",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A23-D0AA-E043-CBFEDFDD9136.f15618a0-3ab4-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "75\""
+                  }
+                ],
+                "isHero": false,
+                "name": "Screen Size",
+                "range": false
+              }
+            ],
+            "name": "Display"
+          },
+          {
+            "code": "F15618A0-3A25-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3a4c-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "Auto Power Off",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3aba-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "Eco Sensor",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3abb-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "5"
+                  }
+                ],
+                "isHero": false,
+                "name": "Energy Efficiency Class",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac1-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "300 W"
+                  }
+                ],
+                "isHero": false,
+                "name": "Power Consumption (Max)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac2-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "0.5 W"
+                  }
+                ],
+                "isHero": false,
+                "name": "Power Consumption (Stand-by)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac0-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "157.0 W"
+                  }
+                ],
+                "isHero": false,
+                "name": "Power Consumption (Typical)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac3-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "AC220-240V~ 50/60Hz"
+                  }
+                ],
+                "isHero": false,
+                "name": "Power Supply",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A25-D0AA-E043-CBFEDFDD9136.f15618a0-3ac4-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "576 kWh"
+                  }
+                ],
+                "isHero": false,
+                "name": "Yearly Power Consumption (EU standard)",
+                "range": false
+              }
+            ],
+            "name": "Power & Eco Solution"
+          },
+          {
+            "code": "F15618A0-3A28-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A28-D0AA-E043-CBFEDFDD9136.psp-c7b10ebf-5d9f-481e-9416-cc732bf321c4",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Ambient Mode+"
+                  }
+                ],
+                "isHero": false,
+                "name": "Ambient Mode",
+                "range": false
+              }
+            ],
+            "name": "Smart Feature"
+          },
+          {
+            "code": "F15618A0-3A2A-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.psp-028a6988-e1ee-471f-809d-2878a05fbdcd",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "Bixby",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.psp-15e3da28-7b2b-4d73-b010-8be34fb45e17",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "Far-Field Voice Interaction",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.psp-8e2990ef-1df0-4db1-a1fa-e1738cbbd25a",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "Samsung TV Plus",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.psp-0707ca9a-3bb0-4bc2-9a41-57c3b4a299c9",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  },
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "SmartThings Hub / Matter Hub / IoT-Sensor Functionality / Quick Remote",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2A-D0AA-E043-CBFEDFDD9136.f15618a0-3aea-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "Web Browser",
+                "range": false
+              }
+            ],
+            "name": "Smart Service"
+          },
+          {
+            "code": "F15618A0-3A2B-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2B-D0AA-E043-CBFEDFDD9136.f15618a0-3aec-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes"
+                  }
+                ],
+                "isHero": false,
+                "name": "Analog Tuner",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2B-D0AA-E043-CBFEDFDD9136.psp-25ed89e5-0ad2-44a0-a993-7385ee503377",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "HbbTV 2.0.3"
+                  }
+                ],
+                "isHero": false,
+                "name": "Data Broadcasting",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2B-D0AA-E043-CBFEDFDD9136.psp-d5f9a443-fa93-4874-bf5d-3f945c469055",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "DVB-T(T2 Ready)"
+                  }
+                ],
+                "isHero": false,
+                "name": "Digital Broadcasting",
+                "range": false
+              }
+            ],
+            "name": "Tuner/Broadcasting"
+          },
+          {
+            "code": "F15618A0-3A2C-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-2abb81b4-688b-420b-a4af-b1bc880569b5",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Quantum Matrix Technology"
+                  }
+                ],
+                "isHero": false,
+                "name": "Contrast",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-64490cdd-5403-4d7b-9282-8bf31b8d0b53",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Real Depth Enhancer Pro"
+                  }
+                ],
+                "isHero": false,
+                "name": "Contrast Enhancer",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-6549385c-2582-47fc-b488-9ecba37a0317",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Neo Quantum HDR+"
+                  }
+                ],
+                "isHero": false,
+                "name": "HDR (High Dynamic Range)",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-3def57d5-7549-4248-86d4-57edf4180c70",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Yes (ADAPTIVE/ GAMING)"
+                  }
+                ],
+                "isHero": false,
+                "name": "HDR 10+",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.f15618a0-3afd-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Ultimate UHD Dimming"
+                  }
+                ],
+                "isHero": false,
+                "name": "Micro Dimming",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.f15618a0-3b03-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "NQ4 AI Gen2 Processor"
+                  }
+                ],
+                "isHero": false,
+                "name": "Picture Engine",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-419130cd-c646-4aa2-a72b-d9b6f5b623c4",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "4K AI Upscaling"
+                  }
+                ],
+                "isHero": false,
+                "name": "Picture Upscale",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2C-D0AA-E043-CBFEDFDD9136.psp-1afed626-62b8-4295-a854-c141512c9094",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "Ultra Viewing Angle"
+                  }
+                ],
+                "isHero": false,
+                "name": "Viewing Angle",
+                "range": false
+              }
+            ],
+            "name": "Video"
+          },
+          {
+            "code": "F15618A0-3A2D-D0AA-E043-CBFEDFDD9136",
+            "features": [
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2D-D0AA-E043-CBFEDFDD9136.f15618a0-3b08-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "50.2 kg"
+                  }
+                ],
+                "isHero": false,
+                "name": "Package Weight",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2D-D0AA-E043-CBFEDFDD9136.f15618a0-3b09-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "39.7 kg"
+                  }
+                ],
+                "isHero": false,
+                "name": "Set Weight with Stand",
+                "range": false
+              },
+              {
+                "code": "auClassificationCatalog/1.0/F15618A0-3A2D-D0AA-E043-CBFEDFDD9136.f15618a0-3b0a-d0aa-e043-cbfedfdd9136",
+                "comparable": true,
+                "featureValues": [
+                  {
+                    "value": "34.1 kg"
+                  }
+                ],
+                "isHero": false,
+                "name": "Set Weight without Stand",
+                "range": false
+              }
+            ],
+            "name": "Weight"
+          }
+        ],
+        "code": "QA75QN90DAWXXY",
+        "color": {
+          "colorName": "Silver",
+          "formattedColor": "#c0c0c0",
+          "htmlColor": "c0c0c0"
+        },
+        "creationTime": "2024-12-17T02:58:40.372+0000",
+        "description": "Experience the Wow factor of Neo QLED 4K, with next-level gaming features and Mini LED backlighting technology for precise picture quality. Elevate your entertainment even further with smooth motion, a wide viewing angle, True Dolby Atmos sound and AI upscaling that adapts your content for optimal performance.",
+        "disablePriceRowSavingInfo": false,
+        "doNotOrder": false,
+        "ean": "8806095386362",
+        "exchangeableQuantity": 0,
+        "externalUrl": "/au/tvs/qled-tv/qn90d-75-inch-neo-qled-4k-smart-tv-qa75qn90dawxxy/",
+        "freeMonths": 0,
+        "giftOrBundleSelectionRequired": false,
+        "hasAddonProductAssigned": false,
+        "hasGiftSelection": false,
+        "hasTwoBackOrderDates": false,
+        "images": [
+          {
+            "altText": "75\" Neo QLED 4K QN90D Smart AI TV",
+            "format": "zoom",
+            "imageType": "PRIMARY",
+            "url": "https://images.samsung.com/is/image/samsung/p6pim/au/qa75qn90dawxxy/gallery/au-qled-qn90d-qa75qn90dawxxy-540641066?$ORIGIN_PNG$"
+          }
+        ],
+        "isBaseProductNew": false,
+        "isCEProduct": false,
+        "isCombinedSKUProduct": false,
+        "isIMProduct": false,
+        "isPreOrder": false,
+        "isReservationInEligible": false,
+        "isSecured": false,
+        "isSmartThingsEnabled": false,
+        "lastModifiedTime": "2026-12-09T04:16:55.920+0000",
+        "maxOrderQuantity": 0,
+        "memorySize": "",
+        "merchFlags": [
+          {
+            "code": "INTEREST FREE"
+          }
+        ],
+        "merchandisingFlags": [
+          "INTEREST FREE"
+        ],
+        "merchandisingText": "",
+        "minQuantityToPurchase": 0,
+        "name": "75\" Neo QLED 4K QN90D Smart AI TV",
+        "nameEn": "75\" Neo QLED 4K QN90D Smart AI TV",
+        "omniBase": "QA75QN90DAW",
+        "omniChannelFlag": false,
+        "omniDisplayName": "75\" Neo QLED 4K QN90D Smart AI TV",
+        "omniVariant": "QA75QN90DAWXXY",
+        "pimInfoSubtype": "QLED TV",
+        "positionOrderFlag": false,
+        "price": {
+          "currencyIso": "AUD",
+          "formattedValue": "$5,835.00",
+          "formattedValueNoCurrency": "5,835.00",
+          "priceType": "BUY",
+          "value": 5835
+        },
+        "productRating": "4.686",
+        "productReferences": [
+          {
+            "referenceType": "AVAILABLE_SERVICE",
+            "target": {
+              "code": "P-KT-NM5X72OC",
+              "disablePriceRowSavingInfo": false,
+              "doNotOrder": false,
+              "freeMonths": 0,
+              "isCEProduct": false,
+              "isIMProduct": false,
+              "isSecured": false,
+              "isSmartThingsEnabled": false,
+              "name": "CE SC+ for Qled Smart Tv",
+              "positionOrderFlag": false,
+              "price": {
+                "currencyIso": "AUD",
+                "formattedValue": "$100.00",
+                "formattedValueNoCurrency": "100.00",
+                "priceType": "BUY",
+                "value": 100
+              },
+              "showFinanceCalculator": false,
+              "timeSalePromotion": false,
+              "vatEligible": false
+            },
+            "groupId": 0,
+            "preselected": false
+          },
+          {
+            "referenceType": "AVAILABLE_SERVICE",
+            "target": {
+              "code": "T-TRADEUP",
+              "disablePriceRowSavingInfo": false,
+              "doNotOrder": false,
+              "freeMonths": 0,
+              "isCEProduct": false,
+              "isIMProduct": false,
+              "isSecured": false,
+              "isSmartThingsEnabled": false,
+              "name": "Trade Up",
+              "positionOrderFlag": false,
+              "price": {
+                "currencyIso": "AUD",
+                "formattedValue": "$0.00",
+                "formattedValueNoCurrency": "0.00",
+                "priceType": "FROM",
+                "value": 0
+              },
+              "showFinanceCalculator": false,
+              "timeSalePromotion": false,
+              "vatEligible": false
+            },
+            "groupId": 0,
+            "preselected": false
+          },
+          {
+            "referenceType": "STANDALONE_AVAILABLE_SERVICE",
+            "target": {
+              "code": "P-KT-NM5X72OC-STANDALONE",
+              "disablePriceRowSavingInfo": false,
+              "doNotOrder": false,
+              "freeMonths": 0,
+              "isCEProduct": false,
+              "isIMProduct": false,
+              "isSecured": false,
+              "isSmartThingsEnabled": false,
+              "name": "Samsung Care+",
+              "positionOrderFlag": false,
+              "price": {
+                "currencyIso": "AUD",
+                "formattedValue": "$250.00",
+                "formattedValueNoCurrency": "250.00",
+                "priceType": "BUY",
+                "value": 250
+              },
+              "showFinanceCalculator": false,
+              "timeSalePromotion": false,
+              "vatEligible": false
+            },
+            "groupId": 0,
+            "preselected": false
+          }
+        ],
+        "productType": "NORMAL",
+        "purchasable": true,
+        "pviSubType": "QLED",
+        "pviType": "TV",
+        "pviTypeSubtype": "TV/QLED",
+        "ramSize": "",
+        "rank": 0,
+        "returnableQuantity": 0,
+        "rrpPrice": {
+          "currencyIso": "AUD",
+          "formattedValue": "$5,835.00",
+          "formattedValueNoCurrency": "5,835.00",
+          "priceType": "BUY",
+          "value": 5835
+        },
+        "salesStatus": "PURCHASABLE",
+        "showFinanceCalculator": false,
+        "showSizingPrice": false,
+        "size": "75\"",
+        "stock": {
+          "stockLevel": 999,
+          "stockLevelStatus": "inStock"
+        },
+        "timeSalePromotion": false,
+        "url": "",
+        "vatEligible": false
+      },
+      "quantity": 1,
+      "rddDate": "03 Dec 2027",
+      "requestedDeliveryDate": "2027-12-03T00:00:00.000+0000",
+      "returnAsnTrackingInfo": [],
+      "returnableQty": 0,
+      "returnableQuantity": 0,
+      "reversedVatAmount": {
+        "currencyIso": "AUD",
+        "formattedValue": "$0.00",
+        "formattedValueNoCurrency": "0.00",
+        "priceType": "BUY",
+        "value": 0
+      },
+      "reviewed": false,
+      "rewardProportionateAmount": 0,
+      "rrp": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,835.00",
+        "formattedValueNoCurrency": "5,835.00",
+        "priceType": "BUY",
+        "value": 5835
+      },
+      "rrpValue": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,835.00",
+        "formattedValueNoCurrency": "5,835.00",
+        "priceType": "BUY",
+        "value": 5835
+      },
+      "selectedAddedServices": [],
+      "selectedDeliveryMode": {
+        "active": true,
+        "additionalFields": [],
+        "autoApplySelection": false,
+        "clickAndCollect": false,
+        "code": "standard-au-road-CE",
+        "componentId": "standard-au-road-CE-fragment",
+        "defaultSelected": true,
+        "deliveryCost": {
+          "currencyIso": "AUD",
+          "formattedValue": "$0.00",
+          "formattedValueNoCurrency": "0.00",
+          "priceType": "BUY",
+          "value": 0
+        },
+        "deliveryLeadDatePickerEnabled": false,
+        "deliveryServices": [
+          {
+            "allowMultipleDeliveryService": true,
+            "code": "au-removal",
+            "currency": {
+              "active": true,
+              "isocode": "AUD",
+              "name": "Australian Dollar",
+              "symbol": "$"
+            },
+            "deliveryServiceCost": {
+              "currencyIso": "AUD",
+              "formattedValue": "$49.00",
+              "formattedValueNoCurrency": "49.00",
+              "priceType": "BUY",
+              "value": 49
+            },
+            "description": "This is the service description and may take up a lot of space to I need to test the length",
+            "displayCalendar": false,
+            "enableSeparateServiceDate": false,
+            "exclusiveSelection": false,
+            "hideDMCalender": false,
+            "hideDeliveryService": false,
+            "independentSection": true,
+            "isTradeUpRequired": false,
+            "mandatoryDeliveryService": false,
+            "name": "Removal appliance",
+            "net": false,
+            "price": {
+              "currencyIso": "AUD",
+              "formattedValue": "$49.00",
+              "formattedValueNoCurrency": "49.00",
+              "priceType": "BUY",
+              "value": 49
+            },
+            "selectedServices": false,
+            "tax": {
+              "absolute": false,
+              "code": "au-delivery-cost-tax",
+              "value": 10
+            },
+            "termsAndConditions": []
+          }
+        ],
+        "deliveryStandard": "",
+        "deliveryTimeSlotDescription": "Test",
+        "description": "Delivery on the day and to the room of your choice, Monday to Friday",
+        "digitalDeliveryMode": false,
+        "disableDispatchNotification": false,
+        "disableForBackOrder": false,
+        "disableForPreorder": false,
+        "discountedCost": {
+          "currencyIso": "AUD",
+          "formattedValue": "$0.00",
+          "formattedValueNoCurrency": "0.00",
+          "priceType": "SPECIAL",
+          "value": 0
+        },
+        "displayCalendar": true,
+        "displayTrackingReference": false,
+        "dmNameTaggingEnabled": false,
+        "etaTextPriority": 0,
+        "expressDelivery": false,
+        "externalVendorWarehouse": false,
+        "forceSelectedRDDResetOnPostalCodeChange": false,
+        "gerpSProcInd": "NORM",
+        "gerpShippingCondition": "D2",
+        "grayedOut": false,
+        "hideOnWebsite": false,
+        "hideRequestedDeliveryDate": false,
+        "installationDeliveryMode": false,
+        "isAlternativeDeliveryMode": false,
+        "isCutOffTimeExceeded": false,
+        "isDeliveryTimeSlotSelectionEnabled": false,
+        "isExternalDeliveryTimeSlotEnabled": false,
+        "isLargeItemDeliveryMode": false,
+        "isSupportDelivery": false,
+        "leadDaysForDatePicker": 0,
+        "linkText": "Please read important delivery information and requirements",
+        "longDescription": "Delivery on the day and to the room of your choice, Monday to Friday",
+        "maxDeliveryDays": 0,
+        "minDeliveryDays": 0,
+        "name": "Standard Delivery - Drop Off Service Only",
+        "preventGrouping": false,
+        "promotionalDeliveryMode": false,
+        "requestedDeliveryDate": "03 Dec, 2027",
+        "requireDeliveryServiceSelection": false,
+        "requireDeliveryServiceSelectionIfPresent": false,
+        "sameDay": false,
+        "scheduleEnabled": false,
+        "selectWithoutTimeSlotCalendarEnabled": false,
+        "selected": false,
+        "sfsPickUpInStore": false,
+        "shipFromStore": false,
+        "shipToStore": false,
+        "summary": "<p style=\"font-family:calibri\"><b>Delivery and Access Requirements</b></p><br> <p style=\"font-family:calibri\">Delivery of large items requires special access. To avoid delays or failed deliveries, please review the requirements below and confirm that your property can accommodate the product before placing your order.</p><br> <p style=\"font-family:calibri\"><b>What's included with your delivery</b></p> <ul><li>Delivery to your room of choice</li> <li>The unboxing of your product and placing in an approriate position</li> <li>Removal of all packaing</li></ul> <p style=\"font-family:calibri\"><b>Note</b> Delivery does not include wall mount installation or connection of other devices.</p> <p style=\"font-family:calibri\">Before placing your order, please confirm the following:</p></br> <p style=\"font-family:calibri\"><b>Floor Limitations</b></p> <ul><li>Standard delivery is provided to the ground floor only, unless a suitable lift is available.</li> <li>Delivery staff cannot carry the TV upstairs due to safety and size restrictions.</li> <li>Delivery will not proceed if access is deemed unsafe (e.g., steep stairs, slippery floors, insufficient space).</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li> <li>The TV will not be unboxed during the delivery process in order to prevent damage.</li> <li>Please allow extra time, as handling this item is more complex than standard deliveries.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Houses</b></p> <ul><li>Ensure all doorways, hallways, and access points can accommodate the TV box (2.7 m x 1.7 m).</li> <li>Corridors and hallways must have a minimum width of 1.7 m to allow turning and positioning.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li></ul></p> <p style=\"font-family:calibri\"><b>Access & Entry Requirements for Apartments:</b></p> <ul><li>If apartments are not on the ground floor, they must have a suitable lift that accommodates the TV box size (2.7 m x 1.7 m).</li> <li>Deliveries may not be possible in narrow corridors or hallways without turning space.</li> <li>Pathways must be clear of obstacles such as furniture, plants, or vehicles.</li> <li>Delivery cannot be made through windows, balconies, or roof access.</li></ul></p>",
+        "supportRequestDeliveryDates": true,
+        "termsAndConditions": [
+          {
+            "code": "standard-au-road-CE-opt-in",
+            "content": "<p>I confirm that I have measured for the correct placement of the product(s) and that this order is not eligible for a change-of-mind return.</p>",
+            "priority": 1,
+            "required": true,
+            "type": "OPT_IN"
+          }
+        ],
+        "tooltip": "You will receive a call to confirm a time and date.",
+        "walkOut": false
+      },
+      "selectedDeliveryServices": [],
+      "selectedProductBenefits": [],
+      "serviceEntry": false,
+      "showPriceDrop": false,
+      "specialDiscountLabel": "",
+      "specialPriceEntry": false,
+      "standaloneServiceEntry": false,
+      "statusSummaryMap": [],
+      "supportsTradeInSubsidy": false,
+      "taxValues": [
+        {
+          "absolute": false,
+          "additionalFee": false,
+          "appliedValue": {
+            "currencyIso": "AUD",
+            "formattedValue": "$530.45",
+            "formattedValueNoCurrency": "530.45",
+            "priceType": "TAX",
+            "value": 530.45455
+          },
+          "code": "au-gst-tax",
+          "hasInsurance": false,
+          "hasSim": false,
+          "isocode": "AUD",
+          "replacement": false,
+          "value": 10
+        }
+      ],
+      "timeSalePromotion": false,
+      "totalBasePrice": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,835.00",
+        "formattedValueNoCurrency": "5,835.00",
+        "priceType": "BUY",
+        "value": 5835
+      },
+      "totalPrice": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,835.00",
+        "formattedValueNoCurrency": "5,835.00",
+        "priceType": "BUY",
+        "value": 5835
+      },
+      "totalPricePerQty": 5835,
+      "totalPriceWithoutTradeInDiscounts": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,835.00",
+        "formattedValueNoCurrency": "5,835.00",
+        "priceType": "BUY",
+        "value": 5835
+      },
+      "totalPriceWithoutVat": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,304.55",
+        "formattedValueNoCurrency": "5,304.55",
+        "priceType": "BUY",
+        "value": 5304.5454
+      },
+      "totalRrpPrice": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,835.00",
+        "formattedValueNoCurrency": "5,835.00",
+        "priceType": "BUY",
+        "value": 5835
+      },
+      "totalSaveDiscountValue": {
+        "currencyIso": "AUD",
+        "formattedValue": "$0.00",
+        "formattedValueNoCurrency": "0.00",
+        "priceType": "BUY",
+        "value": 0
+      },
+      "totalTradeInAmount": {
+        "currencyIso": "AUD",
+        "formattedValue": "$0.00",
+        "formattedValueNoCurrency": "0.00",
+        "priceType": "BUY",
+        "value": 0
+      },
+      "totalVatReversedSavings": {
+        "currencyIso": "AUD",
+        "formattedValue": "$0.00",
+        "formattedValueNoCurrency": "0.00",
+        "priceType": "BUY",
+        "value": 0
+      },
+      "tradeInCashBackValue": {
+        "currencyIso": "AUD",
+        "formattedValue": "$0.00",
+        "formattedValueNoCurrency": "0.00",
+        "priceType": "BUY",
+        "value": 0
+      },
+      "tradeInPromotionDiscountAllowedWithPromotion": true,
+      "tradeinDiscountValue": 0,
+      "uid": "58357804",
+      "updateable": true,
+      "vatReversed": false,
+      "vendorInfoList": [],
+      "warrantyCertificateFile": "",
+      "warrantyEntry": false,
+      "withheldAmount": 0,
+      "zeroActionEntry": false
+    }
+  ],
+  "existsLeasingCustomerPage": false,
+  "expensiveProductIsPreOrder": false,
+  "externalCouponEligible": false,
+  "guid": "e56a3dfa-cd8d-4b28-8c17-d80a745477fa",
+  "hasCancellableProducts": false,
+  "hasExchangeableProducts": false,
+  "hasMultipleConsignment": false,
+  "hasPreOrderTradeInEnabled": false,
+  "hasReservationProduct": false,
+  "hasReturnableProducts": false,
+  "hasTradeIn": false,
+  "hasTradeUp": false,
+  "hasWarranty": false,
+  "hideTitle": false,
+  "isAfterPay": false,
+  "isContainInstallmentBenefits": false,
+  "isEupOrder": false,
+  "isEvollis": false,
+  "isExpertCareStandaloneService": false,
+  "isExpertCleaningStandaloneService": false,
+  "isFullAmountPaid": false,
+  "isGERPNonVatPartnerEnabled": false,
+  "isGiftingOrder": false,
+  "isInstallmentOrder": false,
+  "isLeasing": false,
+  "isMXProductsCart": false,
+  "isReadyToPayRemaining": false,
+  "isReturnAllowed": false,
+  "isRnplOrder": false,
+  "isSMBVatReversalDisplayEnabled": false,
+  "isSmbStoreAutoComplete": false,
+  "isTierEnabled": true,
+  "isTieredDiscountEnabled": true,
+  "isTokenHadPaid": false,
+  "isWarrantyStandaloneProductOnlyV2Flow": false,
+  "isWithdrawAllowed": false,
+  "maxFileUploadLimit": 0,
+  "minFileUploadLimit": 0,
+  "net": false,
+  "netSubTotal": {
+    "currencyIso": "AUD",
+    "formattedValue": "$5,304.55",
+    "formattedValueNoCurrency": "5,304.55",
+    "priceType": "BUY",
+    "value": 5304.55
+  },
+  "netTotalPrice": {
+    "currencyIso": "AUD",
+    "formattedValue": "$5,304.55",
+    "formattedValueNoCurrency": "5,304.55",
+    "priceType": "BUY",
+    "value": 5304.55
+  },
+  "nonCalendarLeadTimeEnabled": false,
+  "orderDiscounts": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "formattedValueNoCurrency": "0.00",
+    "priceType": "BUY",
+    "value": 0
+  },
+  "pickupItemsQuantity": 0,
+  "pickupOrderGroups": [],
+  "preReserve": false,
+  "productDiscounts": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "formattedValueNoCurrency": "0.00",
+    "priceType": "BUY",
+    "value": 0
+  },
+  "redeemedVouchers": [],
+  "returnExternalFormEnabled": false,
+  "returnReviewCSAgentEnabled": false,
+  "showEupCTA": false,
+  "showSCPlusCTA": false,
+  "site": "au",
+  "splitRequested": false,
+  "store": "au",
+  "subTotal": {
+    "currencyIso": "AUD",
+    "formattedValue": "$5,835.00",
+    "formattedValueNoCurrency": "5,835.00",
+    "priceType": "BUY",
+    "value": 5835
+  },
+  "subTotalBasePrice": {
+    "currencyIso": "AUD",
+    "formattedValue": "$5,835.00",
+    "value": 5835
+  },
+  "totalDiscounts": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "formattedValueNoCurrency": "0.00",
+    "priceType": "BUY",
+    "value": 0
+  },
+  "totalEtiCashbackDiscount": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "formattedValueNoCurrency": "0.00",
+    "priceType": "BUY",
+    "value": 0
+  },
+  "totalEtiInstantDiscount": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "formattedValueNoCurrency": "0.00",
+    "priceType": "BUY",
+    "value": 0
+  },
+  "totalItems": 1,
+  "totalPrice": {
+    "currencyIso": "AUD",
+    "formattedValue": "$5,835.00",
+    "formattedValueNoCurrency": "5,835.00",
+    "priceType": "BUY",
+    "value": 5835
+  },
+  "totalPriceWithTax": {
+    "currencyIso": "AUD",
+    "formattedValue": "$5,835.00",
+    "formattedValueNoCurrency": "5,835.00",
+    "priceType": "BUY",
+    "value": 5835
+  },
+  "totalPriceWithoutDeliveryCost": {
+    "currencyIso": "AUD",
+    "formattedValue": "$5,835.00",
+    "formattedValueNoCurrency": "5,835.00",
+    "priceType": "BUY",
+    "value": 5835
+  },
+  "totalProviderTradeInDiscount": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "formattedValueNoCurrency": "0.00",
+    "priceType": "BUY",
+    "value": 0
+  },
+  "totalTax": {
+    "currencyIso": "AUD",
+    "formattedValue": "$530.45",
+    "formattedValueNoCurrency": "530.45",
+    "priceType": "BUY",
+    "value": 530.45
+  },
+  "tradeInCashBackValue": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "formattedValueNoCurrency": "0.00",
+    "priceType": "BUY",
+    "value": 0
+  },
+  "tradeInDiscountValue": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "formattedValueNoCurrency": "0.00",
+    "priceType": "BUY",
+    "value": 0
+  },
+  "tradeUpTotalDiscountAmount": {
+    "currencyIso": "AUD",
+    "formattedValue": "$0.00",
+    "value": 0
+  },
+  "updateAddressAllowed": false,
+  "user": {
+    "name": "anonymous anonymous",
+    "uid": "anonymous"
+  },
+  "vatReverseThresholdExceeded": false,
+  "bankCardDisclaimerCartLimitEnabled": false,
+  "blockCheckoutForService": false,
+  "canAddBuyAndTryExternalService": false,
+  "canAddFairownFlexExternalService": false,
+  "canAddInsuranceExternalService": true,
+  "canAddReplenishmentExternalService": false,
+  "canAddSamsungCareMonthlyIfReplenishmentAdded": true,
+  "canAddSimExternalService": true,
+  "canAddTradeInExternalService": true,
+  "canAddTradeUpExternalService": true,
+  "canAddUpgradeEnrollmentExternalService": true,
+  "cartTotalsSummaryAttributes": [
+    {
+      "externalService": false,
+      "insurance": false,
+      "mcs": false,
+      "name": "subTotalBeforeDiscount",
+      "sdc": false,
+      "tms": false,
+      "value": {
+        "currencyIso": "AUD",
+        "formattedValue": "$5,835.00",
+        "value": 5835
+      },
+      "warranty": false
+    },
+    {
+      "externalService": false,
+      "group": "DELIVERY_0",
+      "insurance": false,
+      "localizedName": "Standard Delivery - Drop Off Service Only",
+      "mcs": false,
+      "name": "Standard Delivery - Drop Off Service Only",
+      "sdc": false,
+      "tms": false,
+      "value": {
+        "currencyIso": "AUD",
+        "formattedValue": "$0.00",
+        "formattedValueNoCurrency": "0.00",
+        "priceType": "BUY",
+        "value": 0
+      },
+      "warranty": false
+    }
+  ],
+  "checksum": "596be0047bb316d4eb5d29fd58b77253a9f71dee41383085b64b3079bc01bafb",
+  "containsOnlyDigitalDelivery": false,
+  "containsPreOrderItem": false,
+  "customerLeasingJourney": false,
+  "deliveryPostalCode": "2000",
+  "disableEditCart": false,
+  "farthestDeliveryDate": "2027-12-01T07:31:31.000+0000",
+  "farthestDeliveryDateFormatted": "01 Dec 2027",
+  "focSplitCombineFeatureEnabled": false,
+  "giftSelectionEnabled": false,
+  "has3PAProduct": false,
+  "hasZeroPriceEntry": false,
+  "installments": 0,
+  "interimEmail": false,
+  "irbmCheckoutValidation": false,
+  "isBroadbandCart": false,
+  "isCartContainsCEProd": false,
+  "isContactlessPayment": false,
+  "isEPDSCart": false,
+  "isEPDSOrder": false,
+  "isExpressWalkoutSelected": false,
+  "isFINMandatoryForB2C": false,
+  "isGiftingEligible": false,
+  "isInvoiceOptionDisabled": false,
+  "isLineShoppingCart": false,
+  "isNekoposDelivery": false,
+  "isOfferProductCampaignEnabled": false,
+  "isPhoneMandatory": false,
+  "isPromotionPreview": false,
+  "isReservedOnline": false,
+  "isRestoreMainCartEnabled": false,
+  "isSharedCart": false,
+  "isShipToStoreSupported": false,
+  "isSimPlanCart": false,
+  "isStandaloneSCCart": false,
+  "isStandaloneSCMixedCart": false,
+  "isUpgradeEnrollment": false,
+  "isVspOrder": false,
+  "isWalkoutDeliveryEligible": false,
+  "messages": [
+    {
+      "key": "OPTIONAL_INFO",
+      "value": []
+    },
+    {
+      "key": "ERROR",
+      "value": []
+    },
+    {
+      "key": "INFO",
+      "value": []
+    }
+  ],
+  "potentialOrderPromotions": [],
+  "potentialProductPromotions": [],
+  "prePurchaseGuestAllowed": false,
+  "preReserveCoupons": [],
+  "preselectedPaymentMode": "",
+  "priceMatchSupported": false,
+  "requiresTvLicense": false,
+  "rewardJoinLink": "https://p6-pre-qa2.samsung.com/au/mypage/rewards/",
+  "rewardsBannerEnabled": false,
+  "rewardsBannerTextDisclaimer": false,
+  "rewardsBannerTextEnabled": false,
+  "rewardsComboTextEnabled": false,
+  "rewardsEnrollment": false,
+  "samsungFlexAddToCartByPassTNC": false,
+  "shouldDisplayBopisGift": true,
+  "showVerifyButton": false,
+  "showWorkId": false,
+  "singpassLogin": false,
+  "storeAgentManager": false,
+  "success": false,
+  "totalUnitCount": 1,
+  "vatAdjustmentApplied": false,
+  "warrantyOnly": false,
+  "zeroPriceEntriesCount": 0
+}

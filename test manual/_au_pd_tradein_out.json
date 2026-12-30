@@ -1,0 +1,206 @@
+{
+  "hits": [
+    {
+      "path": "/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-128gb-sm-a576bzvoats/buy/",
+      "status": 200,
+      "title": "Buy Galaxy A57 5G Awesome Lilac 128 GB | Samsung Australia",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-128gb-sm-a576bzvoats/buy/",
+      "hasNode": true,
+      "visible": false,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s25/buy/",
+      "status": 200,
+      "title": "Buy the new Galaxy S25+, S25 | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s25/buy/",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s25/buy/?modelCode=SM-S931BZKFATS",
+      "status": 200,
+      "title": "Buy the new Galaxy S25+, S25 | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s25/buy/?modelCode=SM-S931BZKFATS",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s25-ultra/buy/",
+      "status": 200,
+      "title": "Buy Galaxy S25 Ultra & S25 Edge | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s25-ultra/buy/",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s25-ultra/buy/?modelCode=SM-S938BZKFATS",
+      "status": 200,
+      "title": "Buy Galaxy S25 Ultra & S25 Edge | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s25-ultra/buy/?modelCode=SM-S938BZKFATS",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s26-ultra/buy/?modelCode=SM-S948BZKAATS",
+      "status": 200,
+      "title": "Buy Samsung Galaxy S26 Ultra – Price, Deals & Offers | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s26-ultra/buy/?modelCode=SM-S948BZKAATS",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/tablets/galaxy-tab-s10/buy/",
+      "status": 200,
+      "title": "Buy Galaxy Tab S10+, S10 Ultra | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/tablets/galaxy-tab-s10/buy/",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    }
+  ],
+  "results": [
+    {
+      "path": "/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-128gb-sm-a576bzvoats/buy/",
+      "status": 200,
+      "title": "Buy Galaxy A57 5G Awesome Lilac 128 GB | Samsung Australia",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-128gb-sm-a576bzvoats/buy/",
+      "hasNode": true,
+      "visible": false,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-a57/buy/",
+      "status": 200,
+      "title": "Buy new Galaxy A57 5G - Price & Offers | Samsung Australia",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-a57/buy/",
+      "hasNode": false,
+      "visible": false,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-a56/buy/",
+      "status": 404,
+      "title": "error | Samsung Australia",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-a56/buy/",
+      "hasNode": false,
+      "visible": false,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s25/buy/",
+      "status": 200,
+      "title": "Buy the new Galaxy S25+, S25 | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s25/buy/",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s25/buy/?modelCode=SM-S931BZKFATS",
+      "status": 200,
+      "title": "Buy the new Galaxy S25+, S25 | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s25/buy/?modelCode=SM-S931BZKFATS",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s25-ultra/buy/",
+      "status": 200,
+      "title": "Buy Galaxy S25 Ultra & S25 Edge | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s25-ultra/buy/",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s25-ultra/buy/?modelCode=SM-S938BZKFATS",
+      "status": 200,
+      "title": "Buy Galaxy S25 Ultra & S25 Edge | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s25-ultra/buy/?modelCode=SM-S938BZKFATS",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-s26-ultra/buy/?modelCode=SM-S948BZKAATS",
+      "status": 200,
+      "title": "Buy Samsung Galaxy S26 Ultra – Price, Deals & Offers | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s26-ultra/buy/?modelCode=SM-S948BZKAATS",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-z-flip6/buy/",
+      "status": 404,
+      "title": "error | Samsung Australia",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-z-flip6/buy/",
+      "hasNode": false,
+      "visible": false,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-z-fold6/buy/",
+      "status": 404,
+      "title": "error | Samsung Australia",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-z-fold6/buy/",
+      "hasNode": false,
+      "visible": false,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/tablets/galaxy-tab-s10/buy/",
+      "status": 200,
+      "title": "Buy Galaxy Tab S10+, S10 Ultra | Price & Deals | Samsung AU",
+      "url": "https://p6-pre-qa2.samsung.com/au/tablets/galaxy-tab-s10/buy/",
+      "hasNode": true,
+      "visible": true,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-z-flip6/buy/?modelCode=SM-F741BLBAATS",
+      "status": 404,
+      "title": "error | Samsung Australia",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-z-flip6/buy/?modelCode=SM-F741BLBAATS",
+      "hasNode": false,
+      "visible": false,
+      "defaultModelCode": null,
+      "loginWall": false
+    },
+    {
+      "path": "/au/smartphones/galaxy-z-fold6/buy/?modelCode=SM-F956BLIFATS",
+      "status": 404,
+      "title": "error | Samsung Australia",
+      "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-z-fold6/buy/?modelCode=SM-F956BLIFATS",
+      "hasNode": false,
+      "visible": false,
+      "defaultModelCode": null,
+      "loginWall": false
+    }
+  ]
+}

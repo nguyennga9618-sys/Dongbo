@@ -1,0 +1,259 @@
+{
+  "type": "externalServiceDetailWsDTO",
+  "serviceProductBranchGroup": {
+    "addedServiceConfig": {
+      "configParameters": {
+        "entry": [
+          {
+            "key": "activateNewCXFlow",
+            "value": "true"
+          },
+          {
+            "key": "activateNewCXFlowTradeInPrice",
+            "value": "true"
+          },
+          {
+            "key": "activateOnSecondGI",
+            "value": "true"
+          },
+          {
+            "key": "applySingleAdditionalDiscountForStackable",
+            "value": "true"
+          },
+          {
+            "key": "consignmentFI",
+            "value": "true"
+          },
+          {
+            "key": "consignmentFIRequired",
+            "value": "true"
+          },
+          {
+            "key": "customTradeIn",
+            "value": "TRADE_IN_STEPS_AU"
+          },
+          {
+            "key": "deviceConditionAUTradein",
+            "value": "true"
+          },
+          {
+            "key": "disableLegacyFlowForImeiValidation",
+            "value": "true"
+          },
+          {
+            "key": "disableWelcomeScreen",
+            "value": "true"
+          },
+          {
+            "key": "displayManualSearchFilterDevice",
+            "value": "true"
+          },
+          {
+            "key": "erpCostCenter",
+            "value": "C4601230"
+          },
+          {
+            "key": "erpSoldTo",
+            "value": "3193179"
+          },
+          {
+            "key": "erpTradeInAdvancedReceivedAccount",
+            "value": "21433100"
+          },
+          {
+            "key": "erpTradeInAdvancedReceivedReconcileAccount",
+            "value": "21433100"
+          },
+          {
+            "key": "erpTradeInReconcileAccount",
+            "value": "12010569"
+          },
+          {
+            "key": "fiOnSecondGI",
+            "value": "true"
+          },
+          {
+            "key": "hideServiceProductCode",
+            "value": "true"
+          },
+          {
+            "key": "instantDiscount",
+            "value": "true"
+          },
+          {
+            "key": "instantDiscountFromAPI",
+            "value": "true"
+          },
+          {
+            "key": "isDeviceFilterFlowEnabled",
+            "value": "true"
+          },
+          {
+            "key": "isExchangeTradeInEndpoint",
+            "value": "false"
+          },
+          {
+            "key": "isExternalServicePriceInfo",
+            "value": "false"
+          },
+          {
+            "key": "isTradeInV7Enabled",
+            "value": "true"
+          },
+          {
+            "key": "isTwoStepProcess",
+            "value": "true"
+          },
+          {
+            "key": "learnMoreUrl",
+            "value": "https://www.samsung.com/au/trade-in/"
+          },
+          {
+            "key": "manualSearchCloseOnBackBtn",
+            "value": "true"
+          },
+          {
+            "key": "newAUFlow",
+            "value": "true"
+          },
+          {
+            "key": "omni.base.",
+            "value": "TRADE-IN"
+          },
+          {
+            "key": "omni.base.en",
+            "value": "TRADE-IN"
+          },
+          {
+            "key": "omni.baseen",
+            "value": "TRADE_IN"
+          },
+          {
+            "key": "omni.display.name.en",
+            "value": "TRADE-IN"
+          },
+          {
+            "key": "omni.variant.",
+            "value": "TRADE-IN"
+          },
+          {
+            "key": "omni.variant.en",
+            "value": "TRADE-IN"
+          },
+          {
+            "key": "pim.information.product.subtype.",
+            "value": "trade-in"
+          },
+          {
+            "key": "pim.information.product.subtype.au",
+            "value": "trade-in"
+          },
+          {
+            "key": "pim.information.product.subtype.en",
+            "value": "trade-in"
+          },
+          {
+            "key": "pvi.type.subtype.",
+            "value": "shop program/trade-in"
+          },
+          {
+            "key": "pvi.type.subtype.au",
+            "value": "shop program/trade-in"
+          },
+          {
+            "key": "pvi.type.subtype.en",
+            "value": "shop program/trade-in"
+          },
+          {
+            "key": "secondFISoldTo",
+            "value": "3193179"
+          },
+          {
+            "key": "selectionDataSort",
+            "value": "deviceType:NAME_ASC,brandName:BRAND,modelName:PRIORITY_PRICE_DESC,storage:PRICE_DESC"
+          },
+          {
+            "key": "selectionUnavailableByDefault",
+            "value": "true"
+          },
+          {
+            "key": "showChangeButtonStackable",
+            "value": "false"
+          },
+          {
+            "key": "showChangeButtonStackableCheckout",
+            "value": "true"
+          },
+          {
+            "key": "skipConsignmentFIForReplacement",
+            "value": "true"
+          },
+          {
+            "key": "skipImeiValidation",
+            "value": "true"
+          },
+          {
+            "key": "stackableTradeinEnabled",
+            "value": "false"
+          },
+          {
+            "key": "supportedExternalServiceFIPosting",
+            "value": "false"
+          },
+          {
+            "key": "tradeInConsignmentFiEmployeeCode",
+            "value": "0040ZA2575"
+          },
+          {
+            "key": "tradeInIdMaxLength",
+            "value": "8"
+          },
+          {
+            "key": "tradeInIdMaxLengthActivated",
+            "value": "true"
+          },
+          {
+            "key": "usesQuestionEvaluation",
+            "value": "true"
+          },
+          {
+            "key": "variantFormatByProvider",
+            "value": "VariantReturnSKU"
+          }
+        ]
+      },
+      "hideCTA": false,
+      "infoLink": {
+        "name": "Learn more",
+        "url": "https://www.samsung.com/au/trade-in/"
+      },
+      "mandatory": false,
+      "maxLimitPerLine": 1,
+      "maxLineItemPerOrder": 2,
+      "maxPerOrder": 2,
+      "maxServiceLimitPerLine": 1,
+      "provider": "ASURION",
+      "serviceCardinality": "SINGLE",
+      "serviceType": "TRADE_IN"
+    },
+    "serviceCategory": {
+      "categoryType": "NAV",
+      "code": "tradein",
+      "description": "Trade-in for OLD phone",
+      "externalServiceType": "TRADE_IN",
+      "features": [],
+      "image": {
+        "url": "/medias/trade-in-icon-phase2.svg?context=bWFzdGVyfHJvb3R8NDY5fGltYWdlL3N2Zyt4bWx8YUdNNEwyZ3pNUzg1T0RBek5qYzVNems1T1RZMkwzUnlZV1JsTFdsdUxXbGpiMjR0Y0doaGMyVXlMbk4yWnd8NDBjOTA5MzNhZjczMGU2NjcwNGU5OTQ1ZTUyYTQyMWU2NzliZWVkOTgwZWUyZTBhNzBlNDI1Nzk3ZjEzZDkzOQ"
+      },
+      "name": "Trade In",
+      "order": "null",
+      "priority": 10,
+      "sequence": 0,
+      "serviceSku": false,
+      "unavailable": false,
+      "url": "/Trade-In/c/tradein"
+    },
+    "serviceProducts": []
+  },
+  "validity": false
+}

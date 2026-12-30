@@ -8,6 +8,7 @@ import { ConfigCollection } from './config';
 import { StockLevelCollection } from './stock_level';
 import { ProductCollection } from './product';
 import { PriceCollection } from './price';
+import { OrderCollection } from '../.cursor/Dongbo/order';
 
 /**
  * HAC (Hybris Administration Console) client - runs Groovy scripts with the Backoffice account.
@@ -23,6 +24,7 @@ export default class HAC {
     stockLevel: StockLevelCollection;
     product: ProductCollection;
     price: PriceCollection;
+    order: OrderCollection;
 
     constructor(readonly context: Context) {
         this.url = context.boURL.replace(/\/backoffice$/, '/hac');
@@ -31,6 +33,7 @@ export default class HAC {
         this.stockLevel = new StockLevelCollection(this);
         this.product = new ProductCollection(this);
         this.price = new PriceCollection(this);
+        this.order = new OrderCollection(this);
     }
 
     /** HAC answers well past the project's 20s actionTimeout when the node is cold. */
@@ -111,5 +114,56 @@ export default class HAC {
         const data = await res.json();
         if (data.stacktraceText) throw new Error(`[HAC] Groovy execution error: ${data.stacktraceText.split('\n', 2).join('\n')}`);
         return data.executionResult;
+    }
+
+    private cronjobStatusScript(code: string) {
+        return `
+            import groovy.json.JsonOutput
+            def cronJob = cronJobService.getCronJob("${code}")
+            if (cronJob == null) throw new IllegalArgumentException("Cronjob not found: ${code}")
+            modelService.refresh(cronJob)
+            def fmt = new java.text.SimpleDateFormat("MMM d, yyyy, h:mm:ss a", java.util.Locale.US)
+            return JsonOutput.toJson([
+                status: cronJob.status?.toString(),
+                result: cronJob.result?.toString(),
+                started: cronJob.startTime?.time ?: 0,
+                lastStartTime: cronJob.startTime ? fmt.format(cronJob.startTime) : null,
+                lastEndTime: cronJob.endTime ? fmt.format(cronJob.endTime) : null
+            ])
+        `;
+    }
+
+    async runCronjob(code: string) {
+        console.log(`[HAC] Running cronjob ${code}`);
+        const before = JSON.parse(await this.executeGroovy(this.cronjobStatusScript(code))) as { started: number };
+        await this.executeGroovy(`
+            def cronJob = cronJobService.getCronJob("${code}")
+            cronJobService.performCronJob(cronJob, false)
+        `);
+        const deadline = Date.now() + 300000;
+        let result: { status: string; result: string; started: number; lastStartTime?: string; lastEndTime?: string } | undefined;
+        while (Date.now() < deadline) {
+            await new Promise(resolve => setTimeout(resolve, 5000));
+            const current = JSON.parse(await this.executeGroovy(this.cronjobStatusScript(code))) as typeof result;
+            if (Number(current!.started) > Number(before.started) && current!.status !== 'RUNNING') {
+                result = current;
+                break;
+            }
+        }
+        if (!result) throw new Error(`[HAC] Cronjob ${code} did not finish within 5 minutes`);
+        console.log(`[HAC] Cronjob ${code} finished: ${result.status} / ${result.result} (${result.lastStartTime} - ${result.lastEndTime})`);
+        return result;
+    }
+    /** Single-column flexible search through the Groovy console. The query sits in a Groovy `'''...'''` literal. */
+    async searchColumn(query: string, maxCount = 20): Promise<(string | null)[]> {
+        const result = await this.executeGroovy(`
+            import groovy.json.JsonOutput
+            import de.hybris.platform.servicelayer.search.FlexibleSearchQuery
+            def query = new FlexibleSearchQuery('''${query}''')
+            query.resultClassList = [String.class]
+            query.count = ${maxCount}
+            return JsonOutput.toJson(flexibleSearchService.search(query).result)
+        `, false);
+        return JSON.parse(result);
     }
 }

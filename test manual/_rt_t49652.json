@@ -1,0 +1,130 @@
+{
+  "https://jira.secext.samsung.net/rest/atm/1.0/testcase/RT-T49652": {
+    "status": 200,
+    "json": {
+      "updatedBy": "JIRAUSER40929",
+      "customFields": {
+        "Tested Country": "MY, TH, VN, NZ, HK, SG, TW, ID, PH, IT, PT, ES, HU, CH, NO, DK, FI, SE, NL, BE, FR, CZ, SK, LT, LV, EE, RO, BG, KZ, UA, PL, HR, SI, GR, UK, DE, AE, SA, KW, OM, BH, ZA, EG, JO, IL, MA, PK, TR, IQ, IN, CA, AU, JP, CO, CL, MX, PE, CN",
+        "Global/Specific": "Global",
+        "Store": "eStore",
+        "Test Type": "Positive",
+        "TCID": "32.7.2.4.01"
+      },
+      "keyNumber": 49652,
+      "updatedOn": "2026-12-16T15:15:59.373Z",
+      "precondition": "- Pre-condition:<br>+ Add-on products are available on the Add-on page",
+      "priority": "Major",
+      "majorVersion": 1,
+      "createdOn": "2026-12-11T03:56:12.730Z",
+      "labels": [
+        "32.ProductDetail"
+      ],
+      "projectKey": "RT",
+      "folder": "/32. Product Detail/View Addon product ／ eVoucher/Select add-ons/No duplicate add-ons",
+      "latestVersion": true,
+      "createdBy": "JIRAUSER46234",
+      "testScript": {
+        "id": 49496,
+        "type": "STEP_BY_STEP",
+        "steps": [
+          {
+            "expectedResult": "The same product is not added multiple times",
+            "index": 1,
+            "description": "Click the \"Add\" button on a product card multiple times",
+            "id": 167520
+          },
+          {
+            "expectedResult": "",
+            "index": 0,
+            "description": "Navigate to the Add-on page",
+            "id": 167519
+          }
+        ]
+      },
+      "lastTestResultStatus": "Pass",
+      "name": "Verify the same add-on product in the same category cannot be added multiple times on the Add-on page",
+      "parameters": {
+        "variables": [],
+        "entries": []
+      },
+      "key": "RT-T49652",
+      "status": "Draft"
+    }
+  },
+  "https://jira.secext.samsung.net/rest/tests/1.0/testcase/RT-T49652?fields=id%2Ckey%2Cname%2Cprecondition%2Cobjective%2CtestScript%2CcustomField%2Cfolder%2Clabels%2Cstatus%2Cpriority": {
+    "status": 200,
+    "json": {
+      "folder": {
+        "parent": {
+          "parent": {
+            "parent": {
+              "name": "32. Product Detail",
+              "index": 28,
+              "id": 6373,
+              "folderType": "TEST_CASE",
+              "projectId": 19758
+            },
+            "name": "View Addon product ／ eVoucher",
+            "index": 6,
+            "id": 6380,
+            "folderType": "TEST_CASE",
+            "projectId": 19758
+          },
+          "name": "Select add-ons",
+          "index": 1,
+          "id": 6403,
+          "folderType": "TEST_CASE",
+          "projectId": 19758
+        },
+        "index": 3,
+        "id": 6469,
+        "folderType": "TEST_CASE",
+        "projectId": 19758
+      },
+      "testScript": {
+        "stepByStepScript": {
+          "id": 49496,
+          "steps": [
+            {
+              "expectedResult": "The same product is not added multiple times",
+              "index": 1,
+              "description": "Click the \"Add\" button on a product card multiple times",
+              "id": 167520
+            },
+            {
+              "expectedResult": "",
+              "index": 0,
+              "description": "Navigate to the Add-on page",
+              "id": 167519
+            }
+          ]
+        }
+      },
+      "name": "Verify the same add-on product in the same category cannot be added multiple times on the Add-on page",
+      "precondition": "- Pre-condition:<br>+ Add-on products are available on the Add-on page",
+      "id": 69045,
+      "priority": {
+        "isDefault": false,
+        "color": "#ffcc00",
+        "i18nKey": "TESTCASE.PRIORITY.HIGH",
+        "name": "Major",
+        "index": 1,
+        "id": 51,
+        "projectId": 19758
+      },
+      "key": "RT-T49652",
+      "labels": [
+        "32.ProductDetail"
+      ],
+      "status": {
+        "isDefault": true,
+        "color": "#f0ad4e",
+        "i18nKey": "TESTCASE.STATUS.DRAFT",
+        "name": "Draft",
+        "index": 0,
+        "id": 42,
+        "projectId": 19758
+      }
+    }
+  }
+}

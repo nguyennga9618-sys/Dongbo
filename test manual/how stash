@@ -1,0 +1,35 @@
+stash@{0}: On reg: kl
+stash@{1}: WIP on reg: 246546b update price, product hac
+stash@{2}: WIP on reg: acb909a add price, product hac
+stash@{3}: WIP on reg: 0c36f2d add setupMaxCartLimit HAC, update checkoutRHS
+stash@{4}: WIP on reg: a8f4258 update continueToShippingAddress()
+stash@{5}: WIP on reg: 2f2dc23 add api voucher
+stash@{6}: On reg: h
+stash@{7}: On reg: kl
+stash@{8}: WIP on regression: 860b199 update add Tradein
+stash@{9}: WIP on regression: 860b199 update add Tradein
+stash@{10}: WIP on regression: 60ce918 Fix login AEM
+stash@{11}: On regression: hk
+stash@{12}: WIP on regression: 5c664a7 update skill
+stash@{13}: WIP on regression: 9729419 update RHS locator
+stash@{14}: WIP on regression: 3518d66 update device() tradein
+stash@{15}: WIP on regression: 61af4a3 update cart cartItem
+stash@{16}: WIP on regression: ae407fc update locator scp
+stash@{17}: WIP on regression: 3a07bcd update shouldSelectSCP
+stash@{18}: On regression: h
+stash@{19}: WIP on regression: 7498aeb4 Update
+stash@{20}: WIP on regression: 1cef668a Add trade-in popup option locator by text
+stash@{21}: WIP on regression: f76e080c update capture fixture
+stash@{22}: WIP on regression: f25af676 Fix BO attribute radio
+stash@{23}: WIP on regression: fb45db46 Update trade-in BC / NL
+stash@{24}: WIP on regression: fb45db46 Update trade-in BC / NL
+stash@{25}: WIP on regression: e91b0423 update locator reward page
+stash@{26}: WIP on regression: b8b23274 Update reward url - OM
+stash@{27}: WIP on regression: 822980b9 Basic HAC fixture
+stash@{28}: WIP on regression: 8bb6c1ef Use CN domain directly for cookieURL and homeURL
+stash@{29}: WIP on regression: 1a2cd49e update checkout
+stash@{30}: WIP on popo: 7dc046b Add base core test cases
+stash@{31}: WIP on AEM_Pre: ccee17d update tc
+stash@{32}: WIP on regression: 9b1acce update/add locator for cart/myReward/RHS
+stash@{33}: WIP on AEM_Pre: 1ed62b3 add locator home page
+stash@{34}: WIP on regression: 0931ed0 add notradein option for product

@@ -1,0 +1,702 @@
+{
+  "apiDomain": "https://s2-sma-api-cdn.ecom-stg.samsung.com",
+  "probeSku": "SM-F741BLBAATS",
+  "probes": [
+    {
+      "path": "/products/SM-F741BLBAATS/recommendations?fields=FULL",
+      "status": 200,
+      "body": {
+        "keys": [
+          "disablePriceRowSavingInfo",
+          "doNotOrder",
+          "exchangeableQuantity",
+          "freeMonths",
+          "giftOrBundleSelectionRequired",
+          "hasGiftSelection",
+          "isCEProduct",
+          "isIMProduct",
+          "isSecured",
+          "isSmartThingsEnabled",
+          "maxOrderQuantity",
+          "minQuantityToPurchase",
+          "positionOrderFlag",
+          "rank",
+          "returnableQuantity",
+          "showFinanceCalculator",
+          "showSizingPrice",
+          "timeSalePromotion",
+          "vatEligible"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/SM-F741BLBAATS/recommendations?fields=DEFAULT&pageType=order_confirmation",
+      "status": 200,
+      "body": {
+        "keys": [
+          "disablePriceRowSavingInfo",
+          "doNotOrder",
+          "exchangeableQuantity",
+          "freeMonths",
+          "giftOrBundleSelectionRequired",
+          "hasGiftSelection",
+          "isCEProduct",
+          "isIMProduct",
+          "isSecured",
+          "isSmartThingsEnabled",
+          "maxOrderQuantity",
+          "minQuantityToPurchase",
+          "positionOrderFlag",
+          "rank",
+          "returnableQuantity",
+          "showFinanceCalculator",
+          "showSizingPrice",
+          "timeSalePromotion",
+          "vatEligible"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/SM-F741BLBAATS/recommendedProducts?fields=DEFAULT",
+      "status": 200,
+      "body": {
+        "keys": [
+          "disablePriceRowSavingInfo",
+          "doNotOrder",
+          "exchangeableQuantity",
+          "freeMonths",
+          "giftOrBundleSelectionRequired",
+          "hasGiftSelection",
+          "isCEProduct",
+          "isIMProduct",
+          "isSecured",
+          "isSmartThingsEnabled",
+          "maxOrderQuantity",
+          "minQuantityToPurchase",
+          "positionOrderFlag",
+          "rank",
+          "returnableQuantity",
+          "showFinanceCalculator",
+          "showSizingPrice",
+          "timeSalePromotion",
+          "vatEligible"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/SM-F741BLBAATS/recommendedProducts?fields=FULL&pageType=order_confirmation",
+      "status": 200,
+      "body": {
+        "keys": [
+          "disablePriceRowSavingInfo",
+          "doNotOrder",
+          "exchangeableQuantity",
+          "freeMonths",
+          "giftOrBundleSelectionRequired",
+          "hasGiftSelection",
+          "isCEProduct",
+          "isIMProduct",
+          "isSecured",
+          "isSmartThingsEnabled",
+          "maxOrderQuantity",
+          "minQuantityToPurchase",
+          "positionOrderFlag",
+          "rank",
+          "returnableQuantity",
+          "showFinanceCalculator",
+          "showSizingPrice",
+          "timeSalePromotion",
+          "vatEligible"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/recommendations?productCode=SM-F741BLBAATS&pageType=order_confirmation",
+      "status": 200,
+      "body": {
+        "keys": [
+          "disablePriceRowSavingInfo",
+          "doNotOrder",
+          "exchangeableQuantity",
+          "freeMonths",
+          "hasGiftSelection",
+          "isCEProduct",
+          "isIMProduct",
+          "isSecured",
+          "isSmartThingsEnabled",
+          "minQuantityToPurchase",
+          "positionOrderFlag",
+          "showFinanceCalculator",
+          "timeSalePromotion",
+          "vatEligible"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/recommendations?productCode=SM-F741BLBAATS&pageType=order_confirmation",
+      "status": 404,
+      "body": {
+        "keys": [
+          "errors"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/users/anonymous/recommendations?affectedProductCode=SM-F741BLBAATS",
+      "status": 404,
+      "body": {
+        "keys": [
+          "errors"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/SM-F741BLBAATS/references?fields=DEFAULT",
+      "status": 200,
+      "body": {
+        "keys": [
+          "disablePriceRowSavingInfo",
+          "doNotOrder",
+          "exchangeableQuantity",
+          "freeMonths",
+          "giftOrBundleSelectionRequired",
+          "hasGiftSelection",
+          "isCEProduct",
+          "isIMProduct",
+          "isSecured",
+          "isSmartThingsEnabled",
+          "maxOrderQuantity",
+          "minQuantityToPurchase",
+          "positionOrderFlag",
+          "rank",
+          "returnableQuantity",
+          "showFinanceCalculator",
+          "showSizingPrice",
+          "timeSalePromotion",
+          "vatEligible"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/SM-F741BLBAATS/references?referenceType=SELECTION_OF_RECOMMEND&fields=DEFAULT",
+      "status": 200,
+      "body": {
+        "keys": [
+          "disablePriceRowSavingInfo",
+          "doNotOrder",
+          "exchangeableQuantity",
+          "freeMonths",
+          "giftOrBundleSelectionRequired",
+          "hasGiftSelection",
+          "isCEProduct",
+          "isIMProduct",
+          "isSecured",
+          "isSmartThingsEnabled",
+          "maxOrderQuantity",
+          "minQuantityToPurchase",
+          "positionOrderFlag",
+          "rank",
+          "returnableQuantity",
+          "showFinanceCalculator",
+          "showSizingPrice",
+          "timeSalePromotion",
+          "vatEligible"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/SM-F741BLBAATS/relatedCategorizedProducts?fields=SIMPLE_INFO&queryType=SELECTION_OF_RECOMMEND&categoryPrefix=",
+      "status": 200,
+      "body": {
+        "keys": [],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/SM-F741BLBAATS/relatedCategorizedGroupProducts?fields=SIMPLE_INFO&queryType=SELECTION_OF_RECOMMEND&categoryPrefix=",
+      "status": 200,
+      "body": {
+        "keys": [
+          "type",
+          "resultCode",
+          "resultMessage",
+          "data"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/SM-F741BLBAATS/relatedCategorizedProducts?fields=SIMPLE_INFO&queryType=ACCESSORIES&categoryPrefix=",
+      "status": 200,
+      "body": {
+        "keys": [],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/cms/components?fields=DEFAULT&componentIds=productRecommendationOrderConfirmationPage",
+      "status": 200,
+      "body": {
+        "keys": [
+          "component",
+          "pagination",
+          "sorts"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    },
+    {
+      "path": "/products/SM-F741BLBAATS?fields=FULL",
+      "status": 200,
+      "body": {
+        "keys": [
+          "disablePriceRowSavingInfo",
+          "doNotOrder",
+          "exchangeableQuantity",
+          "freeMonths",
+          "giftOrBundleSelectionRequired",
+          "hasGiftSelection",
+          "isCEProduct",
+          "isIMProduct",
+          "isSecured",
+          "isSmartThingsEnabled",
+          "maxOrderQuantity",
+          "minQuantityToPurchase",
+          "positionOrderFlag",
+          "rank",
+          "returnableQuantity",
+          "showFinanceCalculator",
+          "showSizingPrice",
+          "timeSalePromotion",
+          "vatEligible"
+        ],
+        "count": 0,
+        "codes": []
+      }
+    }
+  ],
+  "templates": [
+    "/products/SM-F741BLBAATS/relatedCategorizedProducts?fields=SIMPLE_INFO&queryType=SELECTION_OF_RECOMMEND&categoryPrefix=",
+    "/products/SM-F741BLBAATS/relatedCategorizedGroupProducts?fields=SIMPLE_INFO&queryType=SELECTION_OF_RECOMMEND&categoryPrefix=",
+    "/products/SM-F741BLBAATS/references?referenceType=SELECTION_OF_RECOMMEND&fields=DEFAULT",
+    "/products/SM-F741BLBAATS/recommendations?fields=FULL"
+  ],
+  "hasRecommendation": [],
+  "noRecommendation": [
+    "SM-F741BLBAATS",
+    "SM-A356ELBAATS",
+    "SM-S942BZDEATS",
+    "SM-T670NZKAXSA",
+    "SM-F956BLIFATS",
+    "SM-F741BAKAATS",
+    "SM-L500NZKAXSA",
+    "RF65DB965322SA",
+    "SM-S942BLBEATS",
+    "QA75QN90DAWXXY",
+    "SM-S942BLBFATS",
+    "SM-F741BLGAATS",
+    "SM-S948BZKAATS",
+    "QA50QN90DAWXXY",
+    "SM-S936BZKAATS",
+    "SM-S931BZKFATS",
+    "QA55S95FAWXXY"
+  ],
+  "bySku": {
+    "SM-F741BLBAATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-A356ELBAATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-S942BZDEATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-T670NZKAXSA": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-F956BLIFATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-F741BAKAATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-L500NZKAXSA": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "RF65DB965322SA": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-S942BLBEATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "QA75QN90DAWXXY": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-S942BLBFATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-F741BLGAATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-S948BZKAATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "QA50QN90DAWXXY": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-S936BZKAATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "SM-S931BZKFATS": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    },
+    "QA55S95FAWXXY": {
+      "related": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "relatedGroup": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "SELECTION_OF_RECOMMEND": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      },
+      "recommendations": {
+        "status": 200,
+        "count": 0,
+        "codes": []
+      }
+    }
+  }
+}

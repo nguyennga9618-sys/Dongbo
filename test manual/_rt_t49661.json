@@ -1,0 +1,43 @@
+{
+  "updatedBy": "JIRAUSER40929",
+  "customFields": {
+    "Tested Country": "MY, TH, VN, NZ, HK, SG, ID, PH, IT, PT, ES, FR, RO, PL, GR, UK, DE, IN, AU, MX, CN",
+    "Global/Specific": "Global",
+    "Store": "eStore",
+    "Test Type": "Positive",
+    "TCID": "32.7.3.1.01"
+  },
+  "keyNumber": 49661,
+  "updatedOn": "2026-12-16T15:15:59.417Z",
+  "precondition": "- Back office setup:<br>+ Setup promotional add-on price for type = ADD_ON_BENEFIT: Refer to <a href=\"https://confluence.secext.samsung.net/pages/viewpage.action?pageId=711792993#id-%5BINTERNAL%5DBackofficeSetup%2FConfigurationReference-BO-32-MBO-02\" target=\"_blank\">BO-32-MBO-02</a> in confluenceLink<br><br>- Pre-condition:<br>+ User is on Add-on page",
+  "priority": "Major",
+  "majorVersion": 1,
+  "createdOn": "2026-12-11T03:56:13.262Z",
+  "labels": [
+    "32.ProductDetail"
+  ],
+  "projectKey": "RT",
+  "folder": "/32. Product Detail/View Addon product ／ eVoucher/Add-on prices/Multi-Buy-Offer and promotional add-on price",
+  "latestVersion": true,
+  "createdBy": "JIRAUSER46234",
+  "testScript": {
+    "id": 49505,
+    "type": "STEP_BY_STEP",
+    "steps": [
+      {
+        "expectedResult": "The promotional price is displayed correctly for product in Add-on page",
+        "index": 0,
+        "description": "Verify promotional price in Add-on page",
+        "id": 167545
+      }
+    ]
+  },
+  "lastTestResultStatus": "Not Executed",
+  "name": "Verify promotion price is displayed for benefit types = ADD_ON_BENEFIT and discount on products on Add-on page",
+  "parameters": {
+    "variables": [],
+    "entries": []
+  },
+  "key": "RT-T49661",
+  "status": "Draft"
+}

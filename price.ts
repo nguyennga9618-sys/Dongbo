@@ -64,6 +64,7 @@ export class PriceCollection {
             }
             JsonOutput.toJson(rows)
         `, true);
+        console.log(JSON.parse(result));
         return JSON.parse(result);
     }
 
@@ -236,9 +237,9 @@ export class PriceCollection {
     async addPrice(
         sku: string,
         price: string | number,
-        catalog: string,
-        version: CatalogVersion = 'Online',
         options: {
+            catalog?: string;
+            version?: CatalogVersion;
             currency?: string;
             unit?: Unit;
             type?: PriceType;
@@ -249,7 +250,10 @@ export class PriceCollection {
             endDate?: string | Date | null;
         } = {}
     ): Promise<{ created: boolean; data: PriceRowInfo | Record<string, never> }> {
-        const { currency = this.hac.context.profile.currencyCode, unit = 'pieces', type = 'RRP', net = false, minqtd = 1, userGroup, startDate, endDate } = options;
+        const getCatalog = await this.hac.product.getCatalog();
+        const currencyCode = this.hac.context.profile.currencyCode;
+        const { catalog, currency = currencyCode, unit = 'pieces', type = 'SPECIAL', net = false, minqtd = 1, userGroup, startDate, endDate, version = 'Online' } = options;
+        const catalogId = getCatalog.productCatalogs.find((c: any) => catalog ? [c.id, c.name].includes(catalog) : /estore/i.test(c.id + c.name))?.id;
         const setUg = userGroup ? `priceRow.setUg(enumerationService.getEnumerationValue('UserPriceGroup', '${userGroup}'))` : '';
         const setStart = startDate ? `priceRow.setStartTime(new Date(${new Date(startDate).getTime()}L))` : 'priceRow.setStartTime(null)';
         const setEnd = endDate ? `priceRow.setEndTime(new Date(${new Date(endDate).getTime()}L))` : 'priceRow.setEndTime(null)';
@@ -258,7 +262,7 @@ export class PriceCollection {
             import de.hybris.platform.europe1.model.PriceRowModel
             import groovy.json.JsonOutput
 
-            def cv = catalogVersionService.getCatalogVersion('${catalog}', '${version}')
+            def cv = catalogVersionService.getCatalogVersion('${catalogId}', '${version}')
             def product = productService.getProductForCode(cv, '${sku}')
             def created = false
             def data = [:]
@@ -279,7 +283,8 @@ export class PriceCollection {
                 data = [
                     pk       : priceRow.pk?.toString(),
                     sku      : product.code?.toString(),
-                    catalog  : cv?.catalog?.id?.toString(),
+                    catalogId  : cv?.catalog?.id?.toString(),
+                    catalogName: cv?.catalog?.name?.toString(),
                     version  : cv?.version?.toString(),
                     price    : priceRow.price?.toString(),
                     currency : priceRow.currency?.isocode?.toString(),
@@ -297,6 +302,7 @@ export class PriceCollection {
                 data   : data
             ])
         `, true);
+        console.log(JSON.parse(result));
         return JSON.parse(result);
     }
 }

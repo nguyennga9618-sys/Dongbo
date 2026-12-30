@@ -1,0 +1,58 @@
+{
+  "https://jira.secext.samsung.net/rest/atm/1.0/testcase/RT-C635": {
+    "status": 404,
+    "body": {
+      "message": "Test case not found with key RT-C635"
+    }
+  },
+  "https://jira.secext.samsung.net/rest/tests/1.0/testcase/RT-C635": {
+    "status": 400,
+    "body": {
+      "message": "Query parameter 'fields' is required"
+    }
+  },
+  "https://jira.secext.samsung.net/rest/tests/1.0/testcase/search?query=key = \"RT-C635\"": {
+    "status": 400,
+    "body": {
+      "message": "Query parameter 'fields' is required"
+    }
+  },
+  "https://jira.secext.samsung.net/rest/raven/1.0/api/test?keys=RT-C635": {
+    "status": 200,
+    "body": {
+      "raw": "\n\n\n\n\n\n\n<!DOCTYPE html>\n<html lang=\"en\" \n\n\n\n\n\n data-theme=\"dark:dark light:light\" data-color-mode=\"light\" >\n<head>\n    \n\n\n\n\n\n\n\n\n\n<meta charset=\"utf-8\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"/>\n<title>Log into Atlassian - JIRA</title>\n<meta name=\"application-name\" content=\"JIRA\" data-name=\"jira\" data-version=\"11.3.15\"><meta name=\"ajs-server-scheme\" content=\"https\">\n<meta name=\"ajs-server-port\" content=\"443\">\n<meta name=\"ajs-server-name\" content=\"jira.secext.samsung.net\">\n<meta name=\""
+    }
+  },
+  "https://jira.secext.samsung.net/rest/api/2/issue/RT-C635": {
+    "status": 404,
+    "body": {
+      "errorMessages": [
+        "Issue Does Not Exist"
+      ],
+      "errors": {}
+    }
+  },
+  "https://jira.secext.samsung.net/rest/zapi/latest/teststep/RT-C635": {
+    "status": 404,
+    "body": {
+      "message": "HTTP 404 Not Found",
+      "status-code": 404
+    }
+  },
+  "https://jira.secext.samsung.net/rest/tests/1.0/project/19758/testcases?query=key = \"RT-C635\"": {
+    "status": 400,
+    "body": {
+      "message": "Query parameter 'fields' is required"
+    }
+  },
+  "https://jira.secext.samsung.net/rest/tests/1.0/testcase/210781": {
+    "status": 400,
+    "body": {
+      "message": "Query parameter 'fields' is required"
+    }
+  },
+  "https://jira.secext.samsung.net/rest/atm/1.0/testcase/search?query=key = \"RT-C635\"": {
+    "status": 200,
+    "body": []
+  }
+}

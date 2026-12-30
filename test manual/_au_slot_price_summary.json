@@ -1,0 +1,104 @@
+[
+  {
+    "sku": "QA75QN90DAWXXY",
+    "postCode": "2000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA75QN90DAWXXY",
+    "postCode": "3000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA75QN90DAWXXY",
+    "postCode": "4000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA65QN90DAWXXY",
+    "postCode": "2000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA65QN90DAWXXY",
+    "postCode": "3000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA65QN90DAWXXY",
+    "postCode": "4000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA85QN90DAWXXY",
+    "postCode": "2000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA85QN90DAWXXY",
+    "postCode": "3000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA85QN90DAWXXY",
+    "postCode": "4000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA55QN90DAWXXY",
+    "postCode": "2000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA55QN90DAWXXY",
+    "postCode": "3000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA55QN90DAWXXY",
+    "postCode": "4000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA50QN90DAWXXY",
+    "postCode": "2000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA50QN90DAWXXY",
+    "postCode": "3000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "QA50QN90DAWXXY",
+    "postCode": "4000",
+    "modes": [],
+    "addrStatus": 400
+  },
+  {
+    "sku": "WW90CGC04DABSA",
+    "err": "add 400 {\n   \"errors\" : [ {\n      \"message\" : \"Product with code 'WW90CGC04DABSA' not found!\",\n      \"type\" : \"UnknownIdentifierError\"\n   } ]\n}"
+  },
+  {
+    "sku": "DW60M6050FW/SA",
+    "err": "add 400 {\n   \"errors\" : [ {\n      \"message\" : \"Product with code 'DW60M6050FW/SA' not found!\",\n      \"type\" : \"UnknownIdentifierError\"\n   } ]\n}"
+  },
+  {
+    "sku": "RF23DB9750QLAA",
+    "err": "add 400 {\n   \"errors\" : [ {\n      \"message\" : \"Product with code 'RF23DB9750QLAA' not found!\",\n      \"type\" : \"UnknownIdentifierError\"\n   } ]\n}"
+  }
+]

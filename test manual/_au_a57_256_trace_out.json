@@ -1,0 +1,329 @@
+[
+  {
+    "name": "A57-256-LILAC",
+    "status": 200,
+    "title": "Buy Galaxy A57 5G Awesome Lilac 256 GB | Samsung Australia",
+    "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-256gb-sm-a576bzviats/buy/",
+    "hasNode": true,
+    "visible": false,
+    "defaultModelCode": null,
+    "nextTrade": null,
+    "htmlHits": [
+      "\"tradeIn\" x1"
+    ],
+    "netHits": [
+      {
+        "status": 200,
+        "url": "https://resources-pre-qa2.samsung.com/etc.clientlibs/samsung/components/content/consumer/global/product-popup/pd-g-trade-in-popup/clientlibs-h/site.min.eb535ce7b21880ee7b99a15764045841.js"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getSimpleProductsInfo?productCodes=SM-A576BZVIATS&callback=jQuery1910499421933433041_111"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-256gb-sm-a576bzviats/buy.async.commontradein/"
+      },
+      {
+        "status": 200,
+        "url": "https://resources-pre-qa2.samsung.com/etc.clientlibs/samsung/components/content/consumer/global/bc-pd/common/bp-g-common-tradein-popup/clientlibs/site.min.6462ab476870d4436758fd6332e60f9a.css"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/leasingInfo?productCode=SM-A576BZVIATS&callback=jQuery1910499421933433041_171"
+      },
+      {
+        "status": 200,
+        "url": "https://resources-pre-qa2.samsung.com/etc.clientlibs/samsung/components/content/consumer/global/bc-pd/common/bp-g-common-tradein-popup/clientlibs/site.min.4bc23a0f7a27c0559ba23321abb125df.js"
+      },
+      {
+        "status": 200,
+        "url": "https://resources-pre-qa2.samsung.com/etc.clientlibs/samsung/components/content/consumer/global/bc-pd/common/bp-g-common-tradein-popup/clientlibs/clientlibs-common-h.min.fe0feb1f4818da7c78631a84db7769e6.js"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getSmcSimpleInfo?productCode=SM-A576BZVIATS&callback=jQuery1910499421933433041_131"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getRelatedCategorizedProductsSimpleInfo?productCode=SM-A576BZVIATS&callback=Query1910499421933433041_161&queryType=ACCESSORIES"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getTradeInSimpleInfo?callback=jQuery1910499421933433041_144&productCode=SM-A576BZVIATS"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/filterDevices?key=&mainProductCode=SM-A576BZVIATS"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/filterDevices?key=&mainProductCode=SM-A576BZVIATS"
+      },
+      {
+        "status": 200,
+        "url": "https://event-tracking.samsung.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fp6-pre-qa2.samsung.com&1p=1"
+      },
+      {
+        "status": 200,
+        "url": "https://marketing.event-tracking.samsung.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fp6-pre-qa2.samsung.com&1p=1"
+      }
+    ]
+  },
+  {
+    "name": "A57-128-LILAC",
+    "status": 200,
+    "title": "Buy Galaxy A57 5G Awesome Lilac 128 GB | Samsung Australia",
+    "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-128gb-sm-a576bzvoats/buy/",
+    "hasNode": true,
+    "visible": false,
+    "defaultModelCode": null,
+    "nextTrade": null,
+    "htmlHits": [
+      "\"tradeIn\" x1"
+    ],
+    "netHits": [
+      {
+        "status": 200,
+        "url": "https://resources-pre-qa2.samsung.com/etc.clientlibs/samsung/components/content/consumer/global/product-popup/pd-g-trade-in-popup/clientlibs-h/site.min.eb535ce7b21880ee7b99a15764045841.js"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getSimpleProductsInfo?productCodes=SM-A576BZVOATS&callback=jQuery1910499421933433041_111"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-a/galaxy-a57-5g-awesome-lilac-128gb-sm-a576bzvoats/buy.async.commontradein/"
+      },
+      {
+        "status": 200,
+        "url": "https://resources-pre-qa2.samsung.com/etc.clientlibs/samsung/components/content/consumer/global/bc-pd/common/bp-g-common-tradein-popup/clientlibs/site.min.6462ab476870d4436758fd6332e60f9a.css"
+      },
+      {
+        "status": 200,
+        "url": "https://resources-pre-qa2.samsung.com/etc.clientlibs/samsung/components/content/consumer/global/bc-pd/common/bp-g-common-tradein-popup/clientlibs/site.min.4bc23a0f7a27c0559ba23321abb125df.js"
+      },
+      {
+        "status": 200,
+        "url": "https://resources-pre-qa2.samsung.com/etc.clientlibs/samsung/components/content/consumer/global/bc-pd/common/bp-g-common-tradein-popup/clientlibs/clientlibs-common-h.min.fe0feb1f4818da7c78631a84db7769e6.js"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/leasingInfo?productCode=SM-A576BZVOATS&callback=jQuery1910499421933433041_171"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getSmcSimpleInfo?productCode=SM-A576BZVOATS&callback=jQuery1910499421933433041_131"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getRelatedCategorizedProductsSimpleInfo?productCode=SM-A576BZVOATS&callback=Query1910499421933433041_161&queryType=ACCESSORIES"
+      },
+      {
+        "status": 200,
+        "url": "https://s2-sma-api-cdn.ecom-stg.samsung.com/tokocommercewebservices/v2/au/products/SM-A576BZVOATS/offers?fields=SIMPLE_INFO"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getTradeInSimpleInfo?callback=jQuery1910499421933433041_144&productCode=SM-A576BZVOATS"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/filterDevices?key=&mainProductCode=SM-A576BZVOATS"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/filterDevices?key=&mainProductCode=SM-A576BZVOATS"
+      },
+      {
+        "status": 200,
+        "url": "https://event-tracking.samsung.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fp6-pre-qa2.samsung.com&1p=1"
+      },
+      {
+        "status": 200,
+        "url": "https://marketing.event-tracking.samsung.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fp6-pre-qa2.samsung.com&1p=1"
+      }
+    ]
+  },
+  {
+    "name": "S26-ULTRA-OK",
+    "status": 200,
+    "title": "Buy Samsung Galaxy S26 Ultra – Price, Deals & Offers | Samsung AU",
+    "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-s26-ultra/buy/?modelCode=SM-S948BZKAATS",
+    "hasNode": true,
+    "visible": true,
+    "defaultModelCode": null,
+    "nextTrade": null,
+    "htmlHits": [
+      "trade-in:yes x1",
+      "isTradeIn x2",
+      "\"tradeIn\" x1",
+      "tradeInPromo x1"
+    ],
+    "netHits": [
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getSimpleProductsInfo?productCodes=SM-S948BZDAATS,SM-S948BZSAATS,SM-S948BZVAATS,SM-S948BZKAATS,SM-S948BLBAATS,SM-S948BZWAATS,SM-S948BZDEATS,SM-S948BZSEATS,SM-S948BZVEATS,SM-S94"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getSmcSimpleInfo?productCode=SM-S948BZKAATS&callback=jQuery1910499421933433041_131"
+      },
+      {
+        "status": 200,
+        "url": "https://stg2.shop.samsung.com/au/servicesv2/getRelatedProductsSimpleInfo?productCode=SM-S948BZKAATS&queryType=SELECTION_OF_RECOMMEND&callback=jQuery1910499421933433041_152"
+      },
+      {
+        "status": 200,
+        "url": "https://event-tracking.samsung.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fp6-pre-qa2.samsung.com&1p=1"
+      },
+      {
+        "status": 200,
+        "url": "https://marketing.event-tracking.samsung.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fp6-pre-qa2.samsung.com&1p=1"
+      }
+    ]
+  },
+  {
+    "name": "FLIP6-OK",
+    "status": 404,
+    "title": "error | Samsung Australia",
+    "url": "https://p6-pre-qa2.samsung.com/au/smartphones/galaxy-z-flip6/buy/?modelCode=SM-F741BLBAATS",
+    "hasNode": false,
+    "visible": false,
+    "defaultModelCode": null,
+    "nextTrade": null,
+    "htmlHits": [
+      "\"tradeIn\" x1"
+    ],
+    "netHits": [
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info-check.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info_01.jpg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info_03.jpg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info_04.jpg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info_08.jpg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info_09.jpg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info_10_water.png"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/icon-tradein-power.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info-free-delivery.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info-device.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info-prepaid.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-info_16.png"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/icon-tradein-damage-warning.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-condition-charge.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/icon-tradein-housing.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/icon-tradein-water.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/icon-tradein-lock.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/icon-tradein-camera.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-tradein-condition-tear.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/icon-tradein-success.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/icon-tradein-band.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-trade-in-no-scratch.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-trade-in-damage-lens-free.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-trade-in-watch-band.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-trade-in-distortion-free.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-trade-in-glass-break.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-trade-in-lock.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-trade-in-water-exposure.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-trade-in-damage-free.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://p6-pre-qa2.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/images/ico-trade-in-warning-sign.svg"
+      },
+      {
+        "status": 200,
+        "url": "https://event-tracking.samsung.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fp6-pre-qa2.samsung.com&1p=1"
+      },
+      {
+        "status": 200,
+        "url": "https://marketing.event-tracking.samsung.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fp6-pre-qa2.samsung.com&1p=1"
+      }
+    ]
+  }
+]
